@@ -8,9 +8,100 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": null,
+   "latest": "2026-11-30T00:00:00-05:00",
    "status": 200,
-   "items": []
+   "items": [
+    {
+     "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+     "link": "https://arxiv.org/abs/2611.35539",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search",
+     "link": "https://arxiv.org/abs/2611.35941",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Higher-order plasticity: from information to function",
+     "link": "https://arxiv.org/abs/2611.36098",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "An axiomatic theory of spatial and spatio-temporal receptive fields with associated predicted variabilities under geometric image transformations",
+     "link": "https://arxiv.org/abs/2611.37089",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Crouching Task, Hidden State: Why Condition Decoding Does Not Establish State Decoding",
+     "link": "https://arxiv.org/abs/2611.37250",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Family-Constrained Metamers Reveal Symmetric and Antisymmetric Organization of Visual Encoding Models",
+     "link": "https://arxiv.org/abs/2611.35531",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Neural strategy of cognitive map representation informs position encoding in visual transformer",
+     "link": "https://arxiv.org/abs/2611.35686",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Speed-driven plasticity tunes chaotic fluctuations: dynamical mean-field theory and generalized Schr\\\"odinger equation",
+     "link": "https://arxiv.org/abs/2611.35812",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+     "link": "https://arxiv.org/abs/2611.36444",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+     "link": "https://arxiv.org/abs/2611.36740",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Topological Origin of the Diversity of Timescales in Recurrent Neural Circuits",
+     "link": "https://arxiv.org/abs/2603.04149",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Causality as a Minimum Energy Principle",
+     "link": "https://arxiv.org/abs/2604.17151",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Foundation models for discovering robust biomarkers of neurological disorders from dynamic functional connectivity",
+     "link": "https://arxiv.org/abs/2604.22018",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Neural networks as decision trees: an analytical solution for learning and neural selectivity",
+     "link": "https://arxiv.org/abs/2610.08228",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "Interpretable MEG Decoding of Perceived Speech: Source-Space Patterns and the Stimulus Features That Drive Retrieval",
+     "link": "https://arxiv.org/abs/2608.01481",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity",
+     "link": "https://arxiv.org/abs/2608.07393",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "The Computational Value of Sensory-Aligned Receptive Fields Depends on Neuronal Expressivity",
+     "link": "https://arxiv.org/abs/2609.26940",
+     "date": "2026-11-30T00:00:00-05:00"
+    },
+    {
+     "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model",
+     "link": "https://arxiv.org/abs/2609.34354",
+     "date": "2026-11-30T00:00:00-05:00"
+    }
+   ]
   },
   {
    "title": "The Transmitter",
@@ -107,9 +198,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Nature Mental Health",
-   "latest": "2026-11-26T00:00:00+00:00",
+   "latest": "2026-11-30T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Incidence of personality disorder and its co-occurrence with self-harm in English general practice",
+     "link": "https://www.nature.com/articles/s44220-026-00759-6",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
     {
      "title": "Clarifying art therapy in mental health through a mechanism-informed translational framework",
      "link": "https://www.nature.com/articles/s44220-026-00754-x",
@@ -144,11 +240,6 @@
      "title": "Distributed EEG phase-resetting dynamics predict depressive symptom severity in untreated adults",
      "link": "https://www.nature.com/articles/s44220-026-00757-8",
      "date": "2026-11-05T00:00:00+00:00"
-    },
-    {
-     "title": "Changing brains and minds on a changing planet",
-     "link": "https://www.nature.com/articles/s44220-026-00763-w",
-     "date": "2026-11-04T00:00:00+00:00"
     }
    ]
   },
@@ -213,9 +304,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-11-29T00:00:00+00:00",
+   "latest": "2026-11-30T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
+     "link": "https://www.nature.com/articles/s41380-026-03959-9",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+     "title": "Neuronal <i>O</i>-GlcNAcylation couples exercise-induced metabolic remodeling to dopaminergic neuroprotection",
+     "link": "https://www.nature.com/articles/s41380-026-03991-9",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
     {
      "title": "Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases",
      "link": "https://www.nature.com/articles/s41380-026-03958-w",
@@ -244,16 +345,6 @@
     {
      "title": "Epigenetic enzymes in autism spectrum disorder: a brain imaging study",
      "link": "https://www.nature.com/articles/s41380-026-03978-6",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "Neuronal assemblies activated by psychiatrically relevant behavior: from brain-wide labeling to regional assessment",
-     "link": "https://www.nature.com/articles/s41380-026-03971-z",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "Genetic risk effects on psychiatric disorders act in sets",
-     "link": "https://www.nature.com/articles/s41380-026-03976-8",
      "date": "2026-11-26T00:00:00+00:00"
     }
    ]
@@ -855,9 +946,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-11-26T00:00:00+00:00",
+   "latest": "2026-11-30T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+     "link": "https://elifesciences.org/articles/111303",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+     "link": "https://elifesciences.org/articles/111731",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
     {
      "title": "Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat",
      "link": "https://elifesciences.org/articles/111762",
@@ -889,13 +995,8 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -904,8 +1005,13 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -934,23 +1040,23 @@
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
-     "link": "https://elifesciences.org/articles/110625",
-     "date": "2026-11-17T00:00:00+00:00"
-    },
-    {
      "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
      "link": "https://elifesciences.org/articles/112181",
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Learning-associated flexibility of cortical taste coding is impaired in <i>Shank3</i> knockout mice",
-     "link": "https://elifesciences.org/articles/108988",
-     "date": "2026-11-12T00:00:00+00:00"
+     "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
+     "link": "https://elifesciences.org/articles/110625",
+     "date": "2026-11-17T00:00:00+00:00"
     },
     {
      "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
      "link": "https://elifesciences.org/articles/110559",
+     "date": "2026-11-12T00:00:00+00:00"
+    },
+    {
+     "title": "Learning-associated flexibility of cortical taste coding is impaired in <i>Shank3</i> knockout mice",
+     "link": "https://elifesciences.org/articles/108988",
      "date": "2026-11-12T00:00:00+00:00"
     },
     {
@@ -974,29 +1080,14 @@
      "date": "2026-11-06T00:00:00+00:00"
     },
     {
-     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
-     "link": "https://elifesciences.org/articles/109742",
-     "date": "2026-11-06T00:00:00+00:00"
-    },
-    {
-     "title": "The hypoxic response extends lifespan through a bioaminergic and peptidergic neural circuit",
-     "link": "https://elifesciences.org/articles/107651",
-     "date": "2026-11-06T00:00:00+00:00"
-    },
-    {
      "title": "Expectation-driven gain modulation of preparatory spatial attention",
      "link": "https://elifesciences.org/articles/110315",
      "date": "2026-11-06T00:00:00+00:00"
     },
     {
-     "title": "Distinct neural representations of perceptual and numerical absence in the human brain",
-     "link": "https://elifesciences.org/articles/112088",
-     "date": "2026-11-05T00:00:00+00:00"
-    },
-    {
-     "title": "Dopaminergic neurons linking threat processing to cardiac modulation and locomotor responses",
-     "link": "https://elifesciences.org/articles/111256",
-     "date": "2026-11-05T00:00:00+00:00"
+     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
+     "link": "https://elifesciences.org/articles/109742",
+     "date": "2026-11-06T00:00:00+00:00"
     }
    ]
   }
@@ -1638,9 +1729,19 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from freesurfer",
-   "latest": "2026-11-28T05:12:42+00:00",
+   "latest": "2026-11-30T04:24:58+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "dev_nightly_tests_darwin_x86_64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
+     "date": "2026-11-30T04:24:58+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_x86_64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_x86_64",
+     "date": "2026-11-30T04:24:58+00:00"
+    },
     {
      "title": "dev_nightly_tests_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
@@ -1662,11 +1763,6 @@
      "date": "2026-11-28T05:12:42+00:00"
     },
     {
-     "title": "dev_nightly_tests_darwin_x86_64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
      "title": "dev_nightly_tests_darwin_arm64",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
      "date": "2026-11-28T05:12:42+00:00"
@@ -1684,11 +1780,6 @@
     {
      "title": "dev_nightly_build_rok9",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
-     "title": "dev_nightly_build_rok8",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
      "date": "2026-11-28T05:12:42+00:00"
     }
    ]
@@ -1928,9 +2019,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-11-27T00:00:00+00:00",
+   "latest": "2026-11-30T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Quality-aware mask-propagation graph attention for fNIRS-based bipolar disorder classification without channel interpolation",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe6b",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
     {
      "title": "Bipolar intracortical microstimulation expands the repertoire of neuronal activation patterns",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb67",
@@ -1974,11 +2070,6 @@
     {
      "title": "Multivariate searchlight decoding of structural disconnection and network features for predicting post-stroke deficits",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec0d2",
-     "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-     "title": "The potential of transcranial direct current stimulation to enhance P300-based brain\u2013computer interface speller performance: a feasibility study",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec199",
      "date": "2026-11-24T00:00:00+00:00"
     }
    ]
