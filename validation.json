@@ -8,9 +8,100 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": null,
+   "latest": "2026-12-01T00:00:00-05:00",
    "status": 200,
-   "items": []
+   "items": [
+    {
+     "title": "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity",
+     "link": "https://arxiv.org/abs/2611.38540",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Curved geometry of collective neural activity across the mouse brain",
+     "link": "https://arxiv.org/abs/2611.38947",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Minimum Energy Principle for Dynamic Brain Network Interactions",
+     "link": "https://arxiv.org/abs/2611.39115",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Global Response Normalization in CTNet for Cross-Session Motor Imagery EEG",
+     "link": "https://arxiv.org/abs/2611.39636",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Absent from the Brain or Absent from the Recording? Why Reverse Predictivity Alone Cannot Tell",
+     "link": "https://arxiv.org/abs/2611.40116",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Reproducible Recurrent Patterns in Resting-State Brain Networks",
+     "link": "https://arxiv.org/abs/2611.40171",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Benchmarking Geometric Assumptions in Active Learning for Non-Normal Neural Dynamics",
+     "link": "https://arxiv.org/abs/2611.41063",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Local credit assignment through short-term synaptic states in spiking networks",
+     "link": "https://arxiv.org/abs/2611.41080",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
+     "link": "https://arxiv.org/abs/2611.41630",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+     "link": "https://arxiv.org/abs/2611.41851",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+     "link": "https://arxiv.org/abs/2611.38535",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
+     "link": "https://arxiv.org/abs/2508.10057",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Short-Term Synaptic Plasticity Stabilizes Goal-Conditioned Dynamics in a Prefrontal Cortex-Inspired Reservoir Model for Multistep Goal-Directed Action Planning",
+     "link": "https://arxiv.org/abs/2606.03481",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "History-bearing thalamocortical signals reconstruct and redirect later decisions in a circuit model",
+     "link": "https://arxiv.org/abs/2611.28799",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "Extracting Governing Equations from Latent Dynamics via Multi-View Contrastive Learning",
+     "link": "https://arxiv.org/abs/2606.13260",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
+     "link": "https://arxiv.org/abs/2610.25898",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "A Mathematical Theory of the Jacobian Lens",
+     "link": "https://arxiv.org/abs/2610.31955",
+     "date": "2026-12-01T00:00:00-05:00"
+    },
+    {
+     "title": "From Novel Combinations to Informative Absence: Structural permission, communicative opportunity, and form choice in language learning",
+     "link": "https://arxiv.org/abs/2611.27762",
+     "date": "2026-12-01T00:00:00-05:00"
+    }
+   ]
   },
   {
    "title": "The Transmitter",
@@ -855,17 +946,22 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-11-30T00:00:00+00:00",
+   "latest": "2026-12-01T00:00:00+00:00",
    "status": 200,
    "items": [
     {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
-     "date": "2026-11-30T00:00:00+00:00"
+     "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function",
+     "link": "https://elifesciences.org/articles/110827",
+     "date": "2026-12-01T00:00:00+00:00"
     },
     {
      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
      "link": "https://elifesciences.org/articles/111731",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -894,18 +990,23 @@
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
      "link": "https://elifesciences.org/articles/113568",
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
      "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
      "link": "https://elifesciences.org/articles/111304",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -916,11 +1017,6 @@
     {
      "title": "Cognitive control networks in human and macaque",
      "link": "https://elifesciences.org/articles/111502",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -944,11 +1040,6 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
-     "link": "https://elifesciences.org/articles/111297",
-     "date": "2026-11-17T00:00:00+00:00"
-    },
-    {
      "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
      "link": "https://elifesciences.org/articles/112181",
      "date": "2026-11-17T00:00:00+00:00"
@@ -956,6 +1047,11 @@
     {
      "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
      "link": "https://elifesciences.org/articles/110625",
+     "date": "2026-11-17T00:00:00+00:00"
+    },
+    {
+     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
+     "link": "https://elifesciences.org/articles/111297",
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
@@ -984,18 +1080,13 @@
      "date": "2026-11-09T00:00:00+00:00"
     },
     {
-     "title": "The resource elasticity of control",
-     "link": "https://elifesciences.org/articles/105507",
-     "date": "2026-11-06T00:00:00+00:00"
-    },
-    {
      "title": "Expectation-driven gain modulation of preparatory spatial attention",
      "link": "https://elifesciences.org/articles/110315",
      "date": "2026-11-06T00:00:00+00:00"
     },
     {
-     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
-     "link": "https://elifesciences.org/articles/109742",
+     "title": "The resource elasticity of control",
+     "link": "https://elifesciences.org/articles/105507",
      "date": "2026-11-06T00:00:00+00:00"
     }
    ]
@@ -2470,9 +2561,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-11-30T20:14:19+00:00",
+   "latest": "2026-12-01T12:30:02+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/01.html#a121450",
+     "date": "2026-12-01T12:14:50+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/01.html#a123002",
+     "date": "2026-12-01T12:30:02+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/11/30.html#a200217",
@@ -2662,16 +2763,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/22.html#a151736",
      "date": "2026-11-22T15:17:36+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/22.html#a162053",
-     "date": "2026-11-22T16:20:53+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/22.html#a161855",
-     "date": "2026-11-22T16:18:55+00:00"
     }
    ]
   },
