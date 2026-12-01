@@ -8,100 +8,9 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-11-30T00:00:00-05:00",
+   "latest": null,
    "status": 200,
-   "items": [
-    {
-     "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
-     "link": "https://arxiv.org/abs/2611.35539",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search",
-     "link": "https://arxiv.org/abs/2611.35941",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Higher-order plasticity: from information to function",
-     "link": "https://arxiv.org/abs/2611.36098",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "An axiomatic theory of spatial and spatio-temporal receptive fields with associated predicted variabilities under geometric image transformations",
-     "link": "https://arxiv.org/abs/2611.37089",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Crouching Task, Hidden State: Why Condition Decoding Does Not Establish State Decoding",
-     "link": "https://arxiv.org/abs/2611.37250",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Family-Constrained Metamers Reveal Symmetric and Antisymmetric Organization of Visual Encoding Models",
-     "link": "https://arxiv.org/abs/2611.35531",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Neural strategy of cognitive map representation informs position encoding in visual transformer",
-     "link": "https://arxiv.org/abs/2611.35686",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Speed-driven plasticity tunes chaotic fluctuations: dynamical mean-field theory and generalized Schr\\\"odinger equation",
-     "link": "https://arxiv.org/abs/2611.35812",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
-     "link": "https://arxiv.org/abs/2611.36444",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
-     "link": "https://arxiv.org/abs/2611.36740",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Topological Origin of the Diversity of Timescales in Recurrent Neural Circuits",
-     "link": "https://arxiv.org/abs/2603.04149",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Causality as a Minimum Energy Principle",
-     "link": "https://arxiv.org/abs/2604.17151",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Foundation models for discovering robust biomarkers of neurological disorders from dynamic functional connectivity",
-     "link": "https://arxiv.org/abs/2604.22018",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Neural networks as decision trees: an analytical solution for learning and neural selectivity",
-     "link": "https://arxiv.org/abs/2610.08228",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "Interpretable MEG Decoding of Perceived Speech: Source-Space Patterns and the Stimulus Features That Drive Retrieval",
-     "link": "https://arxiv.org/abs/2608.01481",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity",
-     "link": "https://arxiv.org/abs/2608.07393",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "The Computational Value of Sensory-Aligned Receptive Fields Depends on Neuronal Expressivity",
-     "link": "https://arxiv.org/abs/2609.26940",
-     "date": "2026-11-30T00:00:00-05:00"
-    },
-    {
-     "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model",
-     "link": "https://arxiv.org/abs/2609.34354",
-     "date": "2026-11-30T00:00:00-05:00"
-    }
-   ]
+   "items": []
   },
   {
    "title": "The Transmitter",
@@ -111,9 +20,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-11-30T05:00:31+00:00",
+   "latest": "2026-12-01T05:00:49+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Fashionable Danionella fish provide window into regeneration",
+     "link": "https://www.thetransmitter.org/neuros-ark/fashionable-danionella-fish-provide-window-into-regeneration/",
+     "date": "2026-12-01T05:00:49+00:00"
+    },
+    {
+     "title": "Global collaboration is a fundamental aspect of science; it\u2019s at risk",
+     "link": "https://www.thetransmitter.org/qa/global-collaboration-is-a-fundamental-aspect-of-science-its-at-risk/",
+     "date": "2026-12-01T05:00:22+00:00"
+    },
+    {
+     "title": "Integrative multi-omic atlas of the human dorsolateral prefrontal cortex; and more",
+     "link": "https://www.thetransmitter.org/spectrum/integrative-multi-omic-atlas-of-the-human-dorsolateral-prefrontal-cortex-and-more/",
+     "date": "2026-12-01T05:00:05+00:00"
+    },
     {
      "title": "Same outcome, different neurobiology: Why the brain\u2019s hidden sex differences matter",
      "link": "https://www.thetransmitter.org/sex-differences-in-the-brain/same-outcome-different-neurobiology-why-the-brains-hidden-sex-differences-matter/",
@@ -148,21 +72,6 @@
      "title": "Noncoding role of FMR1 transcripts; and more",
      "link": "https://www.thetransmitter.org/spectrum/noncoding-role-of-fmr1-transcripts-and-more/",
      "date": "2026-11-24T05:00:24+00:00"
-    },
-    {
-     "title": "New pathway helps brain clock food\u2019s nutritional content",
-     "link": "https://www.thetransmitter.org/dopamine/new-pathway-helps-brain-clock-foods-nutritional-content/",
-     "date": "2026-11-24T05:00:17+00:00"
-    },
-    {
-     "title": "Hidden connections in the thalamus: Mapping the electrical synapses of the brain\u2019s attentional gate",
-     "link": "https://www.thetransmitter.org/thalamus/shine-haas-hidden-connections-in-the-thalamus/",
-     "date": "2026-11-23T05:10:46+00:00"
-    },
-    {
-     "title": "\u2018Shock and pain\u2019 after ICE detains Princeton neuroscientist",
-     "link": "https://www.thetransmitter.org/policy/carlos-brody-ice-detainment-neuroscientist/",
-     "date": "2026-11-20T23:11:20+00:00"
     }
    ]
   },
@@ -950,6 +859,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
      "link": "https://elifesciences.org/articles/111731",
      "date": "2026-11-30T00:00:00+00:00"
@@ -957,11 +871,6 @@
     {
      "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
      "link": "https://elifesciences.org/articles/111303",
-     "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -995,18 +904,13 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
-     "link": "https://elifesciences.org/articles/110245",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
      "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
      "link": "https://elifesciences.org/articles/111304",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
+     "link": "https://elifesciences.org/articles/110245",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1015,14 +919,14 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
      "title": "Decreased astrocytic CCL5 by <i>Mir324</i> ameliorates ischemic stroke injury via the CCR5/ERK/CREB pathway",
      "link": "https://elifesciences.org/articles/101719",
      "date": "2026-11-19T00:00:00+00:00"
-    },
-    {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
-     "date": "2026-11-18T00:00:00+00:00"
     },
     {
      "title": "Rhodopsin 7 is an ancestral non-canonical photoreceptor that shapes light-responsive behavior",
@@ -1035,6 +939,16 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
+     "date": "2026-11-18T00:00:00+00:00"
+    },
+    {
+     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
+     "link": "https://elifesciences.org/articles/111297",
+     "date": "2026-11-17T00:00:00+00:00"
+    },
+    {
      "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
      "link": "https://elifesciences.org/articles/112181",
      "date": "2026-11-17T00:00:00+00:00"
@@ -1045,18 +959,13 @@
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
-     "link": "https://elifesciences.org/articles/111297",
-     "date": "2026-11-17T00:00:00+00:00"
+     "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
+     "link": "https://elifesciences.org/articles/110559",
+     "date": "2026-11-12T00:00:00+00:00"
     },
     {
      "title": "Learning-associated flexibility of cortical taste coding is impaired in <i>Shank3</i> knockout mice",
      "link": "https://elifesciences.org/articles/108988",
-     "date": "2026-11-12T00:00:00+00:00"
-    },
-    {
-     "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
-     "link": "https://elifesciences.org/articles/110559",
      "date": "2026-11-12T00:00:00+00:00"
     },
     {
@@ -1075,16 +984,6 @@
      "date": "2026-11-09T00:00:00+00:00"
     },
     {
-     "title": "The hypoxic response extends lifespan through a bioaminergic and peptidergic neural circuit",
-     "link": "https://elifesciences.org/articles/107651",
-     "date": "2026-11-06T00:00:00+00:00"
-    },
-    {
-     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
-     "link": "https://elifesciences.org/articles/109742",
-     "date": "2026-11-06T00:00:00+00:00"
-    },
-    {
      "title": "The resource elasticity of control",
      "link": "https://elifesciences.org/articles/105507",
      "date": "2026-11-06T00:00:00+00:00"
@@ -1095,59 +994,9 @@
      "date": "2026-11-06T00:00:00+00:00"
     },
     {
-     "title": "Spectraplakin is required for dendritic microtubule organization via a tip-based mechanism in <i>Drosophila</i>",
-     "link": "https://elifesciences.org/articles/108055",
-     "date": "2026-11-05T00:00:00+00:00"
-    },
-    {
-     "title": "Dopaminergic neurons linking threat processing to cardiac modulation and locomotor responses",
-     "link": "https://elifesciences.org/articles/111256",
-     "date": "2026-11-05T00:00:00+00:00"
-    },
-    {
-     "title": "Distinct neural representations of perceptual and numerical absence in the human brain",
-     "link": "https://elifesciences.org/articles/112088",
-     "date": "2026-11-05T00:00:00+00:00"
-    },
-    {
-     "title": "Spyglass is a framework for reproducible and shareable neuroscience research",
-     "link": "https://elifesciences.org/articles/108089",
-     "date": "2026-11-03T00:00:00+00:00"
-    },
-    {
-     "title": "A validated antibody toolbox for ALS research",
-     "link": "https://elifesciences.org/articles/111349",
-     "date": "2026-11-03T00:00:00+00:00"
-    },
-    {
-     "title": "Behavioural and neurogenetic evidence for emotion primitives in the fruit fly <i>Drosophila</i> from an open field test",
-     "link": "https://elifesciences.org/articles/107110",
-     "date": "2026-11-02T00:00:00+00:00"
-    },
-    {
-     "title": "Distinct gradients of cortical architecture capture visual representations and behavior across the lifespan",
-     "link": "https://elifesciences.org/articles/102095",
-     "date": "2026-10-30T00:00:00+00:00"
-    },
-    {
-     "title": "Oxytocin neurons signal state-dependent transitions from rest to thermogenesis and behavioral arousal",
-     "link": "https://elifesciences.org/articles/108212",
-     "date": "2026-10-30T00:00:00+00:00"
-    },
-    {
-     "title": "Glutamate receptor composition at <i>Drosophila</i> neuromuscular junctions depends on developmental stage and muscle identity",
-     "link": "https://elifesciences.org/articles/111371",
-     "date": "2026-10-30T00:00:00+00:00"
-    },
-    {
-     "title": "Fitness level, but not sex, affects exercise-induced pain modulation",
-     "link": "https://elifesciences.org/articles/109061",
-     "date": "2026-10-30T00:00:00+00:00"
-    },
-    {
-     "title": "Compensation of hyperexcitability with simulation-based inference",
-     "link": "https://elifesciences.org/articles/107045",
-     "date": "2026-10-30T00:00:00+00:00"
+     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
+     "link": "https://elifesciences.org/articles/109742",
+     "date": "2026-11-06T00:00:00+00:00"
     }
    ]
   }
@@ -1803,6 +1652,11 @@
      "date": "2026-11-30T04:24:58+00:00"
     },
     {
+     "title": "a8.3.0",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/a8.3.0",
+     "date": "2026-11-30T04:24:58+00:00"
+    },
+    {
      "title": "dev_nightly_tests_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
      "date": "2026-11-28T05:12:42+00:00"
@@ -1835,11 +1689,6 @@
     {
      "title": "dev_nightly_build_ub22",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
-     "title": "dev_nightly_build_rok9",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
      "date": "2026-11-28T05:12:42+00:00"
     }
    ]
