@@ -15,10 +15,10 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 | [Brain Inspired (podcast)](https://braininspired.co/feed/) | [braininspired.co](https://braininspired.co/) |  | Paul Middlebrooks |
 | [Nature Mental Health](https://www.nature.com/natmentalhealth.rss) | [www.nature.com/natmentalhealth](https://www.nature.com/natmentalhealth/) | 2026-11-30 |  |
 | [Translational Psychiatry](https://www.nature.com/tp.rss) | [www.nature.com/tp](https://www.nature.com/tp/) | 2026-11-29 |  |
-| [Molecular Psychiatry](https://www.nature.com/mp.rss) | [www.nature.com/mp](https://www.nature.com/mp/) | 2026-11-30 |  |
+| [Molecular Psychiatry](https://www.nature.com/mp.rss) | [www.nature.com/mp](https://www.nature.com/mp/) | 2026-12-01 |  |
 | [Biological Psychiatry (SOBP)](https://www.biologicalpsychiatryjournal.com/current.rss) | [www.biologicalpsychiatryjournal.com](https://www.biologicalpsychiatryjournal.com/) | 2027-01-01 | SOBP's journal |
 | [Biological Psychiatry: CNNI](https://www.biologicalpsychiatrycnni.org/current.rss) | [www.biologicalpsychiatrycnni.org](https://www.biologicalpsychiatrycnni.org/) | 2026-11-26 | Cognitive Neuroscience and Neuroimaging |
-| [PLOS Computational Biology](https://journals.plos.org/ploscompbiol/feed/atom) | [journals.plos.org/ploscompbiol](https://journals.plos.org/ploscompbiol/) | 2026-11-30 |  |
+| [PLOS Computational Biology](https://journals.plos.org/ploscompbiol/feed/atom) | [journals.plos.org/ploscompbiol](https://journals.plos.org/ploscompbiol/) | 2026-12-01 |  |
 | [eLife: Neuroscience](https://elifesciences.org/rss/subject/neuroscience.xml) | [elifesciences.org/subjects/neuroscience](https://elifesciences.org/subjects/neuroscience) | 2026-12-01 |  |
 
 ## Neuroimaging
@@ -30,12 +30,12 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 | [Brainder (Anderson Winkler)](https://brainder.org/feed/) | [brainder.org](https://brainder.org/) | 2026-09-08 |  |
 | [practiCal fMRI](https://practicalfmri.blogspot.com/feeds/posts/default) | [practicalfmri.blogspot.com](https://practicalfmri.blogspot.com/) | 2026-06-04 |  |
 | [MNE-Python releases](https://github.com/mne-tools/mne-python/releases.atom) | [mne.tools](https://mne.tools/) | 2026-09-11 |  |
-| [nilearn releases](https://github.com/nilearn/nilearn/releases.atom) | [nilearn.github.io](https://nilearn.github.io/) | 2026-09-04 |  |
-| [FreeSurfer releases](https://github.com/freesurfer/freesurfer/releases.atom) | [surfer.nmr.mgh.harvard.edu](https://surfer.nmr.mgh.harvard.edu/) | 2026-11-30 |  |
+| [nilearn releases](https://github.com/nilearn/nilearn/releases.atom) | [nilearn.github.io](https://nilearn.github.io/) | 2026-12-01 |  |
+| [FreeSurfer releases](https://github.com/freesurfer/freesurfer/releases.atom) | [surfer.nmr.mgh.harvard.edu](https://surfer.nmr.mgh.harvard.edu/) | 2026-12-01 |  |
 | [OpenNeuro (GitHub releases)](https://github.com/OpenNeuroOrg/openneuro/releases.atom) | [openneuro.org](https://openneuro.org/) | 2026-11-09 |  |
 | [NeuroImage](https://rss.sciencedirect.com/publication/science/10538119) | [www.sciencedirect.com/journal/neuroimage](https://www.sciencedirect.com/journal/neuroimage) |  |  |
 | [Brainhack](https://brainhack.org/feed.xml) | [brainhack.org](https://brainhack.org/) | 2025-09-11 |  |
-| [DANDI (GitHub releases)](https://github.com/dandi/dandi-cli/releases.atom) | [dandiarchive.org](https://dandiarchive.org/) | 2026-11-23 | neurophysiology data archive |
+| [DANDI (GitHub releases)](https://github.com/dandi/dandi-cli/releases.atom) | [dandiarchive.org](https://dandiarchive.org/) | 2026-12-01 | neurophysiology data archive |
 
 ## Neuromodulation
 

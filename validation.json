@@ -304,9 +304,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-11-30T00:00:00+00:00",
+   "latest": "2026-12-01T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Buprenorphine exerts dual counter-regulatory and remodeling effects on fentanyl-associated dmPFC transcriptional changes linked to relapse vulnerability",
+     "link": "https://www.nature.com/articles/s41380-026-03973-x",
+     "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
+     "title": "The psychiatric disease-associated human-specific common Val66Met polymorphism in BDNF modulates neurodevelopment and function of human neurons",
+     "link": "https://www.nature.com/articles/s41380-026-03904-w",
+     "date": "2026-12-01T00:00:00+00:00"
+    },
     {
      "title": "Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
      "link": "https://www.nature.com/articles/s41380-026-03959-9",
@@ -336,16 +346,6 @@
      "title": "Blunted modulation of hierarchical brain organization in opioid use disorder",
      "link": "https://www.nature.com/articles/s41380-026-03965-x",
      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "A staged microstructural mechanism of electroconvulsive therapy: disruption, potentiation, and rewiring",
-     "link": "https://www.nature.com/articles/s41380-026-03975-9",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "Epigenetic enzymes in autism spectrum disorder: a brain imaging study",
-     "link": "https://www.nature.com/articles/s41380-026-03978-6",
-     "date": "2026-11-26T00:00:00+00:00"
     }
    ]
   },
@@ -783,9 +783,29 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-11-30T14:00:00+00:00",
+   "latest": "2026-12-01T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Correction: Fast and interpretable quantification of biological shape heterogeneity via stratified Wasserstein kernel",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "Exploring the ubiquitination modification regulatory network in osteoarthritis using AI models",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014967",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "Assembling ensembles: A typology for approaches across disciplines",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014964",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "Ten simple rules for inclusively supporting attendance and engagement in higher education",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014961",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
     {
      "title": "Modeling sodium transport in kidney tubuloids - A pilot computational study",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015002",
@@ -915,26 +935,6 @@
      "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014932",
      "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-     "title": "Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014929",
-     "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-     "title": "Ionic condition-dependent allostery shapes ribosomal dynamics",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014977",
-     "date": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "title": "A hybrid mixture approach for clustering and characterizing biomedical data",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014974",
-     "date": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "title": "Inferring population-level physiologically based model parameters for sleep in infancy and young childhood",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014960",
-     "date": "2026-11-20T14:00:00+00:00"
     }
    ]
   },
@@ -1666,9 +1666,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from nilearn",
-   "latest": "2026-09-04T08:12:50+00:00",
+   "latest": "2026-12-01T13:25:37+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "0.15.0rc0",
+     "link": "https://github.com/nilearn/nilearn/releases/tag/0.15.0rc0",
+     "date": "2026-12-01T13:25:37+00:00"
+    },
     {
      "title": "0.14.1",
      "link": "https://github.com/nilearn/nilearn/releases/tag/0.14.1",
@@ -1705,19 +1710,14 @@
      "date": "2025-06-21T07:20:53+00:00"
     },
     {
-     "title": "0.11.1",
-     "link": "https://github.com/nilearn/nilearn/releases/tag/0.11.1",
-     "date": "2024-12-23T09:33:25+00:00"
+     "title": "0.11.3",
+     "link": "https://github.com/nilearn/nilearn/releases/tag/0.11.3",
+     "date": "2025-03-28T10:53:01+00:00"
     },
     {
-     "title": "0.11.0",
-     "link": "https://github.com/nilearn/nilearn/releases/tag/0.11.0",
-     "date": "2024-12-03T10:53:41+00:00"
-    },
-    {
-     "title": "0.10.4",
-     "link": "https://github.com/nilearn/nilearn/releases/tag/0.10.4",
-     "date": "2024-04-09T13:06:52+00:00"
+     "title": "0.11.2",
+     "link": "https://github.com/nilearn/nilearn/releases/tag/0.11.2",
+     "date": "2025-03-28T10:53:01+00:00"
     }
    ]
   },
@@ -1729,9 +1729,19 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from freesurfer",
-   "latest": "2026-11-30T04:24:58+00:00",
+   "latest": "2026-12-01T11:36:15+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "dev_nightly_tests_darwin_arm64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_arm64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
     {
      "title": "dev_nightly_tests_darwin_x86_64",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
@@ -1768,18 +1778,8 @@
      "date": "2026-11-28T05:12:42+00:00"
     },
     {
-     "title": "dev_nightly_tests_darwin_arm64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
      "title": "dev_nightly_build_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
-     "title": "dev_nightly_build_ub22",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
      "date": "2026-11-28T05:12:42+00:00"
     }
    ]
@@ -1930,9 +1930,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from dandi-cli",
-   "latest": "2026-11-23T13:14:55+00:00",
+   "latest": "2026-12-01T19:07:56+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "0.84.0",
+     "link": "https://github.com/dandi/dandi-cli/releases/tag/0.84.0",
+     "date": "2026-12-01T19:07:56+00:00"
+    },
     {
      "title": "0.83.0",
      "link": "https://github.com/dandi/dandi-cli/releases/tag/0.83.0",
@@ -1977,11 +1982,6 @@
      "title": "0.76.8",
      "link": "https://github.com/dandi/dandi-cli/releases/tag/0.76.8",
      "date": "2026-07-28T01:20:32+00:00"
-    },
-    {
-     "title": "0.76.7",
-     "link": "https://github.com/dandi/dandi-cli/releases/tag/0.76.7",
-     "date": "2026-07-10T19:01:32+00:00"
     }
    ]
   }
@@ -2561,7 +2561,7 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-01T12:30:02+00:00",
+   "latest": "2026-12-01T13:12:27+00:00",
    "status": 200,
    "items": [
     {
@@ -2573,6 +2573,11 @@
      "title": "",
      "link": "http://scripting.com/2026/12/01.html#a123002",
      "date": "2026-12-01T12:30:02+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/01.html#a131227",
+     "date": "2026-12-01T13:12:27+00:00"
     },
     {
      "title": "",
@@ -2758,11 +2763,6 @@
      "title": "lobste.rs discussion re BonBon",
      "link": "http://scripting.com/2026/11/23/150103.html?title=lobstersDiscussionReBonbon",
      "date": "2026-11-23T15:01:03+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/22.html#a151736",
-     "date": "2026-11-22T15:17:36+00:00"
     }
    ]
   },
