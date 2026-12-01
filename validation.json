@@ -783,9 +783,59 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-11-25T14:00:00+00:00",
+   "latest": "2026-11-30T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Modeling sodium transport in kidney tubuloids - A pilot computational study",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015002",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Multiscale learning and topological analysis across complex postures enable robust nematode size quantification in pharmacological assays",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014998",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Coupling mathematical modeling with a novel human intestinal stem cell system to understand feedback regulation during planar cell polarity",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014980",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Sequence control of hydration structure and dynamics in peptide condensates",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014978",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014958",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Epidemic reproduction numbers in spatial networks",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014947",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014876",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Functional data analysis of spatial clustering identifies prognostic T cell patterns in ovarian cancer",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014519",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "PhagePickr: A bacteria-centric computational tool for designing resistance-aware phage cocktails",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014150",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
+    {
+     "title": "Microbial cell-adaptive segmentation in quantitative phase imaging",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013738",
+     "date": "2026-11-30T14:00:00+00:00"
+    },
     {
      "title": "A discovery of emergent drivers pipeline uncovers parameter hierarchies in spatiotemporal agent-based tumor models",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014995",
@@ -885,56 +935,6 @@
      "title": "Inferring population-level physiologically based model parameters for sleep in infancy and young childhood",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014960",
      "date": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "title": "Rollout models of human planning with exact action probabilities",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014945",
-     "date": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "title": "Simulation-guided design of exotendons to reduce the energetic cost of running",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014203",
-     "date": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "title": "Pupil dynamics reflect uncertainty-driven adjustments of probability learning",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014064",
-     "date": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "title": "AlphaInterp: Revealing how AlphaFold 3 processes structure, confidence, and evolutionary information",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014981",
-     "date": "2026-11-19T14:00:00+00:00"
-    },
-    {
-     "title": "Gray bats heighten their response to social cues when navigating group flight in environments with obstacles",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014900",
-     "date": "2026-11-19T14:00:00+00:00"
-    },
-    {
-     "title": "A statistical framework to identify gene-gene interactions underlying multiple dichotomous phenotypes from genotype data",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014962",
-     "date": "2026-11-18T14:00:00+00:00"
-    },
-    {
-     "title": "Aging out of the blue: Region-specific epigenetic clock calibration for a blue zone with the DNAm SuperLearner",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014949",
-     "date": "2026-11-18T14:00:00+00:00"
-    },
-    {
-     "title": "Storing long-lived memories via molecular error correction: A minimal mathematical model of Crick\u2019s memory switch",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014948",
-     "date": "2026-11-18T14:00:00+00:00"
-    },
-    {
-     "title": "Radiopharmaceutical therapy for metastatic prostate cancer: Insights from mechanistic modeling and <i>in silico</i> trials",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013847",
-     "date": "2026-11-18T14:00:00+00:00"
-    },
-    {
-     "title": "TopoPPI: A geometry-aware platform for visualization and low-distortion mapping of protein-protein interaction interfaces",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014963",
-     "date": "2026-11-17T14:00:00+00:00"
     }
    ]
   },
@@ -950,13 +950,13 @@
    "status": 200,
    "items": [
     {
-     "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
-     "link": "https://elifesciences.org/articles/111303",
+     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+     "link": "https://elifesciences.org/articles/111731",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
-     "link": "https://elifesciences.org/articles/111731",
+     "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+     "link": "https://elifesciences.org/articles/111303",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -975,13 +975,13 @@
      "date": "2026-11-25T00:00:00+00:00"
     },
     {
-     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
-     "link": "https://elifesciences.org/articles/91258",
+     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
+     "link": "https://elifesciences.org/articles/107990",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
-     "link": "https://elifesciences.org/articles/107990",
+     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
+     "link": "https://elifesciences.org/articles/91258",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
@@ -995,11 +995,6 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
      "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
      "link": "https://elifesciences.org/articles/110245",
      "date": "2026-11-20T00:00:00+00:00"
@@ -1007,6 +1002,11 @@
     {
      "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
      "link": "https://elifesciences.org/articles/111304",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1020,8 +1020,8 @@
      "date": "2026-11-19T00:00:00+00:00"
     },
     {
-     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
-     "link": "https://elifesciences.org/articles/107980",
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
@@ -1030,14 +1030,9 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
+     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
+     "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
-     "link": "https://elifesciences.org/articles/111297",
-     "date": "2026-11-17T00:00:00+00:00"
     },
     {
      "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
@@ -1050,13 +1045,18 @@
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
-     "link": "https://elifesciences.org/articles/110559",
-     "date": "2026-11-12T00:00:00+00:00"
+     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
+     "link": "https://elifesciences.org/articles/111297",
+     "date": "2026-11-17T00:00:00+00:00"
     },
     {
      "title": "Learning-associated flexibility of cortical taste coding is impaired in <i>Shank3</i> knockout mice",
      "link": "https://elifesciences.org/articles/108988",
+     "date": "2026-11-12T00:00:00+00:00"
+    },
+    {
+     "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
+     "link": "https://elifesciences.org/articles/110559",
      "date": "2026-11-12T00:00:00+00:00"
     },
     {
@@ -1075,6 +1075,16 @@
      "date": "2026-11-09T00:00:00+00:00"
     },
     {
+     "title": "The hypoxic response extends lifespan through a bioaminergic and peptidergic neural circuit",
+     "link": "https://elifesciences.org/articles/107651",
+     "date": "2026-11-06T00:00:00+00:00"
+    },
+    {
+     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
+     "link": "https://elifesciences.org/articles/109742",
+     "date": "2026-11-06T00:00:00+00:00"
+    },
+    {
      "title": "The resource elasticity of control",
      "link": "https://elifesciences.org/articles/105507",
      "date": "2026-11-06T00:00:00+00:00"
@@ -1085,9 +1095,59 @@
      "date": "2026-11-06T00:00:00+00:00"
     },
     {
-     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
-     "link": "https://elifesciences.org/articles/109742",
-     "date": "2026-11-06T00:00:00+00:00"
+     "title": "Spectraplakin is required for dendritic microtubule organization via a tip-based mechanism in <i>Drosophila</i>",
+     "link": "https://elifesciences.org/articles/108055",
+     "date": "2026-11-05T00:00:00+00:00"
+    },
+    {
+     "title": "Dopaminergic neurons linking threat processing to cardiac modulation and locomotor responses",
+     "link": "https://elifesciences.org/articles/111256",
+     "date": "2026-11-05T00:00:00+00:00"
+    },
+    {
+     "title": "Distinct neural representations of perceptual and numerical absence in the human brain",
+     "link": "https://elifesciences.org/articles/112088",
+     "date": "2026-11-05T00:00:00+00:00"
+    },
+    {
+     "title": "Spyglass is a framework for reproducible and shareable neuroscience research",
+     "link": "https://elifesciences.org/articles/108089",
+     "date": "2026-11-03T00:00:00+00:00"
+    },
+    {
+     "title": "A validated antibody toolbox for ALS research",
+     "link": "https://elifesciences.org/articles/111349",
+     "date": "2026-11-03T00:00:00+00:00"
+    },
+    {
+     "title": "Behavioural and neurogenetic evidence for emotion primitives in the fruit fly <i>Drosophila</i> from an open field test",
+     "link": "https://elifesciences.org/articles/107110",
+     "date": "2026-11-02T00:00:00+00:00"
+    },
+    {
+     "title": "Distinct gradients of cortical architecture capture visual representations and behavior across the lifespan",
+     "link": "https://elifesciences.org/articles/102095",
+     "date": "2026-10-30T00:00:00+00:00"
+    },
+    {
+     "title": "Oxytocin neurons signal state-dependent transitions from rest to thermogenesis and behavioral arousal",
+     "link": "https://elifesciences.org/articles/108212",
+     "date": "2026-10-30T00:00:00+00:00"
+    },
+    {
+     "title": "Glutamate receptor composition at <i>Drosophila</i> neuromuscular junctions depends on developmental stage and muscle identity",
+     "link": "https://elifesciences.org/articles/111371",
+     "date": "2026-10-30T00:00:00+00:00"
+    },
+    {
+     "title": "Fitness level, but not sex, affects exercise-induced pain modulation",
+     "link": "https://elifesciences.org/articles/109061",
+     "date": "2026-10-30T00:00:00+00:00"
+    },
+    {
+     "title": "Compensation of hyperexcitability with simulation-based inference",
+     "link": "https://elifesciences.org/articles/107045",
+     "date": "2026-10-30T00:00:00+00:00"
     }
    ]
   }
@@ -1239,9 +1299,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-11-29T11:50:47+00:00",
+   "latest": "2026-11-30T21:03:38+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Postdoctoral Fellow - fMRI foundation models for movie-watching data (UBC, Vancouver)",
+     "link": "https://neurostars.org/t/postdoctoral-fellow-fmri-foundation-models-for-movie-watching-data-ubc-vancouver/39150",
+     "date": "2026-11-30T21:03:38+00:00"
+    },
     {
      "title": "Retrospective synchronization of Presentation logfiles with scanner acquisition",
      "link": "https://neurostars.org/t/retrospective-synchronization-of-presentation-logfiles-with-scanner-acquisition/39148",
@@ -1386,11 +1451,6 @@
      "title": "Viewing clusters/corrected stats of positives and negatives in SPM or elsewhere?",
      "link": "https://neurostars.org/t/viewing-clusters-corrected-stats-of-positives-and-negatives-in-spm-or-elsewhere/39081",
      "date": "2026-11-04T17:04:32+00:00"
-    },
-    {
-     "title": "Neuro science file conversion gz ftile to volume.csv file",
-     "link": "https://neurostars.org/t/neuro-science-file-conversion-gz-ftile-to-volume-csv-file/39078",
-     "date": "2026-11-04T12:46:48+00:00"
     }
    ]
   },
@@ -2561,9 +2621,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-11-30T17:20:28+00:00",
+   "latest": "2026-11-30T20:14:19+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/11/30.html#a200217",
+     "date": "2026-11-30T20:02:17+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/11/30.html#a201419",
+     "date": "2026-11-30T20:14:19+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/11/30.html#a185508",
+     "date": "2026-11-30T18:55:08+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/11/30.html#a172028",
@@ -2573,6 +2648,11 @@
      "title": "",
      "link": "http://scripting.com/2026/11/30.html#a150317",
      "date": "2026-11-30T15:03:17+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/11/30.html#a185805",
+     "date": "2026-11-30T18:58:05+00:00"
     },
     {
      "title": "",
@@ -2743,26 +2823,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/22.html#a161855",
      "date": "2026-11-22T16:18:55+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/22.html#a175810",
-     "date": "2026-11-22T17:58:10+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/22.html#a182823",
-     "date": "2026-11-22T18:28:23+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/21.html#a153347",
-     "date": "2026-11-21T15:33:47+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/21.html#a154524",
-     "date": "2026-11-21T15:45:24+00:00"
     }
    ]
   },
