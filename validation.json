@@ -153,9 +153,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Nature Mental Health",
-   "latest": "2026-11-30T00:00:00+00:00",
+   "latest": "2026-12-02T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "AI in caregiving: a checklist for families and policymakers",
+     "link": "https://www.nature.com/articles/s44220-026-00762-x",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
     {
      "title": "Incidence of personality disorder and its co-occurrence with self-harm in English general practice",
      "link": "https://www.nature.com/articles/s44220-026-00759-6",
@@ -190,11 +195,6 @@
      "title": "A decision-making framework for neuromodulation modalities in psychiatric disorders",
      "link": "https://www.nature.com/articles/s44220-026-00758-7",
      "date": "2026-11-12T00:00:00+00:00"
-    },
-    {
-     "title": "Distributed EEG phase-resetting dynamics predict depressive symptom severity in untreated adults",
-     "link": "https://www.nature.com/articles/s44220-026-00757-8",
-     "date": "2026-11-05T00:00:00+00:00"
     }
    ]
   },
@@ -206,9 +206,39 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-11-29T00:00:00+00:00",
+   "latest": "2026-12-02T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Generalisable functional imaging classifiers of schizophrenia have multifunctionality as trait, state, and staging biomarkers",
+     "link": "https://www.nature.com/articles/s41398-026-04556-8",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Development of PTSD-like symptoms in susceptible rats is associated with alterations in gut microbiome and barrier proteins",
+     "link": "https://www.nature.com/articles/s41398-026-04528-y",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "How many more schizophrenia proteomic signatures do we need?",
+     "link": "https://www.nature.com/articles/s41398-026-04585-3",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Autistic brain dynamics and responsivity to multi-target pharmaco-challenge with cannabidivarin (CBDV)",
+     "link": "https://www.nature.com/articles/s41398-026-04557-7",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Pre-emptive pharmacogenetic testing in inpatients with major depressive disorder: results from the prePGx randomized controlled trial",
+     "link": "https://www.nature.com/articles/s41398-026-04572-8",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents",
+     "link": "https://www.nature.com/articles/s41398-026-04563-9",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
     {
      "title": "Predicting psychopathology in transitional-age youth through childhood trauma: the mediating role of cognitive insight self-reflectiveness",
      "link": "https://www.nature.com/articles/s41398-026-04591-5",
@@ -217,36 +247,6 @@
     {
      "title": "Neuroligin-1 deficiency in hippocampal CA3 drives sevoflurane-induced cognitive impairment via synaptic and network dysfunction",
      "link": "https://www.nature.com/articles/s41398-026-04569-3",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Antidepressant mechanism and treatment response define distinct hippocampal-amygdala circuit biomarkers during emotional memory in humans",
-     "link": "https://www.nature.com/articles/s41398-026-04580-8",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Acute and chronic postnatal <i>p-</i>cresol exposure induces strain- and sex-dependent neuroimmune and gut microbiome responses in BTBR <i>T</i><sup><i>+</i></sup> <i>Itpr3</i><sup><i>tf</i></sup><i>/J</i> and C57BL/6\u2009J mice",
-     "link": "https://www.nature.com/articles/s41398-026-04552-y",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "The impact of childhood adversity and genetic risk for psychiatric disorders on bipolar disorder subphenotypes",
-     "link": "https://www.nature.com/articles/s41398-026-04564-8",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Internet-based cognitive behavioral therapy for common mental disorders in children and adolescents: a systematic review and meta-analysis of randomized controlled trials",
-     "link": "https://www.nature.com/articles/s41398-026-04581-7",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Multimodal lipid biomarker signatures of cannabis use disorder identified through machine learning analyses",
-     "link": "https://www.nature.com/articles/s41398-026-04584-4",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "High remission rates and visual network normalization in severely traumatized children following medication-free, intensive inpatient psychotherapy",
-     "link": "https://www.nature.com/articles/s41398-026-04558-6",
      "date": "2026-11-27T00:00:00+00:00"
     }
    ]
@@ -910,18 +910,38 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
+     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
+     "link": "https://elifesciences.org/articles/110155",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+     "link": "https://elifesciences.org/articles/108043",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "The time course of neural activity predictive of self-initiated movement",
+     "link": "https://elifesciences.org/articles/109913",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
+     "link": "https://elifesciences.org/articles/112252",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
      "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function",
      "link": "https://elifesciences.org/articles/110827",
      "date": "2026-12-01T00:00:00+00:00"
     },
     {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
+     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+     "link": "https://elifesciences.org/articles/111731",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
-     "link": "https://elifesciences.org/articles/111731",
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -950,19 +970,14 @@
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
      "link": "https://elifesciences.org/articles/113568",
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
-     "date": "2026-11-20T00:00:00+00:00"
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
+     "date": "2026-11-23T00:00:00+00:00"
     },
     {
      "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
@@ -970,13 +985,18 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -990,13 +1010,13 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
+     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
+     "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
-     "link": "https://elifesciences.org/articles/107980",
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
@@ -1005,13 +1025,13 @@
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
-     "link": "https://elifesciences.org/articles/112181",
+     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
+     "link": "https://elifesciences.org/articles/111297",
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
-     "link": "https://elifesciences.org/articles/111297",
+     "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
+     "link": "https://elifesciences.org/articles/112181",
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
@@ -1023,26 +1043,6 @@
      "title": "Learning-associated flexibility of cortical taste coding is impaired in <i>Shank3</i> knockout mice",
      "link": "https://elifesciences.org/articles/108988",
      "date": "2026-11-12T00:00:00+00:00"
-    },
-    {
-     "title": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
-     "link": "https://elifesciences.org/articles/108972",
-     "date": "2026-11-11T00:00:00+00:00"
-    },
-    {
-     "title": "Midbrain somatostatin-expressing cells control pain-suppression during defensive states",
-     "link": "https://elifesciences.org/articles/106826",
-     "date": "2026-11-10T00:00:00+00:00"
-    },
-    {
-     "title": "Dual-feature selectivity enables bidirectional coding in visual cortical neurons",
-     "link": "https://elifesciences.org/articles/109861",
-     "date": "2026-11-09T00:00:00+00:00"
-    },
-    {
-     "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male <i>Drosophila</i>",
-     "link": "https://elifesciences.org/articles/109742",
-     "date": "2026-11-06T00:00:00+00:00"
     }
    ]
   }
@@ -1194,9 +1194,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-02T10:49:45+00:00",
+   "latest": "2026-12-02T15:16:08+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Bids-Eye: A Semantic Search Engine for Openneuro datasets",
+     "link": "https://neurostars.org/t/bids-eye-a-semantic-search-engine-for-openneuro-datasets/39152",
+     "date": "2026-12-02T15:16:08+00:00"
+    },
     {
      "title": "Further analyses on graph/network analysis",
      "link": "https://neurostars.org/t/further-analyses-on-graph-network-analysis/39151",
@@ -1341,11 +1346,6 @@
      "title": "ST School 2027 (Valpara\u00edso, Chile, Jan 18\u201322): hands-on tractography workshop, registration open",
      "link": "https://neurostars.org/t/st-school-2027-valparaiso-chile-jan-18-22-hands-on-tractography-workshop-registration-open/39085",
      "date": "2026-11-05T21:24:06+00:00"
-    },
-    {
-     "title": "Targeting GSoC 2027 with INCF",
-     "link": "https://neurostars.org/t/targeting-gsoc-2027-with-incf/39083",
-     "date": "2026-11-05T03:51:04+00:00"
     }
    ]
   },
@@ -2516,9 +2516,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-01T13:12:27+00:00",
+   "latest": "2026-12-02T15:51:21+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/02.html#a155121",
+     "date": "2026-12-02T15:51:21+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/02.html#a141528",
+     "date": "2026-12-02T14:15:28+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/01.html#a121450",
@@ -2708,16 +2718,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/23.html#a012412",
      "date": "2026-11-24T01:24:12+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/23.html#a154700",
-     "date": "2026-11-23T15:47:00+00:00"
-    },
-    {
-     "title": "lobste.rs discussion re BonBon",
-     "link": "http://scripting.com/2026/11/23/150103.html?title=lobstersDiscussionReBonbon",
-     "date": "2026-11-23T15:01:03+00:00"
     }
    ]
   },
