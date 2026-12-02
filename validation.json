@@ -787,8 +787,18 @@
    "status": 200,
    "items": [
     {
+     "title": "How much variance does your model explain? A clarifying note on the use of split-half reliability for computing noise ceilings",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014999",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
      "title": "Correction: Fast and interpretable quantification of biological shape heterogeneity via stratified Wasserstein kernel",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "Top-down feedback can explain the existence of working memory traces in early visual cortex",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014982",
      "date": "2026-12-01T14:00:00+00:00"
     },
     {
@@ -804,6 +814,16 @@
     {
      "title": "Ten simple rules for inclusively supporting attendance and engagement in higher education",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014961",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "Topological decoding of grid cell activity via path lifting to covering spaces",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014943",
+     "date": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "The impact of placental structure on haemodynamics and fetal oxygen uptake",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013965",
      "date": "2026-12-01T14:00:00+00:00"
     },
     {
@@ -915,26 +935,6 @@
      "title": "Differential vulnerability of stimulus-locked and persistent gamma oscillations: Implications in schizophrenia",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014374",
      "date": "2026-11-24T14:00:00+00:00"
-    },
-    {
-     "title": "TRAFIKK: Systematic prediction and mechanistic interpretation of anticancer drug synergies",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014307",
-     "date": "2026-11-24T14:00:00+00:00"
-    },
-    {
-     "title": "Statistical analysis of residue contact energies reveals folding determinants of ion channels",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014990",
-     "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-     "title": "Multi-model forecasting of respiratory disease activity in Germany during the 2024\u20132025 season",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014985",
-     "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-     "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014932",
-     "date": "2026-11-23T14:00:00+00:00"
     }
    ]
   },
@@ -2987,9 +2987,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Changelog",
-   "latest": "2026-11-24T17:19:26+00:00",
+   "latest": "2026-12-01T19:35:17+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Comment analytics",
+     "link": "https://ghost.org/changelog/comment-analytics/",
+     "date": "2026-12-01T19:35:17+00:00"
+    },
     {
      "title": "More visibility controls for editor cards",
      "link": "https://ghost.org/changelog/more-visibility-controls-for-editor-cards/",
@@ -3059,11 +3064,6 @@
      "title": "Dynamic filters for members",
      "link": "https://ghost.org/changelog/dynamic-filters-for-members/",
      "date": "2026-06-11T10:37:00+00:00"
-    },
-    {
-     "title": "Expanding your social presence",
-     "link": "https://ghost.org/changelog/expanding-your-social-presence/",
-     "date": "2026-06-04T18:08:12+00:00"
     }
    ]
   },
