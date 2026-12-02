@@ -8,98 +8,53 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-01T00:00:00-05:00",
+   "latest": "2026-12-02T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity",
-     "link": "https://arxiv.org/abs/2611.38540",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Identifying direction and temporal weighting in predictive cognitive maps",
+     "link": "https://arxiv.org/abs/2612.00566",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Curved geometry of collective neural activity across the mouse brain",
-     "link": "https://arxiv.org/abs/2611.38947",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+     "link": "https://arxiv.org/abs/2612.00592",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Minimum Energy Principle for Dynamic Brain Network Interactions",
-     "link": "https://arxiv.org/abs/2611.39115",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Designing for Sonic Beauty: Event-Conserving Sonification through Harmonic Optimization",
+     "link": "https://arxiv.org/abs/2612.00852",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Global Response Normalization in CTNet for Cross-Session Motor Imagery EEG",
-     "link": "https://arxiv.org/abs/2611.39636",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Communicative goals shape the survival of linguistic diversity under social contact",
+     "link": "https://arxiv.org/abs/2612.01160",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Absent from the Brain or Absent from the Recording? Why Reverse Predictivity Alone Cannot Tell",
-     "link": "https://arxiv.org/abs/2611.40116",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Noema: Toward a Digital Visual Brain with One Promptable Model",
+     "link": "https://arxiv.org/abs/2612.01183",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Reproducible Recurrent Patterns in Resting-State Brain Networks",
-     "link": "https://arxiv.org/abs/2611.40171",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "BACE: Behavior-Adaptive Connectivity Estimation from Multi-Region Neural Recordings",
+     "link": "https://arxiv.org/abs/2510.20831",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Benchmarking Geometric Assumptions in Active Learning for Non-Normal Neural Dynamics",
-     "link": "https://arxiv.org/abs/2611.41063",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Necessary conditions for a self-reading loop: a hypothesis with model-dependent indicators, tested on fly connectomes",
+     "link": "https://arxiv.org/abs/2611.23320",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Local credit assignment through short-term synaptic states in spiking networks",
-     "link": "https://arxiv.org/abs/2611.41080",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Neural Simulation-Based Inference for Computational Cognitive Models: A Tutorial",
+     "link": "https://arxiv.org/abs/2611.17608",
+     "date": "2026-12-02T00:00:00-05:00"
     },
     {
-     "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
-     "link": "https://arxiv.org/abs/2611.41630",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
-     "link": "https://arxiv.org/abs/2611.41851",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
-     "link": "https://arxiv.org/abs/2611.38535",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
-     "link": "https://arxiv.org/abs/2508.10057",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "Short-Term Synaptic Plasticity Stabilizes Goal-Conditioned Dynamics in a Prefrontal Cortex-Inspired Reservoir Model for Multistep Goal-Directed Action Planning",
-     "link": "https://arxiv.org/abs/2606.03481",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "History-bearing thalamocortical signals reconstruct and redirect later decisions in a circuit model",
-     "link": "https://arxiv.org/abs/2611.28799",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "Extracting Governing Equations from Latent Dynamics via Multi-View Contrastive Learning",
-     "link": "https://arxiv.org/abs/2606.13260",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
-     "link": "https://arxiv.org/abs/2610.25898",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "A Mathematical Theory of the Jacobian Lens",
-     "link": "https://arxiv.org/abs/2610.31955",
-     "date": "2026-12-01T00:00:00-05:00"
-    },
-    {
-     "title": "From Novel Combinations to Informative Absence: Structural permission, communicative opportunity, and form choice in language learning",
-     "link": "https://arxiv.org/abs/2611.27762",
-     "date": "2026-12-01T00:00:00-05:00"
+     "title": "Decoupling the clocks of learning and computing in spiking neural networks",
+     "link": "https://arxiv.org/abs/2611.34381",
+     "date": "2026-12-02T00:00:00-05:00"
     }
    ]
   },
@@ -111,9 +66,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-01T05:00:49+00:00",
+   "latest": "2026-12-02T05:00:50+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "In naked mole rats, solitary behavior yields social data",
+     "link": "https://www.thetransmitter.org/social-cognition/in-naked-mole-rats-solitary-behavior-yields-social-data/",
+     "date": "2026-12-02T05:00:50+00:00"
+    },
+    {
+     "title": "Brains aren\u2019t computational machines, so what are they?",
+     "link": "https://www.thetransmitter.org/brain-inspired/brains-arent-computational-machines-so-what-are-they/",
+     "date": "2026-12-02T05:00:00+00:00"
+    },
     {
      "title": "Fashionable Danionella fish provide window into regeneration",
      "link": "https://www.thetransmitter.org/neuros-ark/fashionable-danionella-fish-provide-window-into-regeneration/",
@@ -153,16 +118,6 @@
      "title": "Cortical activity toggles between seen, unseen images",
      "link": "https://www.thetransmitter.org/systems-neuroscience/cortical-activity-toggles-between-seen-unseen-images/",
      "date": "2026-11-25T05:00:10+00:00"
-    },
-    {
-     "title": "Detained neuroscientist \u2018holding out strong\u2019",
-     "link": "https://www.thetransmitter.org/community/detained-neuroscientist-holding-out-strong/",
-     "date": "2026-11-24T17:45:25+00:00"
-    },
-    {
-     "title": "Noncoding role of FMR1 transcripts; and more",
-     "link": "https://www.thetransmitter.org/spectrum/noncoding-role-of-fmr1-transcripts-and-more/",
-     "date": "2026-11-24T05:00:24+00:00"
     }
    ]
   },
