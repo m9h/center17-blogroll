@@ -167,6 +167,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Hearts and minds \u2014 cardiometabolic health and depression",
+     "link": "https://www.nature.com/articles/s44220-026-00771-w",
+     "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
      "title": "Mental health care before self-report in disorders of consciousness",
      "link": "https://www.nature.com/articles/s44220-026-00766-7",
      "date": "2026-12-03T00:00:00+00:00"
@@ -200,11 +205,6 @@
      "title": "Bridging depression and cardiovascular disease: shared inflammatory biomarkers from an umbrella review",
      "link": "https://www.nature.com/articles/s44220-026-00765-8",
      "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
-     "title": "Genetic liability to depression has distinctive associations with cardiometabolic diseases",
-     "link": "https://www.nature.com/articles/s44220-026-00749-8",
-     "date": "2026-11-23T00:00:00+00:00"
     }
    ]
   },
@@ -222,6 +222,11 @@
     {
      "title": "The mevalonate pathway and mitochondrial dysfunction in antipsychotic-induced metabolic syndrome: a mini review",
      "link": "https://www.nature.com/articles/s41398-026-04599-x",
+     "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+     "title": "Single-cell RNA sequencing reveals sex-dependent hippocampal transcriptomic alterations in a double-hit model of schizophrenia",
+     "link": "https://www.nature.com/articles/s41398-026-04612-3",
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
@@ -253,11 +258,6 @@
      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents",
      "link": "https://www.nature.com/articles/s41398-026-04563-9",
      "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Predicting psychopathology in transitional-age youth through childhood trauma: the mediating role of cognitive insight self-reflectiveness",
-     "link": "https://www.nature.com/articles/s41398-026-04591-5",
-     "date": "2026-11-29T00:00:00+00:00"
     }
    ]
   },
@@ -269,9 +269,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-12-02T00:00:00+00:00",
+   "latest": "2026-12-03T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
+     "link": "https://www.nature.com/articles/s41380-026-03969-7",
+     "date": "2026-12-03T00:00:00+00:00"
+    },
     {
      "title": "Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study",
      "link": "https://www.nature.com/articles/s41380-026-03960-2",
@@ -306,11 +311,6 @@
      "title": "G Protein \u03b2\u03b3 subunits interaction with the serotonin transporter and regulation of serotonin efflux",
      "link": "https://www.nature.com/articles/s41380-026-03980-y",
      "date": "2026-11-28T00:00:00+00:00"
-    },
-    {
-     "title": "Extracellular vesicles facilitate proteolytic fragmentation and maturation of tau fibrils in alzheimer\u2019s disease",
-     "link": "https://www.nature.com/articles/s41380-026-03967-9",
-     "date": "2026-11-27T00:00:00+00:00"
     }
    ]
   },
@@ -619,7 +619,7 @@
      "date": "2026-10-19T00:00:00+00:00"
     },
     {
-     "title": "Validating gene-brain-behavior associations in autism: A replication study",
+     "title": "Validating Gene-Brain-Behavior Associations in Autism: A Replication Study",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00308-3/fulltext?rss=yes",
      "date": "2026-10-19T00:00:00+00:00"
     },
@@ -911,17 +911,17 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-02T00:00:00+00:00",
+   "latest": "2026-12-03T00:00:00+00:00",
    "status": 200,
    "items": [
     {
-     "title": "The time course of neural activity predictive of self-initiated movement",
-     "link": "https://elifesciences.org/articles/109913",
-     "date": "2026-12-02T00:00:00+00:00"
+     "title": "Auditory cortical feedback signals are modulated during songbird courtship",
+     "link": "https://elifesciences.org/articles/91769",
+     "date": "2026-12-03T00:00:00+00:00"
     },
     {
-     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
-     "link": "https://elifesciences.org/articles/110155",
+     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+     "link": "https://elifesciences.org/articles/108798",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -930,13 +930,18 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
+     "title": "The time course of neural activity predictive of self-initiated movement",
+     "link": "https://elifesciences.org/articles/109913",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
      "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
      "link": "https://elifesciences.org/articles/108043",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
-     "link": "https://elifesciences.org/articles/108798",
+     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
+     "link": "https://elifesciences.org/articles/110155",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -950,13 +955,13 @@
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
+     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+     "link": "https://elifesciences.org/articles/111731",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
-     "link": "https://elifesciences.org/articles/111731",
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -990,8 +995,8 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
-     "link": "https://elifesciences.org/articles/110245",
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1005,8 +1010,8 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
+     "link": "https://elifesciences.org/articles/110245",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1015,8 +1020,8 @@
      "date": "2026-11-19T00:00:00+00:00"
     },
     {
-     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
-     "link": "https://elifesciences.org/articles/107980",
+     "title": "Rhodopsin 7 is an ancestral non-canonical photoreceptor that shapes light-responsive behavior",
+     "link": "https://elifesciences.org/articles/109811",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
@@ -1025,14 +1030,9 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Rhodopsin 7 is an ancestral non-canonical photoreceptor that shapes light-responsive behavior",
-     "link": "https://elifesciences.org/articles/109811",
+     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
+     "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
-     "link": "https://elifesciences.org/articles/111297",
-     "date": "2026-11-17T00:00:00+00:00"
     },
     {
      "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
@@ -1040,14 +1040,14 @@
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
-     "link": "https://elifesciences.org/articles/110625",
+     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
+     "link": "https://elifesciences.org/articles/111297",
      "date": "2026-11-17T00:00:00+00:00"
     },
     {
-     "title": "Learning-associated flexibility of cortical taste coding is impaired in <i>Shank3</i> knockout mice",
-     "link": "https://elifesciences.org/articles/108988",
-     "date": "2026-11-12T00:00:00+00:00"
+     "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
+     "link": "https://elifesciences.org/articles/110625",
+     "date": "2026-11-17T00:00:00+00:00"
     },
     {
      "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
@@ -2526,9 +2526,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-02T15:51:21+00:00",
+   "latest": "2026-12-03T14:26:44+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/03.html#a142644",
+     "date": "2026-12-03T14:26:44+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/03.html#a142616",
+     "date": "2026-12-03T14:26:16+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/02.html#a155121",
@@ -2718,16 +2728,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/23.html#a152823",
      "date": "2026-11-23T15:28:23+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/23.html#a162704",
-     "date": "2026-11-23T16:27:04+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/23.html#a012412",
-     "date": "2026-11-24T01:24:12+00:00"
     }
    ]
   },
