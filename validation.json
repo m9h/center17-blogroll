@@ -163,9 +163,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Nature Mental Health",
-   "latest": "2026-12-02T00:00:00+00:00",
+   "latest": "2026-12-03T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Mental health care before self-report in disorders of consciousness",
+     "link": "https://www.nature.com/articles/s44220-026-00766-7",
+     "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+     "title": "Administrative measures of school environment predict mental health into young adulthood",
+     "link": "https://www.nature.com/articles/s44220-026-00744-z",
+     "date": "2026-12-03T00:00:00+00:00"
+    },
     {
      "title": "AI in caregiving: a checklist for families and policymakers",
      "link": "https://www.nature.com/articles/s44220-026-00762-x",
@@ -195,16 +205,6 @@
      "title": "Genetic liability to depression has distinctive associations with cardiometabolic diseases",
      "link": "https://www.nature.com/articles/s44220-026-00749-8",
      "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
-     "title": "Elucidating the heterogeneity in autism through developmental trajectories",
-     "link": "https://www.nature.com/articles/s44220-026-00755-w",
-     "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "title": "A decision-making framework for neuromodulation modalities in psychiatric disorders",
-     "link": "https://www.nature.com/articles/s44220-026-00758-7",
-     "date": "2026-11-12T00:00:00+00:00"
     }
    ]
   },
@@ -216,9 +216,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-02T00:00:00+00:00",
+   "latest": "2026-12-03T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "The mevalonate pathway and mitochondrial dysfunction in antipsychotic-induced metabolic syndrome: a mini review",
+     "link": "https://www.nature.com/articles/s41398-026-04599-x",
+     "date": "2026-12-03T00:00:00+00:00"
+    },
     {
      "title": "Generalisable functional imaging classifiers of schizophrenia have multifunctionality as trait, state, and staging biomarkers",
      "link": "https://www.nature.com/articles/s41398-026-04556-8",
@@ -253,11 +258,6 @@
      "title": "Predicting psychopathology in transitional-age youth through childhood trauma: the mediating role of cognitive insight self-reflectiveness",
      "link": "https://www.nature.com/articles/s41398-026-04591-5",
      "date": "2026-11-29T00:00:00+00:00"
-    },
-    {
-     "title": "Neuroligin-1 deficiency in hippocampal CA3 drives sevoflurane-induced cognitive impairment via synaptic and network dysfunction",
-     "link": "https://www.nature.com/articles/s41398-026-04569-3",
-     "date": "2026-11-27T00:00:00+00:00"
     }
    ]
   },
@@ -1698,6 +1698,21 @@
    "status": 200,
    "items": [
     {
+     "title": "dev_nightly_tests_ub24",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_ub22",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub22",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_rok9",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok9",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
      "title": "dev_nightly_tests_rok8",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok8",
      "date": "2026-12-01T11:36:15+00:00"
@@ -1713,39 +1728,24 @@
      "date": "2026-12-01T11:36:15+00:00"
     },
     {
+     "title": "dev_nightly_build_ub24",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
+     "title": "dev_nightly_build_ub22",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
+     "title": "dev_nightly_build_rok9",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
+     "date": "2026-12-01T11:36:15+00:00"
+    },
+    {
      "title": "dev_nightly_build_rok8",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
      "date": "2026-12-01T11:36:15+00:00"
-    },
-    {
-     "title": "dev_nightly_build_darwin_x86_64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_x86_64",
-     "date": "2026-12-01T11:36:15+00:00"
-    },
-    {
-     "title": "dev_nightly_build_darwin_arm64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
-     "date": "2026-12-01T11:36:15+00:00"
-    },
-    {
-     "title": "a8.3.0",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/a8.3.0",
-     "date": "2026-11-30T04:24:58+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_ub24",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_ub22",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub22",
-     "date": "2026-11-28T05:12:42+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_rok9",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok9",
-     "date": "2026-11-28T05:12:42+00:00"
     }
    ]
   },
