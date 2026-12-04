@@ -220,6 +220,11 @@
      "date": "2026-12-04T00:00:00+00:00"
     },
     {
+     "title": "Dose\u2013Response effects of cognitive behavioral therapy on quality of life in patients with ADHD: a multilevel meta-analysis and exploratory bayesian dose\u2013response analysis",
+     "link": "https://www.nature.com/articles/s41398-026-04598-y",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
      "title": "The mevalonate pathway and mitochondrial dysfunction in antipsychotic-induced metabolic syndrome: a mini review",
      "link": "https://www.nature.com/articles/s41398-026-04599-x",
      "date": "2026-12-03T00:00:00+00:00"
@@ -247,11 +252,6 @@
     {
      "title": "Autistic brain dynamics and responsivity to multi-target pharmaco-challenge with cannabidivarin (CBDV)",
      "link": "https://www.nature.com/articles/s41398-026-04557-7",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Pre-emptive pharmacogenetic testing in inpatients with major depressive disorder: results from the prePGx randomized controlled trial",
-     "link": "https://www.nature.com/articles/s41398-026-04572-8",
      "date": "2026-12-02T00:00:00+00:00"
     }
    ]
@@ -906,23 +906,18 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-03T00:00:00+00:00",
+   "latest": "2026-12-04T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Multi-nodal regulation of olfactory dishabituation in <i>Drosophila</i>",
+     "link": "https://elifesciences.org/articles/106322",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
     {
      "title": "Auditory cortical feedback signals are modulated during songbird courtship",
      "link": "https://elifesciences.org/articles/91769",
      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
-     "link": "https://elifesciences.org/articles/108043",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
-     "link": "https://elifesciences.org/articles/110155",
-     "date": "2026-12-02T00:00:00+00:00"
     },
     {
      "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
@@ -935,8 +930,18 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
+     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
+     "link": "https://elifesciences.org/articles/110155",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
      "title": "The time course of neural activity predictive of self-initiated movement",
      "link": "https://elifesciences.org/articles/109913",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+     "link": "https://elifesciences.org/articles/108043",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -945,13 +950,13 @@
      "date": "2026-12-01T00:00:00+00:00"
     },
     {
-     "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
-     "link": "https://elifesciences.org/articles/111303",
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
+     "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+     "link": "https://elifesciences.org/articles/111303",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -980,18 +985,18 @@
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
      "link": "https://elifesciences.org/articles/113568",
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1000,13 +1005,13 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1020,13 +1025,13 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
-     "link": "https://elifesciences.org/articles/107980",
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
+     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
+     "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
@@ -1043,11 +1048,6 @@
      "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
      "link": "https://elifesciences.org/articles/110625",
      "date": "2026-11-17T00:00:00+00:00"
-    },
-    {
-     "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
-     "link": "https://elifesciences.org/articles/110559",
-     "date": "2026-11-12T00:00:00+00:00"
     }
    ]
   }
@@ -1199,9 +1199,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-02T19:17:03+00:00",
+   "latest": "2026-12-04T14:22:27+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "BrainChop v5 (brainchop.org) & BrainChop Core v1.1.3 \u2014 zero-dependency CLI/Python/WebGPU 3D segmentation & omnimodal skull stripping",
+     "link": "https://neurostars.org/t/brainchop-v5-brainchop-org-brainchop-core-v1-1-3-zero-dependency-cli-python-webgpu-3d-segmentation-omnimodal-skull-stripping/39154",
+     "date": "2026-12-04T14:22:27+00:00"
+    },
     {
      "title": "Human Neocortical Neurosolver (HNN) v1.0.0 and new model release!",
      "link": "https://neurostars.org/t/human-neocortical-neurosolver-hnn-v1-0-0-and-new-model-release/39153",
@@ -1346,11 +1351,6 @@
      "title": "Be vigilant! - Increasing occurrences of spam on NeuroStars",
      "link": "https://neurostars.org/t/be-vigilant-increasing-occurrences-of-spam-on-neurostars/39089",
      "date": "2026-11-06T15:19:08+00:00"
-    },
-    {
-     "title": "Post-doc vacancy in the SPM team",
-     "link": "https://neurostars.org/t/post-doc-vacancy-in-the-spm-team/39086",
-     "date": "2026-11-06T11:11:02+00:00"
     }
    ]
   },
@@ -2168,9 +2168,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "OpenBCI Community",
-   "latest": "2026-10-23T16:33:39+00:00",
+   "latest": "2026-12-04T17:10:18+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Can we use EEG + AI modding to build self-adapting consumer apps? A proposal, safety boundaries, and proxy lessons",
+     "link": "https://openbci.com/community/can-we-use-eeg-ai-modding-to-build-self-adapting-consumer-apps-a-proposal-safety-boundaries-and-proxy-lessons/",
+     "date": "2026-12-04T17:10:18+00:00"
+    },
     {
      "title": "MEDITACS: Exploring Loving-Kindness and Compassion Meditation with EEG and tACS",
      "link": "https://openbci.com/community/meditacs-exploring-loving-kindness-and-compassion-meditation-with-eeg-and-tacs/",
@@ -2357,19 +2362,14 @@
      "date": "2023-12-20T16:32:03+00:00"
     },
     {
+     "title": "OpenBCI Discovery Program: SentryBOT BCI-CBI",
+     "link": "https://openbci.com/community/openbci-discovery-program-sentrybot-bci-cbi/",
+     "date": "2023-12-19T19:23:18+00:00"
+    },
+    {
      "title": "OPENBCI Discovery Program : MUSE",
      "link": "https://openbci.com/community/openbci-discovery-program-muse/",
      "date": "2023-12-14T20:38:09+00:00"
-    },
-    {
-     "title": "OpenBCI Galea Beta Reveal @ Slush 2023",
-     "link": "https://openbci.com/community/openbci-galea-beta-reveal-slush-2023/",
-     "date": "2023-12-02T18:27:44+00:00"
-    },
-    {
-     "title": "OpenBCI unveils vision for wearable, neuro-powered personal computer at Slush 2023",
-     "link": "https://openbci.com/community/openbci-unveils-vision-for-wearable-neuro-powered-personal-computer-at-slush-2023/",
-     "date": "2023-12-01T14:50:00+00:00"
     }
    ]
   },
@@ -2521,9 +2521,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-03T21:59:03+00:00",
+   "latest": "2026-12-04T15:31:11+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/04.html#a144853",
+     "date": "2026-12-04T14:48:53+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/04.html#a151720",
+     "date": "2026-12-04T15:17:20+00:00"
+    },
+    {
+     "title": "About the name BonBon",
+     "link": "http://scripting.com/2026/12/04/153111.html?title=aboutTheNameBonbon",
+     "date": "2026-12-04T15:31:11+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/03.html#a142644",
@@ -2708,21 +2723,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/24.html#a162247",
      "date": "2026-11-24T16:22:47+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/24.html#a155718",
-     "date": "2026-11-24T15:57:18+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/24.html#a160157",
-     "date": "2026-11-24T16:01:57+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/24.html#a210810",
-     "date": "2026-11-24T21:08:10+00:00"
     }
    ]
   },
