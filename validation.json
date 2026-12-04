@@ -8,63 +8,58 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-03T00:00:00-05:00",
+   "latest": "2026-12-04T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow",
-     "link": "https://arxiv.org/abs/2612.02908",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+     "link": "https://arxiv.org/abs/2612.05765",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Illusion-image-index: an index of 47,000 visual-illusion images from the web, with model labels checked by a blind human rater",
-     "link": "https://arxiv.org/abs/2612.02924",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
+     "link": "https://arxiv.org/abs/2612.06262",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Cyclic Brain Network Gradients in Epilepsy",
-     "link": "https://arxiv.org/abs/2612.03116",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+     "link": "https://arxiv.org/abs/2612.06281",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Mechanistic Theory of Foraging on a Continuous Resource Landscape",
-     "link": "https://arxiv.org/abs/2612.04161",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
+     "link": "https://arxiv.org/abs/2612.05311",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "How the shape of the STDP window lets one neuron learn repeating spike patterns",
-     "link": "https://arxiv.org/abs/2612.04176",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+     "link": "https://arxiv.org/abs/2612.05334",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Learning interpretable Schur forms of recurrent weight matrices",
-     "link": "https://arxiv.org/abs/2612.02840",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
+     "link": "https://arxiv.org/abs/2612.06084",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Fibration symmetry-breaking supports functional transitions in a brain network engaged in language",
-     "link": "https://arxiv.org/abs/2409.02674",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
+     "link": "https://arxiv.org/abs/2511.08292",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "The Syncytial Mesh Model: Identifying Independent Astroglial Transport Geometry in Neuronal-Ionic Dynamics",
-     "link": "https://arxiv.org/abs/2412.12106",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Encoding syntactic objects and Merge operations in function spaces",
+     "link": "https://arxiv.org/abs/2507.13501",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Self-organized MT Direction Maps Emerge from Spatiotemporal Contrastive Optimization",
-     "link": "https://arxiv.org/abs/2605.11718",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers",
+     "link": "https://arxiv.org/abs/2508.08289",
+     "date": "2026-12-04T00:00:00-05:00"
     },
     {
-     "title": "Global Response Normalization in a Convolutional Transformer Network for Cross-Session Motor Imagery EEG",
-     "link": "https://arxiv.org/abs/2611.39636",
-     "date": "2026-12-03T00:00:00-05:00"
-    },
-    {
-     "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
-     "link": "https://arxiv.org/abs/2611.40116",
-     "date": "2026-12-03T00:00:00-05:00"
+     "title": "The price of knowing how a network computes",
+     "link": "https://arxiv.org/abs/2611.08469",
+     "date": "2026-12-04T00:00:00-05:00"
     }
    ]
   },
@@ -76,9 +71,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-03T05:00:44+00:00",
+   "latest": "2026-12-04T05:00:54+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "New imaging combo uncovers expanded threat-processing network in Drosophila",
+     "link": "https://www.thetransmitter.org/brain-imaging/new-imaging-combo-uncovers-expanded-threat-processing-network-in-drosophila/",
+     "date": "2026-12-04T05:00:54+00:00"
+    },
     {
      "title": "Machine learning tool decodes social behaviors in mice",
      "link": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/",
@@ -123,11 +123,6 @@
      "title": "Preserving neuroscience history, one memoir at a time",
      "link": "https://www.thetransmitter.org/history-of-neuroscience/preserving-neuroscience-history-one-memoir-at-a-time/",
      "date": "2026-11-27T05:00:53+00:00"
-    },
-    {
-     "title": "X chromosome gene may explain autism\u2019s sex bias",
-     "link": "https://www.thetransmitter.org/spectrum/x-chromosome-gene-may-explain-autisms-sex-bias/",
-     "date": "2026-11-26T05:00:27+00:00"
     }
    ]
   },
