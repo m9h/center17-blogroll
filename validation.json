@@ -211,9 +211,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-03T00:00:00+00:00",
+   "latest": "2026-12-04T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Advances and challenges in electrophysiological biomarkers of depression for translational psychiatry",
+     "link": "https://www.nature.com/articles/s41398-026-04555-9",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
     {
      "title": "The mevalonate pathway and mitochondrial dysfunction in antipsychotic-induced metabolic syndrome: a mini review",
      "link": "https://www.nature.com/articles/s41398-026-04599-x",
@@ -247,11 +252,6 @@
     {
      "title": "Pre-emptive pharmacogenetic testing in inpatients with major depressive disorder: results from the prePGx randomized controlled trial",
      "link": "https://www.nature.com/articles/s41398-026-04572-8",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents",
-     "link": "https://www.nature.com/articles/s41398-026-04563-9",
      "date": "2026-12-02T00:00:00+00:00"
     }
    ]
@@ -530,7 +530,7 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
-   "latest": "2026-11-26T00:00:00+00:00",
+   "latest": "2026-12-01T00:00:00+00:00",
    "status": 200,
    "items": [
     {
@@ -1979,9 +1979,34 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-02T00:00:00+00:00",
+   "latest": "2026-12-04T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Spinal cord\u2013computer interfaces for neurorehabilitation: technical challenges and clinical perspectives",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec0d0",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+     "title": "Capacity-controlled EEG denoising: diminishing reconstruction returns on semi-synthetic benchmarks and task-dependent downstream utility",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec595",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+     "title": "Functional muscle connectivity as the indicator of perceived fatigue in manual handling tasks",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec5e3",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+     "title": "Target-label-free cross-dataset monitoring detects failed motor-imagery BCI sessions",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec66d",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+     "title": "Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec6dc",
+     "date": "2026-12-04T00:00:00+00:00"
+    },
     {
      "title": "Axonal spike-count regimes link spinal cord stimulation periodicity to artificial sensory detection and discrimination in rodents",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebbf4",
@@ -2006,31 +2031,6 @@
      "title": "Disentangling homogeneous and heterogeneous representation of human functional connectome via graph learning",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebefe",
      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Long-term stability of cellular-resolution brain-computer interface recordings after stroke",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec32c",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Comprehensive benchmarking of EEG biomarkers for Parkinson\u2019s disease: robustness, reliability, and clinical discriminability across multiple datasets",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe69",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "A translational platform for brain-computer interfaces and adaptive neuromodulation: technical characterization, long-term validation, and implementation of the CorTec Brain Interchange\u2013BCI2000 ecosystem",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec198",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "Space-by-time semi-NMF: a decomposition approach for single-trial neural decoding",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec2a9",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "Lower frequency ECoG features improve longitudinal stability of speech and hand-grasp detection in a patient with progressive ALS",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec049",
-     "date": "2026-11-25T00:00:00+00:00"
     }
    ]
   },
