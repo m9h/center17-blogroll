@@ -748,9 +748,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-02T14:00:00+00:00",
+   "latest": "2026-12-03T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013855",
+     "date": "2026-12-03T14:00:00+00:00"
+    },
     {
      "title": "Correction: FoMo: A unifying theory of visual foraging",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014996",
@@ -895,11 +900,6 @@
      "title": "Beyond profiles: Supervised repeat annotation using protein embeddings",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014994",
      "date": "2026-11-24T14:00:00+00:00"
-    },
-    {
-     "title": "Vascular modelling of peripheral ischaemic disease response",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014970",
-     "date": "2026-11-24T14:00:00+00:00"
     }
    ]
   },
@@ -920,6 +920,16 @@
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
+     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+     "link": "https://elifesciences.org/articles/108043",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
+     "link": "https://elifesciences.org/articles/110155",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
      "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
      "link": "https://elifesciences.org/articles/108798",
      "date": "2026-12-02T00:00:00+00:00"
@@ -935,16 +945,6 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
-     "link": "https://elifesciences.org/articles/108043",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
-     "link": "https://elifesciences.org/articles/110155",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
      "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function",
      "link": "https://elifesciences.org/articles/110827",
      "date": "2026-12-01T00:00:00+00:00"
@@ -955,13 +955,13 @@
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
-     "link": "https://elifesciences.org/articles/111731",
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
+     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+     "link": "https://elifesciences.org/articles/111731",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -975,13 +975,13 @@
      "date": "2026-11-25T00:00:00+00:00"
     },
     {
-     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
-     "link": "https://elifesciences.org/articles/91258",
+     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
+     "link": "https://elifesciences.org/articles/107990",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
-     "link": "https://elifesciences.org/articles/107990",
+     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
+     "link": "https://elifesciences.org/articles/91258",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
@@ -1000,6 +1000,11 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
+     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
+     "link": "https://elifesciences.org/articles/110245",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
      "title": "Cognitive control networks in human and macaque",
      "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
@@ -1007,11 +1012,6 @@
     {
      "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
      "link": "https://elifesciences.org/articles/111304",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
-     "link": "https://elifesciences.org/articles/110245",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1025,13 +1025,13 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
+     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
+     "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
-     "link": "https://elifesciences.org/articles/107980",
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
@@ -2526,7 +2526,7 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-03T14:26:44+00:00",
+   "latest": "2026-12-03T21:59:03+00:00",
    "status": 200,
    "items": [
     {
@@ -2538,6 +2538,11 @@
      "title": "",
      "link": "http://scripting.com/2026/12/03.html#a142616",
      "date": "2026-12-03T14:26:16+00:00"
+    },
+    {
+     "title": "An ad Substack made for me",
+     "link": "http://scripting.com/2026/12/03/215903.html?title=anAdSubstackMadeForMe",
+     "date": "2026-12-03T21:59:03+00:00"
     },
     {
      "title": "",
@@ -2723,11 +2728,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/24.html#a210810",
      "date": "2026-11-24T21:08:10+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/23.html#a152823",
-     "date": "2026-11-23T15:28:23+00:00"
     }
    ]
   },
