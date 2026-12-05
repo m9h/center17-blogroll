@@ -71,9 +71,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-04T05:00:54+00:00",
+   "latest": "2026-12-04T21:41:47+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Princeton labs celebrate release of Eva Yi Xie from ICE detention",
+     "link": "https://www.thetransmitter.org/community/princeton-labs-celebrate-release-of-eva-yi-xie-from-ice-detention/",
+     "date": "2026-12-04T21:41:47+00:00"
+    },
     {
      "title": "New imaging combo uncovers expanded threat-processing network in Drosophila",
      "link": "https://www.thetransmitter.org/brain-imaging/new-imaging-combo-uncovers-expanded-threat-processing-network-in-drosophila/",
@@ -118,11 +123,6 @@
      "title": "Same outcome, different neurobiology: Why the brain\u2019s hidden sex differences matter",
      "link": "https://www.thetransmitter.org/sex-differences-in-the-brain/same-outcome-different-neurobiology-why-the-brains-hidden-sex-differences-matter/",
      "date": "2026-11-30T05:00:31+00:00"
-    },
-    {
-     "title": "Preserving neuroscience history, one memoir at a time",
-     "link": "https://www.thetransmitter.org/history-of-neuroscience/preserving-neuroscience-history-one-memoir-at-a-time/",
-     "date": "2026-11-27T05:00:53+00:00"
     }
    ]
   },
@@ -649,7 +649,7 @@
      "date": "2026-10-09T00:00:00+00:00"
     },
     {
-     "title": "EHR-based machine learning for psychiatric outcomes in youth and young adults: Challenges and opportunities",
+     "title": "Electronic Health Record\u2013Based Machine Learning for Psychiatric Outcomes in Youth and Young Adults: Challenges and Opportunities",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00283-1/fulltext?rss=yes",
      "date": "2026-10-01T00:00:00+00:00"
     },
@@ -743,9 +743,19 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-03T14:00:00+00:00",
+   "latest": "2026-12-04T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "HERITAGE: Hierarchical effects regression with interactions for trait analysis in genetics",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015006",
+     "date": "2026-12-04T14:00:00+00:00"
+    },
+    {
+     "title": "Season-specific influenza transmission dynamics before and after the COVID-19 pandemic in the Republic of Korea: An ensemble Kalman filter approach",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014992",
+     "date": "2026-12-04T14:00:00+00:00"
+    },
     {
      "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013855",
@@ -885,16 +895,6 @@
      "title": "mirCCC: Repression-aware graph learning for miRNA-mediated cell-cell communication inference",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014494",
      "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-     "title": "A structure-derived contact-network responsiveness atlas of human proteins",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014485",
-     "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-     "title": "Beyond profiles: Supervised repeat annotation using protein embeddings",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014994",
-     "date": "2026-11-24T14:00:00+00:00"
     }
    ]
   },
