@@ -8,60 +8,9 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-04T00:00:00-05:00",
+   "latest": null,
    "status": 200,
-   "items": [
-    {
-     "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
-     "link": "https://arxiv.org/abs/2612.05765",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
-     "link": "https://arxiv.org/abs/2612.06262",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-     "link": "https://arxiv.org/abs/2612.06281",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
-     "link": "https://arxiv.org/abs/2612.05311",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
-     "link": "https://arxiv.org/abs/2612.05334",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-     "link": "https://arxiv.org/abs/2612.06084",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
-     "link": "https://arxiv.org/abs/2511.08292",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "Encoding syntactic objects and Merge operations in function spaces",
-     "link": "https://arxiv.org/abs/2507.13501",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers",
-     "link": "https://arxiv.org/abs/2508.08289",
-     "date": "2026-12-04T00:00:00-05:00"
-    },
-    {
-     "title": "The price of knowing how a network computes",
-     "link": "https://arxiv.org/abs/2611.08469",
-     "date": "2026-12-04T00:00:00-05:00"
-    }
-   ]
+   "items": []
   },
   {
    "title": "The Transmitter",
@@ -211,9 +160,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-04T00:00:00+00:00",
+   "latest": "2026-12-05T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Early attentional processing reveals putative neurocognitive profiles of trait emotional eating",
+     "link": "https://www.nature.com/articles/s41398-026-04554-w",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
     {
      "title": "Advances and challenges in electrophysiological biomarkers of depression for translational psychiatry",
      "link": "https://www.nature.com/articles/s41398-026-04555-9",
@@ -248,11 +202,6 @@
      "title": "How many more schizophrenia proteomic signatures do we need?",
      "link": "https://www.nature.com/articles/s41398-026-04585-3",
      "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Autistic brain dynamics and responsivity to multi-target pharmaco-challenge with cannabidivarin (CBDV)",
-     "link": "https://www.nature.com/articles/s41398-026-04557-7",
-     "date": "2026-12-02T00:00:00+00:00"
     }
    ]
   },
@@ -264,9 +213,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-12-03T00:00:00+00:00",
+   "latest": "2026-12-05T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective",
+     "link": "https://www.nature.com/articles/s41380-026-03994-6",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
     {
      "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
      "link": "https://www.nature.com/articles/s41380-026-03969-7",
@@ -301,11 +255,6 @@
      "title": "Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases",
      "link": "https://www.nature.com/articles/s41380-026-03958-w",
      "date": "2026-11-29T00:00:00+00:00"
-    },
-    {
-     "title": "G Protein \u03b2\u03b3 subunits interaction with the serotonin transporter and regulation of serotonin efflux",
-     "link": "https://www.nature.com/articles/s41380-026-03980-y",
-     "date": "2026-11-28T00:00:00+00:00"
     }
    ]
   },
