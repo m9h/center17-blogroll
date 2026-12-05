@@ -169,6 +169,11 @@
      "date": "2026-12-05T00:00:00+00:00"
     },
     {
+     "title": "Daily EEG reveals stage-specific alpha power and functional connectivity modulation across five days of tACS in major depressive disorder",
+     "link": "https://www.nature.com/articles/s41398-026-04579-1",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
+    {
      "title": "Advances and challenges in electrophysiological biomarkers of depression for translational psychiatry",
      "link": "https://www.nature.com/articles/s41398-026-04555-9",
      "date": "2026-12-04T00:00:00+00:00"
@@ -196,11 +201,6 @@
     {
      "title": "Development of PTSD-like symptoms in susceptible rats is associated with alterations in gut microbiome and barrier proteins",
      "link": "https://www.nature.com/articles/s41398-026-04528-y",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "How many more schizophrenia proteomic signatures do we need?",
-     "link": "https://www.nature.com/articles/s41398-026-04585-3",
      "date": "2026-12-02T00:00:00+00:00"
     }
    ]
@@ -1148,9 +1148,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-04T14:22:27+00:00",
+   "latest": "2026-12-05T10:30:40+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Flybrain 0.1.0: open-source whole-CNS spiking simulation on the MaleCNS Drosophila connectome",
+     "link": "https://neurostars.org/t/flybrain-0-1-0-open-source-whole-cns-spiking-simulation-on-the-malecns-drosophila-connectome/39160",
+     "date": "2026-12-05T10:30:40+00:00"
+    },
     {
      "title": "BrainChop v5 (brainchop.org) & BrainChop Core v1.1.3 \u2014 zero-dependency CLI/Python/WebGPU 3D segmentation & omnimodal skull stripping",
      "link": "https://neurostars.org/t/brainchop-v5-brainchop-org-brainchop-core-v1-1-3-zero-dependency-cli-python-webgpu-3d-segmentation-omnimodal-skull-stripping/39154",
@@ -1295,11 +1300,6 @@
      "title": "Missing regions registered in CIFTI but not in NIFTI format",
      "link": "https://neurostars.org/t/missing-regions-registered-in-cifti-but-not-in-nifti-format/39091",
      "date": "2026-11-06T22:41:48+00:00"
-    },
-    {
-     "title": "Be vigilant! - Increasing occurrences of spam on NeuroStars",
-     "link": "https://neurostars.org/t/be-vigilant-increasing-occurrences-of-spam-on-neurostars/39089",
-     "date": "2026-11-06T15:19:08+00:00"
     }
    ]
   },
@@ -1638,58 +1638,58 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from freesurfer",
-   "latest": "2026-12-01T11:36:15+00:00",
+   "latest": "2026-12-04T22:29:44+00:00",
    "status": 200,
    "items": [
     {
      "title": "dev_nightly_tests_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_tests_ub22",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub22",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_tests_rok9",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok9",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_tests_rok8",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok8",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_tests_darwin_x86_64",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_tests_darwin_arm64",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_build_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_build_ub22",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_build_rok9",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     },
     {
      "title": "dev_nightly_build_rok8",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
-     "date": "2026-12-01T11:36:15+00:00"
+     "date": "2026-12-04T22:29:44+00:00"
     }
    ]
   },
