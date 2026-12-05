@@ -169,11 +169,6 @@
      "date": "2026-12-05T00:00:00+00:00"
     },
     {
-     "title": "Daily EEG reveals stage-specific alpha power and functional connectivity modulation across five days of tACS in major depressive disorder",
-     "link": "https://www.nature.com/articles/s41398-026-04579-1",
-     "date": "2026-12-05T00:00:00+00:00"
-    },
-    {
      "title": "Advances and challenges in electrophysiological biomarkers of depression for translational psychiatry",
      "link": "https://www.nature.com/articles/s41398-026-04555-9",
      "date": "2026-12-04T00:00:00+00:00"
@@ -202,6 +197,11 @@
      "title": "Development of PTSD-like symptoms in susceptible rats is associated with alterations in gut microbiome and barrier proteins",
      "link": "https://www.nature.com/articles/s41398-026-04528-y",
      "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "How many more schizophrenia proteomic signatures do we need?",
+     "link": "https://www.nature.com/articles/s41398-026-04585-3",
+     "date": "2026-12-02T00:00:00+00:00"
     }
    ]
   },
@@ -213,14 +213,9 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-12-05T00:00:00+00:00",
+   "latest": "2026-12-03T00:00:00+00:00",
    "status": 200,
    "items": [
-    {
-     "title": "Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective",
-     "link": "https://www.nature.com/articles/s41380-026-03994-6",
-     "date": "2026-12-05T00:00:00+00:00"
-    },
     {
      "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
      "link": "https://www.nature.com/articles/s41380-026-03969-7",
@@ -255,6 +250,11 @@
      "title": "Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases",
      "link": "https://www.nature.com/articles/s41380-026-03958-w",
      "date": "2026-11-29T00:00:00+00:00"
+    },
+    {
+     "title": "G Protein \u03b2\u03b3 subunits interaction with the serotonin transporter and regulation of serotonin efflux",
+     "link": "https://www.nature.com/articles/s41380-026-03980-y",
+     "date": "2026-11-28T00:00:00+00:00"
     }
    ]
   },
@@ -269,6 +269,16 @@
    "latest": "2027-01-01T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01740-3/fulltext?rss=yes",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
+    {
+     "title": "Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01736-1/fulltext?rss=yes",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
     {
      "title": "Associations of Prenatal Cannabis Exposure and Neonatal Brain Development in the HBCD Cohort",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01710-5/fulltext?rss=yes",
@@ -458,16 +468,6 @@
      "title": "Inhibitory control and error processing in Obsessive-Compulsive Disorder: A mega-analysis of task-based fMRI data by the ENIGMA-OCD consortium",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01580-5/fulltext?rss=yes",
      "date": "2026-10-03T00:00:00+00:00"
-    },
-    {
-     "title": "Connection-Level Multi-Omics Reveals Cerebellar-Cortical Dysconnectivity and Divergent Molecular Signatures Across Major Psychiatric Disorders",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01579-9/fulltext?rss=yes",
-     "date": "2026-10-03T00:00:00+00:00"
-    },
-    {
-     "title": "A Ventral Hippocampus\u2013Prefrontal Circuit Mediates the Pro-Extinction Effects of Adult Hippocampal Neurogenesis on Contextual Fear",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01576-3/fulltext?rss=yes",
-     "date": "2026-09-28T00:00:00+00:00"
     }
    ]
   },
@@ -479,9 +479,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
-   "latest": "2026-12-01T00:00:00+00:00",
+   "latest": "2026-12-05T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Extending the Thalamocortical Circuit Framework From Psychosis and Compulsivity to Addiction",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00352-6/fulltext?rss=yes",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
+    {
+     "title": "Enhanced Early Evoked Responses and Posterior Alpha Desynchronization During Emotional Stroop Performance in Obsessive-Compulsive Disorder",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00351-4/fulltext?rss=yes",
+     "date": "2026-12-05T00:00:00+00:00"
+    },
     {
      "title": "Timing-Specific Deviations in Trajectories of Frontoparietal Network Connectivity in Adolescence Precede the Onset of Depression and Anxiety",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00348-4/fulltext?rss=yes",
@@ -671,16 +681,6 @@
      "title": "Adolescent Trajectories of Psychotic-Like Experiences and Autistic Traits and Their Association With Cognition, Environmental Adversity, and White Matter Microstructure in the ABCD Study",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00230-2/fulltext?rss=yes",
      "date": "2026-08-07T00:00:00+00:00"
-    },
-    {
-     "title": "Context-Dependent Activation of the Left Nucleus Accumbens in Reward Anticipation Predicts Clinical Outcome in Adolescents With Subthreshold Depression",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00229-6/fulltext?rss=yes",
-     "date": "2026-08-06T00:00:00+00:00"
-    },
-    {
-     "title": "Computational Phenotyping and Predictive Modeling of Outcomes Using Multimodal Objective Measures in Psychiatry",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00228-4/fulltext?rss=yes",
-     "date": "2026-08-05T00:00:00+00:00"
     }
    ]
   },
@@ -2470,9 +2470,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-04T15:31:11+00:00",
+   "latest": "2026-12-05T15:44:43+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/05.html#a154443",
+     "date": "2026-12-05T15:44:43+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/05.html#a151329",
+     "date": "2026-12-05T15:13:29+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/04.html#a144853",
@@ -2662,16 +2672,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/24.html#a184559",
      "date": "2026-11-24T18:45:59+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/24.html#a175912",
-     "date": "2026-11-24T17:59:12+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/24.html#a162247",
-     "date": "2026-11-24T16:22:47+00:00"
     }
    ]
   },
