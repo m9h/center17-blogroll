@@ -8,9 +8,35 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": null,
+   "latest": "2026-12-07T00:00:00-05:00",
    "status": 200,
-   "items": []
+   "items": [
+    {
+     "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+     "link": "https://arxiv.org/abs/2612.06449",
+     "date": "2026-12-07T00:00:00-05:00"
+    },
+    {
+     "title": "Meditation Induced Modulation of Functional Connectivity",
+     "link": "https://arxiv.org/abs/2612.06460",
+     "date": "2026-12-07T00:00:00-05:00"
+    },
+    {
+     "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+     "link": "https://arxiv.org/abs/2612.06896",
+     "date": "2026-12-07T00:00:00-05:00"
+    },
+    {
+     "title": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+     "link": "https://arxiv.org/abs/2612.07920",
+     "date": "2026-12-07T00:00:00-05:00"
+    },
+    {
+     "title": "Graph-based analysis of inflammatory profiles in New Onset Refractory Status Epilepticus (NORSE)",
+     "link": "https://arxiv.org/abs/2606.24351",
+     "date": "2026-12-07T00:00:00-05:00"
+    }
+   ]
   },
   {
    "title": "The Transmitter",
@@ -20,9 +46,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-04T21:41:47+00:00",
+   "latest": "2026-12-07T05:00:05+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "The universality of geometric computation in brains and machines",
+     "link": "https://www.thetransmitter.org/artificial-intelligence/the-universality-of-geometric-computation-in-brains-and-machines/",
+     "date": "2026-12-07T05:00:05+00:00"
+    },
     {
      "title": "Princeton labs celebrate release of Eva Yi Xie from ICE detention",
      "link": "https://www.thetransmitter.org/community/princeton-labs-celebrate-release-of-eva-yi-xie-from-ice-detention/",
@@ -67,11 +98,6 @@
      "title": "Integrative multi-omic atlas of the human dorsolateral prefrontal cortex; and more",
      "link": "https://www.thetransmitter.org/spectrum/integrative-multi-omic-atlas-of-the-human-dorsolateral-prefrontal-cortex-and-more/",
      "date": "2026-12-01T05:00:05+00:00"
-    },
-    {
-     "title": "Same outcome, different neurobiology: Why the brain\u2019s hidden sex differences matter",
-     "link": "https://www.thetransmitter.org/sex-differences-in-the-brain/same-outcome-different-neurobiology-why-the-brains-hidden-sex-differences-matter/",
-     "date": "2026-11-30T05:00:31+00:00"
     }
    ]
   },
@@ -1928,9 +1954,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-04T00:00:00+00:00",
+   "latest": "2026-12-07T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "REALM: retrospective encoder alignment for LFP modeling",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec6de",
+     "date": "2026-12-07T00:00:00+00:00"
+    },
     {
      "title": "Spinal cord\u2013computer interfaces for neurorehabilitation: technical challenges and clinical perspectives",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec0d0",
@@ -1974,11 +2005,6 @@
     {
      "title": "Bipolar intracortical microstimulation expands the repertoire of neuronal activation patterns",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb67",
-     "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-     "title": "Disentangling homogeneous and heterogeneous representation of human functional connectome via graph learning",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebefe",
      "date": "2026-11-27T00:00:00+00:00"
     }
    ]
