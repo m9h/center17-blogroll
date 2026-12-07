@@ -46,9 +46,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-07T05:00:05+00:00",
+   "latest": "2026-12-07T15:23:57+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "This is your mitochondria on psychedelics",
+     "link": "https://www.thetransmitter.org/psychedelics/this-is-your-mitochondria-on-psychedelics/",
+     "date": "2026-12-07T15:23:57+00:00"
+    },
     {
      "title": "The universality of geometric computation in brains and machines",
      "link": "https://www.thetransmitter.org/artificial-intelligence/the-universality-of-geometric-computation-in-brains-and-machines/",
@@ -93,11 +98,6 @@
      "title": "Global collaboration is a fundamental aspect of science; it\u2019s at risk",
      "link": "https://www.thetransmitter.org/qa/global-collaboration-is-a-fundamental-aspect-of-science-its-at-risk/",
      "date": "2026-12-01T05:00:22+00:00"
-    },
-    {
-     "title": "Integrative multi-omic atlas of the human dorsolateral prefrontal cortex; and more",
-     "link": "https://www.thetransmitter.org/spectrum/integrative-multi-omic-atlas-of-the-human-dorsolateral-prefrontal-cortex-and-more/",
-     "date": "2026-12-01T05:00:05+00:00"
     }
    ]
   },
@@ -881,9 +881,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-04T00:00:00+00:00",
+   "latest": "2026-12-07T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Neural mechanisms of willed attention control",
+     "link": "https://elifesciences.org/articles/110199",
+     "date": "2026-12-07T00:00:00+00:00"
+    },
+    {
+     "title": "Automated behavioral profiling reveals baseline phenotypes in marmosets",
+     "link": "https://elifesciences.org/articles/103586",
+     "date": "2026-12-07T00:00:00+00:00"
+    },
     {
      "title": "Multi-nodal regulation of olfactory dishabituation in <i>Drosophila</i>",
      "link": "https://elifesciences.org/articles/106322",
@@ -895,23 +905,8 @@
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
-     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
-     "link": "https://elifesciences.org/articles/108798",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
-     "link": "https://elifesciences.org/articles/112252",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
      "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
      "link": "https://elifesciences.org/articles/110155",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "The time course of neural activity predictive of self-initiated movement",
-     "link": "https://elifesciences.org/articles/109913",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -920,14 +915,24 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
+     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+     "link": "https://elifesciences.org/articles/108798",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "The time course of neural activity predictive of self-initiated movement",
+     "link": "https://elifesciences.org/articles/109913",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
+     "link": "https://elifesciences.org/articles/112252",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
      "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function",
      "link": "https://elifesciences.org/articles/110827",
      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
-     "date": "2026-11-30T00:00:00+00:00"
     },
     {
      "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
@@ -937,6 +942,11 @@
     {
      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
      "link": "https://elifesciences.org/articles/111731",
+     "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -950,19 +960,14 @@
      "date": "2026-11-25T00:00:00+00:00"
     },
     {
-     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
-     "link": "https://elifesciences.org/articles/107990",
-     "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
      "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
      "link": "https://elifesciences.org/articles/91258",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
-     "link": "https://elifesciences.org/articles/113568",
-     "date": "2026-11-23T00:00:00+00:00"
+     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
+     "link": "https://elifesciences.org/articles/107990",
+     "date": "2026-11-24T00:00:00+00:00"
     },
     {
      "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
@@ -970,8 +975,13 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
+     "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
+     "link": "https://elifesciences.org/articles/113568",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -980,13 +990,13 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1000,28 +1010,18 @@
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
-     "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
      "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
      "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
+     "date": "2026-11-18T00:00:00+00:00"
+    },
+    {
      "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
      "link": "https://elifesciences.org/articles/112181",
-     "date": "2026-11-17T00:00:00+00:00"
-    },
-    {
-     "title": "Hierarchical neural circuit theory of normalization and inter-areal communication",
-     "link": "https://elifesciences.org/articles/111297",
-     "date": "2026-11-17T00:00:00+00:00"
-    },
-    {
-     "title": "Transposons contribute to splice-isoform diversity in the <i>Drosophila</i> brain",
-     "link": "https://elifesciences.org/articles/110625",
      "date": "2026-11-17T00:00:00+00:00"
     }
    ]
@@ -2501,9 +2501,54 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-06T17:55:09+00:00",
+   "latest": "2026-12-07T17:10:27+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a154237",
+     "date": "2026-12-07T15:42:37+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a154727",
+     "date": "2026-12-07T15:47:27+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a155653",
+     "date": "2026-12-07T15:56:53+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a160710",
+     "date": "2026-12-07T16:07:10+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a161340",
+     "date": "2026-12-07T16:13:40+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a164025",
+     "date": "2026-12-07T16:40:25+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a165219",
+     "date": "2026-12-07T16:52:19+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a165732",
+     "date": "2026-12-07T16:57:32+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a171027",
+     "date": "2026-12-07T17:10:27+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/06.html#a175509",
@@ -2658,51 +2703,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/28.html#a162517",
      "date": "2026-11-28T16:25:17+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/28.html#a170615",
-     "date": "2026-11-28T17:06:15+00:00"
-    },
-    {
-     "title": "RSS 2.0 ==> Markdown",
-     "link": "http://scripting.com/2026/11/28/155455.html?title=rss20Markdown",
-     "date": "2026-11-28T15:54:55+00:00"
-    },
-    {
-     "title": "Re-inventing Netscape, not Google Reader",
-     "link": "http://scripting.com/2026/11/28/164659.html?title=reinventingNetscapeNotGoogleReader",
-     "date": "2026-11-28T16:46:59+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/27.html#a160428",
-     "date": "2026-11-27T16:04:28+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/27.html#a164735",
-     "date": "2026-11-27T16:47:35+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/26.html#a174049",
-     "date": "2026-11-26T17:40:49+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/26.html#a194131",
-     "date": "2026-11-26T19:41:31+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/26.html#a193358",
-     "date": "2026-11-26T19:33:58+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/25.html#a144754",
-     "date": "2026-11-25T14:47:54+00:00"
     }
    ]
   },
