@@ -296,6 +296,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01738-5/fulltext?rss=yes",
+     "date": "2026-12-07T00:00:00+00:00"
+    },
+    {
      "title": "Quantifying Ethanol Metabolism by the Human Brain In Vivo with 13C Magnetic Resonance Spectroscopy",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01737-3/fulltext?rss=yes",
      "date": "2026-12-06T00:00:00+00:00"
@@ -489,11 +494,6 @@
      "title": "Maternal immune activation influences social behavior development in a nonhuman primate model",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01582-9/fulltext?rss=yes",
      "date": "2026-10-05T00:00:00+00:00"
-    },
-    {
-     "title": "TMS-Evoked Cortical Reactivity Signatures as a Multidimensional Biomarker of Depression: A TMS-EEG Meta-Analysis from Diagnosis to Prognosis",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01581-7/fulltext?rss=yes",
-     "date": "2026-10-03T00:00:00+00:00"
     }
    ]
   },
@@ -910,13 +910,8 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
-     "link": "https://elifesciences.org/articles/108043",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
-     "link": "https://elifesciences.org/articles/108798",
+     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
+     "link": "https://elifesciences.org/articles/112252",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -925,8 +920,13 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
-     "link": "https://elifesciences.org/articles/112252",
+     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+     "link": "https://elifesciences.org/articles/108043",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+     "link": "https://elifesciences.org/articles/108798",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -1005,6 +1005,11 @@
      "date": "2026-11-19T00:00:00+00:00"
     },
     {
+     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
+     "link": "https://elifesciences.org/articles/113746",
+     "date": "2026-11-18T00:00:00+00:00"
+    },
+    {
      "title": "Rhodopsin 7 is an ancestral non-canonical photoreceptor that shapes light-responsive behavior",
      "link": "https://elifesciences.org/articles/109811",
      "date": "2026-11-18T00:00:00+00:00"
@@ -1012,11 +1017,6 @@
     {
      "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
      "link": "https://elifesciences.org/articles/107980",
-     "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
      "date": "2026-11-18T00:00:00+00:00"
     },
     {
@@ -2006,11 +2006,6 @@
      "title": "Target-label-free cross-dataset monitoring detects failed motor-imagery BCI sessions",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec66d",
      "date": "2026-12-04T00:00:00+00:00"
-    },
-    {
-     "title": "Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec6dc",
-     "date": "2026-12-04T00:00:00+00:00"
     }
    ]
   },
@@ -2501,9 +2496,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-07T17:10:27+00:00",
+   "latest": "2026-12-08T00:05:38+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a233219",
+     "date": "2026-12-07T23:32:19+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a000538",
+     "date": "2026-12-08T00:05:38+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/07.html#a154237",
@@ -2548,6 +2553,11 @@
      "title": "",
      "link": "http://scripting.com/2026/12/07.html#a171027",
      "date": "2026-12-07T17:10:27+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/07.html#a182523",
+     "date": "2026-12-07T18:25:23+00:00"
     },
     {
      "title": "",
@@ -2688,21 +2698,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/29.html#a143420",
      "date": "2026-11-29T14:34:20+00:00"
-    },
-    {
-     "title": "Pieces Joined: Obsidian and BonBon",
-     "link": "http://scripting.com/2026/11/29/150516.html?title=piecesJoinedObsidianAndBonbon",
-     "date": "2026-11-29T15:05:16+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/28.html#a153950",
-     "date": "2026-11-28T15:39:50+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/28.html#a162517",
-     "date": "2026-11-28T16:25:17+00:00"
     }
    ]
   },
