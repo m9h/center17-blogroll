@@ -358,8 +358,18 @@
    "status": 200,
    "items": [
     {
+     "title": "Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health",
+     "link": "https://www.nature.com/articles/s41380-026-03942-4",
+     "date": "2026-12-08T00:00:00+00:00"
+    },
+    {
      "title": "CCL2/CCR2-mediated monocyte-macrophage recruitment drives methamphetamine-induced depressive-like behaviors in male mice under elevated ambient temperature",
      "link": "https://www.nature.com/articles/s41380-026-03979-5",
+     "date": "2026-12-08T00:00:00+00:00"
+    },
+    {
+     "title": "Mapping peripheral inflammation to brain structure and function in depression: a systematic review of MRI evidence",
+     "link": "https://www.nature.com/articles/s41380-026-03981-x",
      "date": "2026-12-08T00:00:00+00:00"
     },
     {
@@ -386,16 +396,6 @@
      "title": "The psychiatric disease-associated human-specific common Val66Met polymorphism in BDNF modulates neurodevelopment and function of human neurons",
      "link": "https://www.nature.com/articles/s41380-026-03904-w",
      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-     "title": "Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
-     "link": "https://www.nature.com/articles/s41380-026-03959-9",
-     "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-     "title": "Neuronal <i>O</i>-GlcNAcylation couples exercise-induced metabolic remodeling to dopaminergic neuroprotection",
-     "link": "https://www.nature.com/articles/s41380-026-03991-9",
-     "date": "2026-11-30T00:00:00+00:00"
     }
    ]
   },
@@ -996,9 +996,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-07T00:00:00+00:00",
+   "latest": "2026-12-08T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Working memory guides perceptual decisions through fast capture and slow drift",
+     "link": "https://elifesciences.org/articles/110055",
+     "date": "2026-12-08T00:00:00+00:00"
+    },
     {
      "title": "Neural mechanisms of willed attention control",
      "link": "https://elifesciences.org/articles/110199",
@@ -1020,13 +1025,8 @@
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
-     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
-     "link": "https://elifesciences.org/articles/110155",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
-     "link": "https://elifesciences.org/articles/112252",
+     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+     "link": "https://elifesciences.org/articles/108798",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -1040,8 +1040,13 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
-     "link": "https://elifesciences.org/articles/108798",
+     "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
+     "link": "https://elifesciences.org/articles/110155",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
+     "link": "https://elifesciences.org/articles/112252",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -1085,18 +1090,18 @@
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
      "link": "https://elifesciences.org/articles/113568",
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1105,13 +1110,13 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1133,11 +1138,6 @@
      "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
      "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "title": "WNK-SPAK/OSR1 signaling pathway facilitates ictal activity via reduced neuronal chloride extrusion rate",
-     "link": "https://elifesciences.org/articles/112181",
-     "date": "2026-11-17T00:00:00+00:00"
     }
    ]
   }
@@ -2611,9 +2611,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-08T00:05:38+00:00",
+   "latest": "2026-12-08T15:24:20+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/08.html#a152420",
+     "date": "2026-12-08T15:24:20+00:00"
+    },
+    {
+     "title": "Change is coming at Scripting News",
+     "link": "http://scripting.com/2026/12/08/142036.html?title=changeIsComingAtScriptingNews",
+     "date": "2026-12-08T14:20:36+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/07.html#a233219",
@@ -2803,16 +2813,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/29.html#a161516",
      "date": "2026-11-29T16:15:16+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/29.html#a150401",
-     "date": "2026-11-29T15:04:01+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/29.html#a143420",
-     "date": "2026-11-29T14:34:20+00:00"
     }
    ]
   },
@@ -3037,9 +3037,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Changelog",
-   "latest": "2026-12-01T19:35:17+00:00",
+   "latest": "2026-12-08T14:57:26+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Member segments",
+     "link": "https://ghost.org/changelog/member-segments/",
+     "date": "2026-12-08T14:57:26+00:00"
+    },
     {
      "title": "Comment analytics",
      "link": "https://ghost.org/changelog/comment-analytics/",
@@ -3109,11 +3114,6 @@
      "title": "Your new admin toolbar",
      "link": "https://ghost.org/changelog/admin-toolbar/",
      "date": "2026-06-18T10:12:31+00:00"
-    },
-    {
-     "title": "Dynamic filters for members",
-     "link": "https://ghost.org/changelog/dynamic-filters-for-members/",
-     "date": "2026-06-11T10:37:00+00:00"
     }
    ]
   },
