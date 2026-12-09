@@ -591,7 +591,7 @@
      "date": "2026-10-12T00:00:00+00:00"
     },
     {
-     "title": "Development of a messenger RNA therapy for schizophrenia",
+     "title": "Development of a Messenger RNA Therapy for Schizophrenia",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01589-1/fulltext?rss=yes",
      "date": "2026-10-11T00:00:00+00:00"
     },
@@ -606,7 +606,7 @@
      "date": "2026-10-05T00:00:00+00:00"
     },
     {
-     "title": "Maternal immune activation influences social behavior development in a nonhuman primate model",
+     "title": "Maternal Immune Activation Influences Social Behavior Development in a Nonhuman Primate Model",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01582-9/fulltext?rss=yes",
      "date": "2026-10-05T00:00:00+00:00"
     }
@@ -833,9 +833,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-04T14:00:00+00:00",
+   "latest": "2026-12-08T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015001",
+     "date": "2026-12-08T14:00:00+00:00"
+    },
     {
      "title": "HERITAGE: Hierarchical effects regression with interactions for trait analysis in genetics",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015006",
@@ -979,11 +984,6 @@
     {
      "title": "Systematic clustering alignment and feature characterization for single-cell omics using ACE-OF-Clust",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014944",
-     "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-     "title": "mirCCC: Repression-aware graph learning for miRNA-mediated cell-cell communication inference",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014494",
      "date": "2026-11-25T14:00:00+00:00"
     }
    ]
