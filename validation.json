@@ -215,6 +215,11 @@
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
+     "title": "The insertion of Neomycin cassette impairs maternal and social behaviors in <i>Arc/Arg3.1</i> knock-out mice",
+     "link": "https://www.nature.com/articles/s41398-026-04590-6",
+     "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
      "title": "Comparative effectiveness of long-acting injectable antipsychotics and clozapine for treatment-resistant schizophrenia: a target trial emulation",
      "link": "https://www.nature.com/articles/s41398-026-04596-0",
      "date": "2026-12-09T00:00:00+00:00"
@@ -242,11 +247,6 @@
     {
      "title": "Clinical correlates of anxiety in parkinson\u2019s disease: a systematic review and meta-analysis",
      "link": "https://www.nature.com/articles/s41398-026-04609-y",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "Autism genes converge on excitatory neurogenesis, implicating RNA-binding proteins and microtubule biology",
-     "link": "https://www.nature.com/articles/s41398-026-04313-x",
      "date": "2026-12-07T00:00:00+00:00"
     }
    ]
@@ -905,6 +905,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
+     "link": "https://elifesciences.org/articles/110788",
+     "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
      "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
      "link": "https://elifesciences.org/articles/112314",
      "date": "2026-12-09T00:00:00+00:00"
@@ -915,13 +920,13 @@
      "date": "2026-12-08T00:00:00+00:00"
     },
     {
-     "title": "Neural mechanisms of willed attention control",
-     "link": "https://elifesciences.org/articles/110199",
+     "title": "Automated behavioral profiling reveals baseline phenotypes in marmosets",
+     "link": "https://elifesciences.org/articles/103586",
      "date": "2026-12-07T00:00:00+00:00"
     },
     {
-     "title": "Automated behavioral profiling reveals baseline phenotypes in marmosets",
-     "link": "https://elifesciences.org/articles/103586",
+     "title": "Neural mechanisms of willed attention control",
+     "link": "https://elifesciences.org/articles/110199",
      "date": "2026-12-07T00:00:00+00:00"
     },
     {
@@ -935,8 +940,8 @@
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
-     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
-     "link": "https://elifesciences.org/articles/108798",
+     "title": "The time course of neural activity predictive of self-initiated movement",
+     "link": "https://elifesciences.org/articles/109913",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -955,8 +960,8 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "The time course of neural activity predictive of self-initiated movement",
-     "link": "https://elifesciences.org/articles/109913",
+     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+     "link": "https://elifesciences.org/articles/108798",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -990,19 +995,14 @@
      "date": "2026-11-25T00:00:00+00:00"
     },
     {
-     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
-     "link": "https://elifesciences.org/articles/107990",
-     "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
      "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
      "link": "https://elifesciences.org/articles/91258",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
+     "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
+     "link": "https://elifesciences.org/articles/107990",
+     "date": "2026-11-24T00:00:00+00:00"
     },
     {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
@@ -1010,8 +1010,13 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1020,13 +1025,13 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
-     "link": "https://elifesciences.org/articles/110245",
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
+     "link": "https://elifesciences.org/articles/110245",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1035,13 +1040,8 @@
      "date": "2026-11-19T00:00:00+00:00"
     },
     {
-     "title": "Correction: Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling",
-     "link": "https://elifesciences.org/articles/113746",
-     "date": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "title": "Rhodopsin 7 is an ancestral non-canonical photoreceptor that shapes light-responsive behavior",
-     "link": "https://elifesciences.org/articles/109811",
+     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
+     "link": "https://elifesciences.org/articles/107980",
      "date": "2026-11-18T00:00:00+00:00"
     }
    ]
