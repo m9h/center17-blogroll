@@ -8,148 +8,53 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-08T00:00:00-05:00",
+   "latest": "2026-12-09T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Umzeit I: Evolution toward Temporal Continuity",
-     "link": "https://arxiv.org/abs/2612.08435",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Regulating the inhibition parameter: a two-timescale control model of numerosity range switching",
+     "link": "https://arxiv.org/abs/2612.12806",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
-     "link": "https://arxiv.org/abs/2612.08577",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Modularity-preserving growth in neural networks",
+     "link": "https://arxiv.org/abs/2612.13240",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "A shape overlap rule that predicts fly wiring also lets networks learn",
-     "link": "https://arxiv.org/abs/2612.09229",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+     "link": "https://arxiv.org/abs/2612.13289",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "Capturing and Assessing Experimentally Altered States of Consciousness With Conversational Agents in Cognitive Neuroscience",
-     "link": "https://arxiv.org/abs/2612.09258",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+     "link": "https://arxiv.org/abs/2612.13658",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "A Group-Theoretic Perspective on Neural Path Integration",
-     "link": "https://arxiv.org/abs/2612.09372",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Closed-form quantification of nonequilibrium in linear Langevin systems",
+     "link": "https://arxiv.org/abs/2612.12076",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "Dopamine dynamics in decision-making processes of the basal ganglia: review, reconciliation, and open problems",
-     "link": "https://arxiv.org/abs/2612.10017",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits",
+     "link": "https://arxiv.org/abs/2612.12218",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "Stimulus-conditioned Flow Matching Captures Shared Variability in Population Spike Trains",
-     "link": "https://arxiv.org/abs/2612.10418",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Connectome-guided qubit layout for a quantum generative model of brain activity",
+     "link": "https://arxiv.org/abs/2612.13528",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
-     "title": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
-     "link": "https://arxiv.org/abs/2612.10634",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Frustrated neurons: Biophysical realization of incompatible timing",
-     "link": "https://arxiv.org/abs/2612.11490",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports",
-     "link": "https://arxiv.org/abs/2612.11605",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Unsupervised Discovery of Individual Differences with Neural Networks",
-     "link": "https://arxiv.org/abs/2612.08260",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "From four electrodes to minutes-ahead forecasts: streaming, transferable and personal EEG models",
-     "link": "https://arxiv.org/abs/2612.09130",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
-     "link": "https://arxiv.org/abs/2612.09309",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Categorical Semantics of Ingressing Patterns",
-     "link": "https://arxiv.org/abs/2612.11091",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Hamiltonian matching emerges from implicit Bayesian inference in self-organising systems",
-     "link": "https://arxiv.org/abs/2311.10216",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Neural Langevin Machine: a local asymmetric learning rule can be creative",
-     "link": "https://arxiv.org/abs/2506.23546",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Behavioral Geometric Supervision Aligns Video Foundation Models with Human Social Perception",
-     "link": "https://arxiv.org/abs/2510.01502",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Not Even Wrong: On the Limits of Prediction as Explanation in Cognitive Science",
-     "link": "https://arxiv.org/abs/2510.03311",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "The Bayesian Origin of the Probability Weighting Function in Human Representation of Probabilities",
-     "link": "https://arxiv.org/abs/2510.04698",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity",
-     "link": "https://arxiv.org/abs/2602.08079",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Plasticity timescale drives distinct computational roles in excitatory-inhibitory circuits",
-     "link": "https://arxiv.org/abs/2509.13867",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "SLIM-Brain: Adaptive Sparse Routing for Voxel-Level fMRI Foundation Models",
-     "link": "https://arxiv.org/abs/2512.21881",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation",
-     "link": "https://arxiv.org/abs/2606.17742",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Increasing Width Allows Greedy Layer-wise Training to Rival End-to-End Backpropagation in Self-Supervised Learning",
-     "link": "https://arxiv.org/abs/2610.00753",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "CogJev: What System One Decision Models Can and Cannot Do on Cognitive Experiments",
-     "link": "https://arxiv.org/abs/2611.00911",
-     "date": "2026-12-08T00:00:00-05:00"
+     "title": "Covariant visual operations in deep networks and modelling of biological vision",
+     "link": "https://arxiv.org/abs/2611.37089",
+     "date": "2026-12-09T00:00:00-05:00"
     },
     {
      "title": "ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models",
      "link": "https://arxiv.org/abs/2611.14035",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "From Novel Combinations to Informative Absence: Structural permission, communicative opportunity, and form choice in language learning",
-     "link": "https://arxiv.org/abs/2611.27762",
-     "date": "2026-12-08T00:00:00-05:00"
-    },
-    {
-     "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
-     "link": "https://arxiv.org/abs/2612.05311",
-     "date": "2026-12-08T00:00:00-05:00"
+     "date": "2026-12-09T00:00:00-05:00"
     }
    ]
   },
@@ -161,9 +66,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-08T05:10:36+00:00",
+   "latest": "2026-12-09T05:00:13+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Estrogen fluctuations shape neural, behavioral flexibility",
+     "link": "https://www.thetransmitter.org/sex-hormones/estrogen-fluctuations-shape-neural-behavioral-flexibility/",
+     "date": "2026-12-09T05:00:13+00:00"
+    },
     {
      "title": "\u2018A Brain for Europe,\u2019 an excerpt",
      "link": "https://www.thetransmitter.org/community/a-brain-for-europe-an-excerpt-mahfoud/",
@@ -208,11 +118,6 @@
      "title": "In naked mole rats, solitary behavior yields social data",
      "link": "https://www.thetransmitter.org/social-cognition/in-naked-mole-rats-solitary-behavior-yields-social-data/",
      "date": "2026-12-02T05:00:50+00:00"
-    },
-    {
-     "title": "Brains aren\u2019t computational machines, so what are they?",
-     "link": "https://www.thetransmitter.org/brain-inspired/brains-arent-computational-machines-so-what-are-they/",
-     "date": "2026-12-02T05:00:00+00:00"
     }
    ]
   },
@@ -301,9 +206,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-08T00:00:00+00:00",
+   "latest": "2026-12-09T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Resiliency to anxiety and substance use in the wake of childhood trauma: The role of reward processing and self-compassion",
+     "link": "https://www.nature.com/articles/s41398-026-04613-2",
+     "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+     "title": "Comparative effectiveness of long-acting injectable antipsychotics and clozapine for treatment-resistant schizophrenia: a target trial emulation",
+     "link": "https://www.nature.com/articles/s41398-026-04596-0",
+     "date": "2026-12-09T00:00:00+00:00"
+    },
     {
      "title": "Mapping transdiagnostic topological disruptions in schizophrenia, bipolar disorder, and major depressive disorder: an individualized structural covariance approach",
      "link": "https://www.nature.com/articles/s41398-026-04603-4",
@@ -333,16 +248,6 @@
      "title": "Autism genes converge on excitatory neurogenesis, implicating RNA-binding proteins and microtubule biology",
      "link": "https://www.nature.com/articles/s41398-026-04313-x",
      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "Early attentional processing reveals putative neurocognitive profiles of trait emotional eating",
-     "link": "https://www.nature.com/articles/s41398-026-04554-w",
-     "date": "2026-12-05T00:00:00+00:00"
-    },
-    {
-     "title": "Multilevel gray\u2013white matter morphological network reorganization in major depressive disorder and schizophrenia",
-     "link": "https://www.nature.com/articles/s41398-026-04578-2",
-     "date": "2026-12-05T00:00:00+00:00"
     }
    ]
   },
@@ -2611,9 +2516,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-08T15:24:20+00:00",
+   "latest": "2026-12-09T01:58:25+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/08.html#a015825",
+     "date": "2026-12-09T01:58:25+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/08.html#a152420",
@@ -2808,11 +2718,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/29.html#a173008",
      "date": "2026-11-29T17:30:08+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/29.html#a161516",
-     "date": "2026-11-29T16:15:16+00:00"
     }
    ]
   },
