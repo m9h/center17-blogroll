@@ -738,9 +738,24 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-08T14:00:00+00:00",
+   "latest": "2026-12-09T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015009",
+     "date": "2026-12-09T14:00:00+00:00"
+    },
+    {
+     "title": "A biologically-grounded cerebellar spiking network model with realistic synaptic transmission captures complex circuit dynamics",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014984",
+     "date": "2026-12-09T14:00:00+00:00"
+    },
+    {
+     "title": "Ten simple rules for running a science-communication roadshow with a mobile research lab",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014877",
+     "date": "2026-12-09T14:00:00+00:00"
+    },
     {
      "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015001",
@@ -875,21 +890,6 @@
      "title": "Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014979",
      "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-     "title": "Protein sequence domain annotation using a language model",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014969",
-     "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-     "title": "Biophysically grounded deep learning improves protein\u2013protein \u0394\u0394<i>G</i> prediction",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014965",
-     "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-     "title": "Systematic clustering alignment and feature characterization for single-cell omics using ACE-OF-Clust",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014944",
-     "date": "2026-11-25T14:00:00+00:00"
     }
    ]
   },
@@ -905,13 +905,13 @@
    "status": 200,
    "items": [
     {
-     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
-     "link": "https://elifesciences.org/articles/110788",
+     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
+     "link": "https://elifesciences.org/articles/112314",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
-     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
-     "link": "https://elifesciences.org/articles/112314",
+     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
+     "link": "https://elifesciences.org/articles/110788",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
@@ -1015,13 +1015,13 @@
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
+     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
+     "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
-     "link": "https://elifesciences.org/articles/113786",
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -2516,9 +2516,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-09T01:58:25+00:00",
+   "latest": "2026-12-10T00:08:14+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/09.html#a235246",
+     "date": "2026-12-09T23:52:46+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/09.html#a000814",
+     "date": "2026-12-10T00:08:14+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/09.html#a000036",
+     "date": "2026-12-10T00:00:36+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/08.html#a015825",
@@ -2703,21 +2718,6 @@
      "title": "",
      "link": "http://scripting.com/2026/11/30.html#a172028",
      "date": "2026-11-30T17:20:28+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/30.html#a150317",
-     "date": "2026-11-30T15:03:17+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/30.html#a185805",
-     "date": "2026-11-30T18:58:05+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/29.html#a173008",
-     "date": "2026-11-29T17:30:08+00:00"
     }
    ]
   },
@@ -2942,9 +2942,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Changelog",
-   "latest": "2026-12-08T14:57:26+00:00",
+   "latest": "2026-12-09T20:38:09+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Editor presence",
+     "link": "https://ghost.org/changelog/editor-presence/",
+     "date": "2026-12-09T20:38:09+00:00"
+    },
     {
      "title": "Member segments",
      "link": "https://ghost.org/changelog/member-segments/",
@@ -3014,11 +3019,6 @@
      "title": "Email sequences for new members",
      "link": "https://ghost.org/changelog/email-sequences-for-new-members/",
      "date": "2026-06-24T13:47:05+00:00"
-    },
-    {
-     "title": "Your new admin toolbar",
-     "link": "https://ghost.org/changelog/admin-toolbar/",
-     "date": "2026-06-18T10:12:31+00:00"
     }
    ]
   },
