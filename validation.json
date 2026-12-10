@@ -8,53 +8,48 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-09T00:00:00-05:00",
+   "latest": "2026-12-10T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Regulating the inhibition parameter: a two-timescale control model of numerosity range switching",
-     "link": "https://arxiv.org/abs/2612.12806",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+     "link": "https://arxiv.org/abs/2612.15354",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "Modularity-preserving growth in neural networks",
-     "link": "https://arxiv.org/abs/2612.13240",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "Between-system dependencies: the block level of higher-order interactions in network physiology",
+     "link": "https://arxiv.org/abs/2612.15122",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
-     "link": "https://arxiv.org/abs/2612.13289",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks",
+     "link": "https://arxiv.org/abs/2612.15302",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-     "link": "https://arxiv.org/abs/2612.13658",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+     "link": "https://arxiv.org/abs/2612.06281",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "Closed-form quantification of nonequilibrium in linear Langevin systems",
-     "link": "https://arxiv.org/abs/2612.12076",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
+     "link": "https://arxiv.org/abs/2612.08577",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits",
-     "link": "https://arxiv.org/abs/2612.12218",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "Sampling on Discrete Spaces with Temporal Point Processes",
+     "link": "https://arxiv.org/abs/2603.09089",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "Connectome-guided qubit layout for a quantum generative model of brain activity",
-     "link": "https://arxiv.org/abs/2612.13528",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "Phase-based spatial ordinal patterns for characterizing oscillatory dynamics",
+     "link": "https://arxiv.org/abs/2608.17196",
+     "date": "2026-12-10T00:00:00-05:00"
     },
     {
-     "title": "Covariant visual operations in deep networks and modelling of biological vision",
-     "link": "https://arxiv.org/abs/2611.37089",
-     "date": "2026-12-09T00:00:00-05:00"
-    },
-    {
-     "title": "ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models",
-     "link": "https://arxiv.org/abs/2611.14035",
-     "date": "2026-12-09T00:00:00-05:00"
+     "title": "An Indirect Behavioral-Level Examination of Brain Entanglement and Prospects for Human-Brain-like AGI Architectures",
+     "link": "https://arxiv.org/abs/2609.09226",
+     "date": "2026-12-10T00:00:00-05:00"
     }
    ]
   },
@@ -66,9 +61,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-09T05:00:13+00:00",
+   "latest": "2026-12-10T05:00:55+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Pangenome study uncovers new variants in genes linked to autism",
+     "link": "https://www.thetransmitter.org/spectrum/pangenome-study-uncovers-new-variants-in-genes-linked-to-autism/",
+     "date": "2026-12-10T05:00:55+00:00"
+    },
     {
      "title": "Estrogen fluctuations shape neural, behavioral flexibility",
      "link": "https://www.thetransmitter.org/sex-hormones/estrogen-fluctuations-shape-neural-behavioral-flexibility/",
@@ -113,11 +113,6 @@
      "title": "Contrary to news report, Doris Tsao \u2018not moving to China\u2019",
      "link": "https://www.thetransmitter.org/community/contrary-to-news-report-doris-tsao-not-moving-to-china/",
      "date": "2026-12-02T20:45:03+00:00"
-    },
-    {
-     "title": "In naked mole rats, solitary behavior yields social data",
-     "link": "https://www.thetransmitter.org/social-cognition/in-naked-mole-rats-solitary-behavior-yields-social-data/",
-     "date": "2026-12-02T05:00:50+00:00"
     }
    ]
   },
