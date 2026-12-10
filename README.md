@@ -46,7 +46,7 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 | [Journal of Neural Engineering](https://iopscience.iop.org/journal/rss/1741-2552) | [iopscience.iop.org/journal/1741-2552](https://iopscience.iop.org/journal/1741-2552) | 2026-12-09 |  |
 | [SimNIBS releases](https://github.com/simnibs/simnibs/releases.atom) | [simnibs.github.io/simnibs](https://simnibs.github.io/simnibs/) | 2026-03-03 |  |
 | [TI-Toolbox releases](https://github.com/idossha/TI-Toolbox/releases.atom) | [github.com/idossha/TI-Toolbox](https://github.com/idossha/TI-Toolbox) | 2026-11-03 | temporal interference |
-| [OpenBCI blog](https://openbci.com/community/feed/) | [openbci.com/community](https://openbci.com/community/) | 2026-12-04 |  |
+| [OpenBCI blog](https://openbci.com/community/feed/) | [openbci.com/community](https://openbci.com/community/) | 2026-12-10 |  |
 | [NeuroTechX (Medium)](https://medium.com/feed/neurotechx) | [neurotechx.com](https://neurotechx.com/) | 2026-11-09 |  |
 | [IEEE Brain](https://brain.ieee.org/feed/) | [brain.ieee.org](https://brain.ieee.org/) | 2026-09-23 |  |
 
@@ -57,7 +57,7 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 | [Center17](https://center17.org/rss/) | [center17.org](https://center17.org/) |  | this blog |
 | [Scripting News (Dave Winer)](http://scripting.com/rss.xml) | [scripting.com](http://scripting.com/) | 2026-12-10 | RSS, OPML, textcasting |
 | [rss.chat worknotes](https://news.rss.chat/worknotes/rss.xml) | [rss.chat](https://rss.chat/) | 2026-08-05 |  |
-| [Ghost changelog](https://ghost.org/changelog/rss/) | [ghost.org/changelog](https://ghost.org/changelog/) | 2026-12-09 |  |
+| [Ghost changelog](https://ghost.org/changelog/rss/) | [ghost.org/changelog](https://ghost.org/changelog/) | 2026-12-10 |  |
 | [JAX releases](https://github.com/jax-ml/jax/releases.atom) | [jax.readthedocs.io](https://jax.readthedocs.io/) | 2026-11-18 |  |
 | [Equinox releases](https://github.com/patrick-kidger/equinox/releases.atom) | [docs.kidger.site/equinox](https://docs.kidger.site/equinox/) | 2026-05-05 | Kidger stack |
 | [Diffrax releases](https://github.com/patrick-kidger/diffrax/releases.atom) | [docs.kidger.site/diffrax](https://docs.kidger.site/diffrax/) | 2026-02-18 | Kidger stack |
