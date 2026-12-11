@@ -173,9 +173,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Nature Mental Health",
-   "latest": "2026-12-07T00:00:00+00:00",
+   "latest": "2026-12-11T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Noninvasive brain stimulation for advancing eating disorder treatments: from mechanism to implementation",
+     "link": "https://www.nature.com/articles/s44220-026-00769-4",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "title": "Reversal of cerebrocerebellar and brainstem network alterations following Deep Brain Reorienting therapy in PTSD: a randomized controlled trial using 7-T fMRI",
+     "link": "https://www.nature.com/articles/s44220-026-00756-9",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
     {
      "title": "Brain age in youth anxiety disorders: an ENIGMA Anxiety mega-analysis of 4,312 individuals worldwide",
      "link": "https://www.nature.com/articles/s44220-026-00764-9",
@@ -205,16 +215,6 @@
      "title": "Incidence of personality disorder and its co-occurrence with self-harm in English general practice",
      "link": "https://www.nature.com/articles/s44220-026-00759-6",
      "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-     "title": "Clarifying art therapy in mental health through a mechanism-informed translational framework",
-     "link": "https://www.nature.com/articles/s44220-026-00754-x",
-     "date": "2026-11-26T00:00:00+00:00"
-    },
-    {
-     "title": "CSF biomarker profiling reveals blood\u2013cerebrospinal fluid barrier dysfunction in treatment-resistant schizophrenia in a naturalistic cohort",
-     "link": "https://www.nature.com/articles/s44220-026-00760-z",
-     "date": "2026-11-25T00:00:00+00:00"
     }
    ]
   },
@@ -2013,6 +2013,16 @@
      "date": "2026-12-11T00:00:00+00:00"
     },
     {
+     "title": "Geometry matters in continuous EMG decoding: comparing spatial representations across decoder architectures",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec6dd",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "title": "Patient-specific calibration of scalp EEG for intracranial band-power prediction during working memory",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec8b0",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
      "title": "Compact SC-LIF: a factorized hybrid network for motor imagery EEG decoding",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec738",
      "date": "2026-12-09T00:00:00+00:00"
@@ -2035,16 +2045,6 @@
     {
      "title": "A narrow-bandwidth resonance-gated Kuramoto model of individualized gamma entrainment",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec200",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "Assessment of low-intensity magnetic temporal interference for subthreshold deep-brain field modulation",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec590",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "Calibration-free cross-subject SSVEP recognition by fusing template-based transfer learning with Transformer-based deep learning",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec593",
      "date": "2026-12-07T00:00:00+00:00"
     }
    ]
