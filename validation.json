@@ -86,9 +86,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-10T19:01:14+00:00",
+   "latest": "2026-12-11T17:42:30+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Autism editor-in-chief \u2018deeply disappointed and apologetic\u2019 over vaccination schedule paper",
+     "link": "https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/",
+     "date": "2026-12-11T17:42:30+00:00"
+    },
     {
      "title": "Single neurons bear markers of complex thought",
      "link": "https://www.thetransmitter.org/cognitive-neuroscience/single-neurons-bear-markers-of-complex-thought/",
@@ -133,11 +138,6 @@
      "title": "New imaging combo uncovers expanded threat-processing network in Drosophila",
      "link": "https://www.thetransmitter.org/brain-imaging/new-imaging-combo-uncovers-expanded-threat-processing-network-in-drosophila/",
      "date": "2026-12-04T05:00:54+00:00"
-    },
-    {
-     "title": "Machine learning tool decodes social behaviors in mice",
-     "link": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/",
-     "date": "2026-12-03T05:00:44+00:00"
     }
    ]
   },
@@ -279,9 +279,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-12-10T00:00:00+00:00",
+   "latest": "2026-12-11T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "\u201cAdmixed Brazilian centenarians may contribute to understanding the heritability of human lifespan and biological resilience\u201d",
+     "link": "https://www.nature.com/articles/s41380-026-04010-7",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study",
+     "link": "https://www.nature.com/articles/s41380-026-03985-7",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
     {
      "title": "Correction: Mitochondrial complex IV disruption is a detrimental pathology conferring susceptibility to Alzheimer\u2019s disease",
      "link": "https://www.nature.com/articles/s41380-026-04004-5",
@@ -311,16 +321,6 @@
      "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
      "link": "https://www.nature.com/articles/s41380-026-03969-7",
      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-     "title": "Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study",
-     "link": "https://www.nature.com/articles/s41380-026-03960-2",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Buprenorphine exerts dual counter-regulatory and remodeling effects on fentanyl-associated dmPFC transcriptional changes linked to relapse vulnerability",
-     "link": "https://www.nature.com/articles/s41380-026-03973-x",
-     "date": "2026-12-01T00:00:00+00:00"
     }
    ]
   },
@@ -2536,9 +2536,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-10T21:45:16+00:00",
+   "latest": "2026-12-11T16:10:56+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/11.html#a155939",
+     "date": "2026-12-11T15:59:39+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/11.html#a161056",
+     "date": "2026-12-11T16:10:56+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/10.html#a213539",
@@ -2728,16 +2738,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/01.html#a131227",
      "date": "2026-12-01T13:12:27+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/30.html#a200217",
-     "date": "2026-11-30T20:02:17+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/11/30.html#a201419",
-     "date": "2026-11-30T20:14:19+00:00"
     }
    ]
   },
