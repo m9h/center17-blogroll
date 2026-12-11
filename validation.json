@@ -8,48 +8,73 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-10T00:00:00-05:00",
+   "latest": "2026-12-11T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
-     "link": "https://arxiv.org/abs/2612.15354",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
+     "link": "https://arxiv.org/abs/2612.16348",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "Between-system dependencies: the block level of higher-order interactions in network physiology",
-     "link": "https://arxiv.org/abs/2612.15122",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
+     "link": "https://arxiv.org/abs/2612.16764",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks",
-     "link": "https://arxiv.org/abs/2612.15302",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "An amodal code for occluded objects emerges in primate visual cortex",
+     "link": "https://arxiv.org/abs/2612.17160",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-     "link": "https://arxiv.org/abs/2612.06281",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+     "link": "https://arxiv.org/abs/2612.17289",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
-     "link": "https://arxiv.org/abs/2612.08577",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
+     "link": "https://arxiv.org/abs/2612.15587",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "Sampling on Discrete Spaces with Temporal Point Processes",
-     "link": "https://arxiv.org/abs/2603.09089",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
+     "link": "https://arxiv.org/abs/2612.16931",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "Phase-based spatial ordinal patterns for characterizing oscillatory dynamics",
-     "link": "https://arxiv.org/abs/2608.17196",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "Dendritic organization shapes the readout of neural population codes",
+     "link": "https://arxiv.org/abs/2607.24990",
+     "date": "2026-12-11T00:00:00-05:00"
     },
     {
-     "title": "An Indirect Behavioral-Level Examination of Brain Entanglement and Prospects for Human-Brain-like AGI Architectures",
-     "link": "https://arxiv.org/abs/2609.09226",
-     "date": "2026-12-10T00:00:00-05:00"
+     "title": "Geometric and algebraic inference in humans and neural networks",
+     "link": "https://arxiv.org/abs/2611.00387",
+     "date": "2026-12-11T00:00:00-05:00"
+    },
+    {
+     "title": "Recurrent thalamocortical dynamics coordinate the preservation, use and integration of sensory history",
+     "link": "https://arxiv.org/abs/2611.28799",
+     "date": "2026-12-11T00:00:00-05:00"
+    },
+    {
+     "title": "Covariant visual operations in deep networks and modelling of biological vision",
+     "link": "https://arxiv.org/abs/2611.37089",
+     "date": "2026-12-11T00:00:00-05:00"
+    },
+    {
+     "title": "STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning",
+     "link": "https://arxiv.org/abs/2607.06629",
+     "date": "2026-12-11T00:00:00-05:00"
+    },
+    {
+     "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
+     "link": "https://arxiv.org/abs/2610.25898",
+     "date": "2026-12-11T00:00:00-05:00"
+    },
+    {
+     "title": "Do sEMG Foundation Models Improve Cross-Subject Generalisation?",
+     "link": "https://arxiv.org/abs/2611.08199",
+     "date": "2026-12-11T00:00:00-05:00"
     }
    ]
   },
@@ -201,9 +226,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-10T00:00:00+00:00",
+   "latest": "2026-12-11T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Sex differences in transcriptome and estrogen effects on cellular phenotypes in an iPSC-NPC model of schizophrenia",
+     "link": "https://www.nature.com/articles/s41398-026-04602-5",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
     {
      "title": "Stress resilience associated with cortico-limbic and cortico-striatal functional organization in children",
      "link": "https://www.nature.com/articles/s41398-026-04568-4",
@@ -237,11 +267,6 @@
     {
      "title": "Intergenerational dynamics of sleep disturbances and internalizing symptoms: A three-wave panel network in 6,612 parent-child dyads",
      "link": "https://www.nature.com/articles/s41398-026-04577-3",
-     "date": "2026-12-08T00:00:00+00:00"
-    },
-    {
-     "title": "Glymphatic neuroimaging reveals biologically distinct ADHD subtypes in children",
-     "link": "https://www.nature.com/articles/s41398-026-04600-7",
      "date": "2026-12-08T00:00:00+00:00"
     }
    ]
@@ -1969,9 +1994,24 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-09T00:00:00+00:00",
+   "latest": "2026-12-11T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Spectral smoothing explains the offline gain from cross-order single-trial MEG movement decoding for non-invasive BCI",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb69",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "title": "Rapid prediction of peripheral axonal activation under multipolar stimulation using artificial intelligence methods",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe6d",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "title": "Rest-to-task transfer of sparse-to-full EEG reconstruction for cognitive-load decoding",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec3d8",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
     {
      "title": "Compact SC-LIF: a factorized hybrid network for motor imagery EEG decoding",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec738",
@@ -2005,21 +2045,6 @@
     {
      "title": "Calibration-free cross-subject SSVEP recognition by fusing template-based transfer learning with Transformer-based deep learning",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec593",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "Precise optogenetic activation of peripheral motor nerves using patterned illumination",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec596",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "GRLV: gradient reversal layer with variance loss for major depressive disorder detection",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec66e",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "REALM: retrospective encoder alignment for LFP modeling",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec6de",
      "date": "2026-12-07T00:00:00+00:00"
     }
    ]
@@ -2516,13 +2541,13 @@
    "items": [
     {
      "title": "",
-     "link": "http://scripting.com/2026/12/10.html#a214516",
-     "date": "2026-12-10T21:45:16+00:00"
+     "link": "http://scripting.com/2026/12/10.html#a213539",
+     "date": "2026-12-10T21:35:39+00:00"
     },
     {
      "title": "",
-     "link": "http://scripting.com/2026/12/10.html#a213539",
-     "date": "2026-12-10T21:35:39+00:00"
+     "link": "http://scripting.com/2026/12/10.html#a214516",
+     "date": "2026-12-10T21:45:16+00:00"
     },
     {
      "title": "",
