@@ -8,75 +8,9 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-11T00:00:00-05:00",
+   "latest": null,
    "status": 200,
-   "items": [
-    {
-     "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
-     "link": "https://arxiv.org/abs/2612.16348",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
-     "link": "https://arxiv.org/abs/2612.16764",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "An amodal code for occluded objects emerges in primate visual cortex",
-     "link": "https://arxiv.org/abs/2612.17160",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
-     "link": "https://arxiv.org/abs/2612.17289",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
-     "link": "https://arxiv.org/abs/2612.15587",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
-     "link": "https://arxiv.org/abs/2612.16931",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Dendritic organization shapes the readout of neural population codes",
-     "link": "https://arxiv.org/abs/2607.24990",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Geometric and algebraic inference in humans and neural networks",
-     "link": "https://arxiv.org/abs/2611.00387",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Recurrent thalamocortical dynamics coordinate the preservation, use and integration of sensory history",
-     "link": "https://arxiv.org/abs/2611.28799",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Covariant visual operations in deep networks and modelling of biological vision",
-     "link": "https://arxiv.org/abs/2611.37089",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning",
-     "link": "https://arxiv.org/abs/2607.06629",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
-     "link": "https://arxiv.org/abs/2610.25898",
-     "date": "2026-12-11T00:00:00-05:00"
-    },
-    {
-     "title": "Do sEMG Foundation Models Improve Cross-Subject Generalisation?",
-     "link": "https://arxiv.org/abs/2611.08199",
-     "date": "2026-12-11T00:00:00-05:00"
-    }
-   ]
+   "items": []
   },
   {
    "title": "The Transmitter",
@@ -1214,9 +1148,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-11T00:41:38+00:00",
+   "latest": "2026-12-12T06:32:20+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "MotorAssistEnv: an open-source benchmark for adaptive deep brain stimulation - feedback welcome",
+     "link": "https://neurostars.org/t/motorassistenv-an-open-source-benchmark-for-adaptive-deep-brain-stimulation-feedback-welcome/39174",
+     "date": "2026-12-12T06:32:20+00:00"
+    },
     {
      "title": "Open projects in BrainFMBench: join an open source community benchmarking brain MRI foundation models",
      "link": "https://neurostars.org/t/open-projects-in-brainfmbench-join-an-open-source-community-benchmarking-brain-mri-foundation-models/39172",
@@ -1361,11 +1300,6 @@
      "title": "Testing out new QSIPrep version",
      "link": "https://neurostars.org/t/testing-out-new-qsiprep-version/39110",
      "date": "2026-11-13T19:49:53+00:00"
-    },
-    {
-     "title": "Qsiprep fails on a few HCP-D subjects",
-     "link": "https://neurostars.org/t/qsiprep-fails-on-a-few-hcp-d-subjects/39108",
-     "date": "2026-11-13T10:19:19+00:00"
     }
    ]
   },
