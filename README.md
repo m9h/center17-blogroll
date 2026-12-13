@@ -3,7 +3,7 @@
 Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for students and collaborators of [Center17](https://center17.org/).
 
 - **Subscribe to everything:** [`blogroll.opml`](blogroll.opml) imports into any feed reader (NetNewsWire, Feedly, Inoreader, FeedLand, Miniflux…).
-- Last validated 2026-12-13: 38 feeds live. Edit `feeds.py`, run `python3 build.py`; dead feeds are dropped automatically.
+- Last validated 2026-12-13: 37 feeds live. Edit `feeds.py`, run `python3 build.py`; dead feeds are dropped automatically.
 
 ## Computational psychiatry
 
@@ -56,12 +56,17 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 |---|---|---|---|
 | [Center17](https://center17.org/rss/) | [center17.org](https://center17.org/) |  | this blog |
 | [Scripting News (Dave Winer)](http://scripting.com/rss.xml) | [scripting.com](http://scripting.com/) | 2026-12-12 | RSS, OPML, textcasting |
-| [rss.chat worknotes](https://news.rss.chat/worknotes/rss.xml) | [rss.chat](https://rss.chat/) | 2026-08-05 |  |
 | [Ghost changelog](https://ghost.org/changelog/rss/) | [ghost.org/changelog](https://ghost.org/changelog/) | 2026-12-10 |  |
 | [JAX releases](https://github.com/jax-ml/jax/releases.atom) | [jax.readthedocs.io](https://jax.readthedocs.io/) | 2026-11-18 |  |
 | [Equinox releases](https://github.com/patrick-kidger/equinox/releases.atom) | [docs.kidger.site/equinox](https://docs.kidger.site/equinox/) | 2026-05-05 | Kidger stack |
 | [Diffrax releases](https://github.com/patrick-kidger/diffrax/releases.atom) | [docs.kidger.site/diffrax](https://docs.kidger.site/diffrax/) | 2026-02-18 | Kidger stack |
 | [NeuroFedora blog](https://neuroblog.fedoraproject.org/feeds/all.atom.xml) | [neuro.fedoraproject.org](https://neuro.fedoraproject.org/) | 2025-09-22 |  |
+
+<details><summary>Not currently reachable (kept in feeds.py, excluded from the OPML)</summary>
+
+- rss.chat worknotes: `URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>`
+
+</details>
 
 ## Annual anchors
 
