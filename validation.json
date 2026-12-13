@@ -160,9 +160,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-11T00:00:00+00:00",
+   "latest": "2026-12-12T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Brain and hormonal alterations of early trauma linked to binge-like eating",
+     "link": "https://www.nature.com/articles/s41398-026-04592-4",
+     "date": "2026-12-12T00:00:00+00:00"
+    },
+    {
+     "title": "Ventral tegmental area amylin receptors modulate negative responses to social stress",
+     "link": "https://www.nature.com/articles/s41398-026-04604-3",
+     "date": "2026-12-12T00:00:00+00:00"
+    },
     {
      "title": "Sex differences in transcriptome and estrogen effects on cellular phenotypes in an iPSC-NPC model of schizophrenia",
      "link": "https://www.nature.com/articles/s41398-026-04602-5",
@@ -192,16 +202,6 @@
      "title": "Comparative effectiveness of long-acting injectable antipsychotics and clozapine for treatment-resistant schizophrenia: a target trial emulation",
      "link": "https://www.nature.com/articles/s41398-026-04596-0",
      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-     "title": "Mapping transdiagnostic topological disruptions in schizophrenia, bipolar disorder, and major depressive disorder: an individualized structural covariance approach",
-     "link": "https://www.nature.com/articles/s41398-026-04603-4",
-     "date": "2026-12-08T00:00:00+00:00"
-    },
-    {
-     "title": "Intergenerational dynamics of sleep disturbances and internalizing symptoms: A three-wave panel network in 6,612 parent-child dyads",
-     "link": "https://www.nature.com/articles/s41398-026-04577-3",
-     "date": "2026-12-08T00:00:00+00:00"
     }
    ]
   },
@@ -1007,138 +1007,8 @@
    "feed": "https://www.ohbmbrainmappingblog.com/blog/feed",
    "site": "https://www.ohbmbrainmappingblog.com/",
    "note": "",
-   "ok": true,
-   "kind": "rss",
-   "feed_title": "ORGANIZATION FOR HUMAN BRAIN MAPPING - BLOG",
-   "latest": "2024-08-26T16:05:24+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "The OHBM Website has moved!",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/the-ohbm-website-has-moved",
-     "date": "2024-08-26T16:05:24+00:00"
-    },
-    {
-     "title": "OHBM Kids Live Review: What we can learn from 2023 event organizers",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/ohbm-kids-live-review-what-we-can-learn-from-2023-event-organizers",
-     "date": "2024-02-07T14:57:12+00:00"
-    },
-    {
-     "title": "Interview with Eduarda Gervini Zampieri Centeno, 2023 winner of the Brain Structure and Function Award",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-eduarda-gervini-zampieri-centeno-2023-winner-of-the-brain-structure-and-function-award",
-     "date": "2024-02-06T13:56:51+00:00"
-    },
-    {
-     "title": "Interview with Dr. Xi-Nian Zuo, 2023 OHBM Class of Fellows",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-dr-xi-nian-zuo-2023-ohbm-class-of-fellows",
-     "date": "2024-02-01T14:17:26+00:00"
-    },
-    {
-     "title": "Interview with Dr. Aina Puce, 2023 OHBM Class of Fellows",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-dr-aina-puce-2023-ohbm-class-of-fellows",
-     "date": "2024-01-23T21:18:55+00:00"
-    },
-    {
-     "title": "Interview with the SPM Team, winner of the Open Science Award 2023",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-the-spm-team-winner-of-the-open-science-award-2023",
-     "date": "2024-01-22T15:55:14+00:00"
-    },
-    {
-     "title": "What language does your dog speak? How dog brains process language",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/what-language-does-your-dog-speak-how-dog-brains-process-language",
-     "date": "2024-01-16T20:30:26+00:00"
-    },
-    {
-     "title": "Interview with Dr. Laura V. Cuaya, winner of the NeuroImage Editor\u2019s Choice Award 2023",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-dr-laura-v-cuaya-winner-of-the-neuroimage-editors-choice-award-2023",
-     "date": "2024-01-16T20:18:50+00:00"
-    },
-    {
-     "title": "What can 12 minutes of fMRI tell you about your fetus\u2019s brain?",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/what-can-12-minutes-of-fmri-tell-you-about-your-fetuss-brain",
-     "date": "2024-01-12T20:19:33+00:00"
-    },
-    {
-     "title": "Interview with Dr. Lanxin Ji, winner of the Human Brain Mapping Editor\u2019s Choice Award 2023",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-dr-lanxin-ji-winner-of-the-human-brain-mapping-editors-choice-award-2023",
-     "date": "2024-01-02T15:35:28+00:00"
-    },
-    {
-     "title": "Making Connections: Molecular and connectomic contributions to disease and disorder in the human brain",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/making-connections-molecular-and-connectomic-contributions-to-disease-and-disorder-in-the-human-brain",
-     "date": "2023-12-19T19:07:22+00:00"
-    },
-    {
-     "title": "Interview with Justine Y Hansen, winner of the Karl-Zilles Award in 2023",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/interview-with-justine-y-hansen-winner-of-the-karl-zilles-award-in-2023",
-     "date": "2023-12-19T16:59:38+00:00"
-    },
-    {
-     "title": "Education in Neuroimaging Award - Prof. Janaina Mourao-Miranda",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/education-in-neuroimaging-award-prof-janaina-mourao-miranda",
-     "date": "2023-12-06T21:43:44+00:00"
-    },
-    {
-     "title": "Early Career Investigator Award: Dr. Catie Chang",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/early-career-investigator-award-dr-catie-chang",
-     "date": "2023-12-05T20:27:13+00:00"
-    },
-    {
-     "title": "OHBM AWARD WINNERS - 2023",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/ohbm-award-winners-2023",
-     "date": "2023-11-27T21:54:51+00:00"
-    },
-    {
-     "title": "OHBM Diversity and Inclusivity Committee 2023-2024 Election Results",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/ohbm-diversity-and-inclusivity-committee-2023-2024-election-results",
-     "date": "2023-11-21T23:16:19+00:00"
-    },
-    {
-     "title": "Sustainability and Environmental Action SIG at OHBM 2023",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/sustainability-and-environmental-action-sig-at-ohbm-2023",
-     "date": "2023-10-12T13:57:39+00:00"
-    },
-    {
-     "title": "OHBM Women Faculty Launch+: A Digest and Lessons from Our First In-person Meeting at OHBM 2023 in Montreal",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/ohbm-women-faculty-launch-a-digest-and-lessons-from-our-first-in-person-meeting-at-ohbm-2023-in-montreal",
-     "date": "2023-09-21T18:28:55+00:00"
-    },
-    {
-     "title": "Best Practices in Scientific Writing with Dr. Bradley Voytek: A Workshop Hosted by the Student and Postdoc Special Interest Group",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/best-practices-in-scientific-writing-with-dr-bradley-voytek-a-workshop-hosted-by-the-student-and-postdoc-special-interest-group",
-     "date": "2023-08-29T07:00:00+00:00"
-    },
-    {
-     "title": "OHBM 2023 Public Lectures In Montr\u00e9al on July 18",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/ohbm-2023-public-lectures-in-montreal-on-july-18",
-     "date": "2023-07-17T19:29:57+00:00"
-    },
-    {
-     "title": "Committee and Special Interest Group activities at the 2023 OHBM Annual Meeting",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/committee-and-special-interest-group-activities-at-the-2023-ohbm-annual-meeting",
-     "date": "2023-07-17T15:16:19+00:00"
-    },
-    {
-     "title": "A Conversation with Bharat Biswal (OHBM 2023 Keynote Interview Pt. 8)",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/a-conversation-with-bharat-biswal-ohbm-2023-keynote-interview-pt-8",
-     "date": "2023-07-17T07:00:00+00:00"
-    },
-    {
-     "title": "A Conversation with Xujun Duan (OHBM 2023 Keynote Interview #7)",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/a-conversation-with-xujun-duan-ohbm-2023-keynote-interview-7",
-     "date": "2023-07-12T21:14:27+00:00"
-    },
-    {
-     "title": "A Conversation with\u00a0Takafumi Minamimoto (OHBM 2023 Keynote Interview Series Pt. 6)",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/a-conversation-with-takafumi-minamimoto-ohbm-2023-keynote-interview-series-pt-6",
-     "date": "2023-07-10T22:39:12+00:00"
-    },
-    {
-     "title": "A Conversation with Aviv Mezer (OHBM 2023 Keynote Interview Series Pt. 5)",
-     "link": "https://www.ohbmbrainmappingblog.com/blog/a-conversation-with-aviv-mezer-ohbm-2023-keynote-interview-series-pt-5",
-     "date": "2023-07-05T20:26:17+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "title": "NeuroStars (latest)",
@@ -1148,9 +1018,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-12T06:32:20+00:00",
+   "latest": "2026-12-12T22:05:26+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Method feedback wanted: Exact factored-prior RTS Kalman smoother on 223k-DOF NYHead (14.5 TiB -> 5 MiB) + N=30 OPM skull calibration",
+     "link": "https://neurostars.org/t/method-feedback-wanted-exact-factored-prior-rts-kalman-smoother-on-223k-dof-nyhead-14-5-tib-5-mib-n-30-opm-skull-calibration/39176",
+     "date": "2026-12-12T22:05:26+00:00"
+    },
     {
      "title": "MotorAssistEnv: an open-source benchmark for adaptive deep brain stimulation - feedback welcome",
      "link": "https://neurostars.org/t/motorassistenv-an-open-source-benchmark-for-adaptive-deep-brain-stimulation-feedback-welcome/39174",
@@ -1295,11 +1170,6 @@
      "title": "Mean-centering a continuous predictor in a second-level SPM12 multiple regression model with two groups: within-group or grand-mean centering?",
      "link": "https://neurostars.org/t/mean-centering-a-continuous-predictor-in-a-second-level-spm12-multiple-regression-model-with-two-groups-within-group-or-grand-mean-centering/39111",
      "date": "2026-11-13T20:19:01+00:00"
-    },
-    {
-     "title": "Testing out new QSIPrep version",
-     "link": "https://neurostars.org/t/testing-out-new-qsiprep-version/39110",
-     "date": "2026-11-13T19:49:53+00:00"
     }
    ]
   },
@@ -2114,213 +1984,8 @@
    "feed": "https://openbci.com/community/feed/",
    "site": "https://openbci.com/community/",
    "note": "",
-   "ok": true,
-   "kind": "rss",
-   "feed_title": "OpenBCI Community",
-   "latest": "2026-12-10T12:54:25+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "EMG-GUI: Real-Time EMG Signal Processing and Low-Latency GPU Visualization with OpenBCI",
-     "link": "https://openbci.com/community/emg-gui-real-time-emg-signal-processing-and-low-latency-gpu-visualization-with-openbci/",
-     "date": "2026-12-10T12:54:25+00:00"
-    },
-    {
-     "title": "Can we use EEG + AI modding to build self-adapting consumer apps? A proposal, safety boundaries, and proxy lessons",
-     "link": "https://openbci.com/community/can-we-use-eeg-ai-modding-to-build-self-adapting-consumer-apps-a-proposal-safety-boundaries-and-proxy-lessons/",
-     "date": "2026-12-04T17:10:18+00:00"
-    },
-    {
-     "title": "MEDITACS: Exploring Loving-Kindness and Compassion Meditation with EEG and tACS",
-     "link": "https://openbci.com/community/meditacs-exploring-loving-kindness-and-compassion-meditation-with-eeg-and-tacs/",
-     "date": "2026-10-23T16:33:39+00:00"
-    },
-    {
-     "title": "Building a Real-Time EEG Reading Support System for Students with Dyslexia",
-     "link": "https://openbci.com/community/building-a-real-time-eeg-reading-support-system-for-students-with-dyslexia/",
-     "date": "2026-04-27T20:45:03+00:00"
-    },
-    {
-     "title": "EEG Controlled Robotic Arm in Real-time",
-     "link": "https://openbci.com/community/eeg-controlled-robotic-arm-in-real-time/",
-     "date": "2026-04-16T18:35:08+00:00"
-    },
-    {
-     "title": "Controlling an Exoskeleton Arm in Two Directions (Focus state control)",
-     "link": "https://openbci.com/community/controlling-an-exoskeleton-arm-in-two-directions-focus-state-control/",
-     "date": "2026-03-30T20:29:30+00:00"
-    },
-    {
-     "title": "Experiments in Motor Imagery",
-     "link": "https://openbci.com/community/experiments-in-motor-imagery/",
-     "date": "2026-01-07T19:41:30+00:00"
-    },
-    {
-     "title": "Maximizing Post-Stroke Motor Recovery with Co-Adaptive Neurofeedback",
-     "link": "https://openbci.com/community/maximizing-post-stroke-motor-recovery-with-co-adaptive-neurofeedback/",
-     "date": "2025-10-22T17:49:06+00:00"
-    },
-    {
-     "title": "OpenBCI and Pupil Labs Announce Launch of\u00a0 Untethered, All-in-One Brain, Body, and Eye Tracking Headset",
-     "link": "https://openbci.com/community/openbci-and-pupil-labs-partnership-galea-neon/",
-     "date": "2025-10-01T09:24:00+00:00"
-    },
-    {
-     "title": "ACAT Tool Kit & OpenBCI EEG Gel Cap",
-     "link": "https://openbci.com/community/acat-tool-kit-openbci-eeg-gel-cap/",
-     "date": "2025-08-12T19:42:42+00:00"
-    },
-    {
-     "title": "Open-BCI Discovery Program: Epilepsy-Helmet",
-     "link": "https://openbci.com/community/open-bci-discovery-program-epilepsy-helmet/",
-     "date": "2025-07-29T18:10:03+00:00"
-    },
-    {
-     "title": "Robotic Future",
-     "link": "https://openbci.com/community/robotic-future/",
-     "date": "2025-07-23T15:43:01+00:00"
-    },
-    {
-     "title": "Predictive Processing in Bilingual Brains: Understanding Language with EEG",
-     "link": "https://openbci.com/community/predictive-processing-in-bilingual-brains-understanding-language-with-eeg/",
-     "date": "2025-07-16T17:28:49+00:00"
-    },
-    {
-     "title": "Using EEG to Optimize Study Methods",
-     "link": "https://openbci.com/community/using-eeg-to-optimize-study-methods/",
-     "date": "2025-07-11T18:57:00+00:00"
-    },
-    {
-     "title": "Animal Research Using OpenBCI",
-     "link": "https://openbci.com/community/animal-research-using-openbci/",
-     "date": "2025-07-09T16:39:51+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: From Thought to Movement \u2013 A Brain Physiological Interface",
-     "link": "https://openbci.com/community/openbci-discovery-program-from-thought-to-movement-a-brain-physiological-interface/",
-     "date": "2025-05-28T20:46:29+00:00"
-    },
-    {
-     "title": "Brain-Power Drive with Proactive Healthcare for Mobility Aids (Update)",
-     "link": "https://openbci.com/community/brain-power-drive-with-proactive-healthcare-for-mobility-aids-update/",
-     "date": "2025-05-07T21:38:40+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: Neurofeedback in Optimising Focus (NOVA)",
-     "link": "https://openbci.com/community/openbci-discovery-program-neurofeedback-in-optimising-focus-nova/",
-     "date": "2025-04-15T20:18:13+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: SYNAPTICON",
-     "link": "https://openbci.com/community/openbci-discovery-program-synapticon/",
-     "date": "2025-04-10T17:58:39+00:00"
-    },
-    {
-     "title": "Detecting Color-Blindness using Brain Signals",
-     "link": "https://openbci.com/community/detecting-color-blindness-using-brain-signals/",
-     "date": "2025-04-07T13:28:30+00:00"
-    },
-    {
-     "title": "Machine Yearning",
-     "link": "https://openbci.com/community/machine-yearning/",
-     "date": "2025-04-07T13:26:56+00:00"
-    },
-    {
-     "title": "OpenBCI @ MIT Reality Hack 2025",
-     "link": "https://openbci.com/community/openbci-mit-reality-hack-2025/",
-     "date": "2025-02-03T16:47:43+00:00"
-    },
-    {
-     "title": "From Mind to Music, Medical Head-Wearable for Music Therapy and Neuro-Rehabilitation",
-     "link": "https://openbci.com/community/from-mind-to-music-medical-head-wearable-for-music-therapy-and-neuro-rehabilitation/",
-     "date": "2025-01-21T22:01:29+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: EEG/EMG Wheelchair",
-     "link": "https://openbci.com/community/openbci-discovery-program-eeg-emg-wheelchair/",
-     "date": "2025-01-16T20:56:23+00:00"
-    },
-    {
-     "title": "BCI Game for CYBATHLON Challenges 2024",
-     "link": "https://openbci.com/community/bci-game-for-cybathlon-challenges-2024/",
-     "date": "2025-01-09T17:11:26+00:00"
-    },
-    {
-     "title": "OpenBCI Program: BCI Controlled Exoskeleton",
-     "link": "https://openbci.com/community/openbci-program-bci-controlled-exoskeleton/",
-     "date": "2024-11-06T19:09:34+00:00"
-    },
-    {
-     "title": "Mind-Controlled Game \u2013 OpenBCI + cVEP + Unity",
-     "link": "https://openbci.com/community/mind-controlled-game-openbci-mindaffectbci-unity/",
-     "date": "2024-10-23T19:47:15+00:00"
-    },
-    {
-     "title": "Mind-Controlled Robot \u2013 OpenBCI + cVEP + Maqueen V2",
-     "link": "https://openbci.com/community/mind-controlled-robot-openbci-mindaffectbci-maqueen-v2/",
-     "date": "2024-08-23T18:59:49+00:00"
-    },
-    {
-     "title": "Brain-Power Drive with Proactive Healthcare for Mobility Aids",
-     "link": "https://openbci.com/community/brain-power-drive-with-proactive-healthcare-for-mobility-aids/",
-     "date": "2024-07-22T16:27:10+00:00"
-    },
-    {
-     "title": "Yasmeen Hmaidan Joins the OpenBCI Team!",
-     "link": "https://openbci.com/community/yasmeen-hmaidan-joins-the-openbci-team/",
-     "date": "2024-06-05T20:39:38+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: Exploring AI-Assisted Neurofeedback in the Treatment of Cluster Headache",
-     "link": "https://openbci.com/community/openbci-discovery-program-exploring-ai-assisted-neurofeedback-in-the-treatment-of-cluster-headache/",
-     "date": "2024-04-15T17:36:54+00:00"
-    },
-    {
-     "title": "S.A.P.I.E.N.S. \u2013 Sensor Aided Prosthesis Integrating Electrophysiology Neural Systems",
-     "link": "https://openbci.com/community/s-a-p-i-e-n-s-sensor-aided-prosthesis-integrating-electrophysiology-neural-systems/",
-     "date": "2024-04-08T17:44:17+00:00"
-    },
-    {
-     "title": "Ranya Belmaachi Joining the OpenBCI Team!",
-     "link": "https://openbci.com/community/ranya-belmaachi-joining-the-openbci-team/",
-     "date": "2024-03-22T21:43:09+00:00"
-    },
-    {
-     "title": "Communicating Through Brain Waves: Enhancing Communication for Non-Verbal Individuals",
-     "link": "https://openbci.com/community/communicating-through-brain-waves-enhancing-communication-for-non-verbal-individuals/",
-     "date": "2024-03-19T15:50:06+00:00"
-    },
-    {
-     "title": "Free Resources \u2013 EEG and Physiological Datasets, and more",
-     "link": "https://openbci.com/community/free-resources-eeg-and-physiological-datasets-and-more/",
-     "date": "2024-02-17T19:53:19+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: NeuroSpectrum: A Brainwave-Powered Vision Enhancement Device",
-     "link": "https://openbci.com/community/openbci-discovery-program-neurospectrum-a-brainwave-powered-vision-enhancement-device/",
-     "date": "2024-01-22T18:38:12+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: Zeroeth BCI",
-     "link": "https://openbci.com/community/openbci-discovery-program-zeroeth-bci/",
-     "date": "2024-01-02T15:51:19+00:00"
-    },
-    {
-     "title": "NEW Product Alert \u2013 OpenBCI x cEEGrid Bundle",
-     "link": "https://openbci.com/community/new-product-alert-openbci-x-ceegrid-bundle/",
-     "date": "2023-12-21T18:21:17+00:00"
-    },
-    {
-     "title": "OpenBCI in BIOADAPTED",
-     "link": "https://openbci.com/community/openbci-in-bioadapted/",
-     "date": "2023-12-20T16:32:03+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: SentryBOT BCI-CBI",
-     "link": "https://openbci.com/community/openbci-discovery-program-sentrybot-bci-cbi/",
-     "date": "2023-12-19T19:23:18+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "title": "NeuroTechX (Medium)",
