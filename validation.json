@@ -211,9 +211,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-13T00:00:00+00:00",
+   "latest": "2026-12-14T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Reduced brain-state flexibility across rest and naturalistic conditions in obsessive-compulsive disorder",
+     "link": "https://www.nature.com/articles/s41398-026-04608-z",
+     "date": "2026-12-14T00:00:00+00:00"
+    },
     {
      "title": "Transcriptomic and neurotransmitter signatures of edge-centric brain entropy linked to anhedonia heterogeneity and suicidal ideation in depression",
      "link": "https://www.nature.com/articles/s41398-026-04698-9",
@@ -248,11 +253,6 @@
      "title": "Multidimensional triglyceride-glucose-related obesity indices and risk of incident cardiovascular disease-depression comorbidity: a prospective cohort study",
      "link": "https://www.nature.com/articles/s41398-026-04616-z",
      "date": "2026-12-10T00:00:00+00:00"
-    },
-    {
-     "title": "Resiliency to anxiety and substance use in the wake of childhood trauma: The role of reward processing and self-compassion",
-     "link": "https://www.nature.com/articles/s41398-026-04613-2",
-     "date": "2026-12-09T00:00:00+00:00"
     }
    ]
   },
