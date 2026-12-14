@@ -264,9 +264,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Molecular Psychiatry",
-   "latest": "2026-12-11T00:00:00+00:00",
+   "latest": "2026-12-14T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network",
+     "link": "https://www.nature.com/articles/s41380-026-03956-y",
+     "date": "2026-12-14T00:00:00+00:00"
+    },
     {
      "title": "\u201cAdmixed Brazilian centenarians may contribute to understanding the heritability of human lifespan and biological resilience\u201d",
      "link": "https://www.nature.com/articles/s41380-026-04010-7",
@@ -301,11 +306,6 @@
      "title": "Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective",
      "link": "https://www.nature.com/articles/s41380-026-03994-6",
      "date": "2026-12-05T00:00:00+00:00"
-    },
-    {
-     "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
-     "link": "https://www.nature.com/articles/s41380-026-03969-7",
-     "date": "2026-12-03T00:00:00+00:00"
     }
    ]
   },
@@ -320,6 +320,11 @@
    "latest": "2027-01-15T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Define, Assess, Read Out, Treat (DART): A Staged Framework for Precision Circuit Therapeutics in Psychiatry",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01743-9/fulltext?rss=yes",
+     "date": "2026-12-13T00:00:00+00:00"
+    },
     {
      "title": "Expression of Concern for: \u201cLimbic Pathology in Schizophrenia: The Entorhinal Region\u2014A Morphometric Study\u201d",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01741-5/fulltext?rss=yes",
@@ -513,11 +518,6 @@
     {
      "title": "Sleep and Drug Use: Neuroimaging Evidence for a Multidimensional Brain Framework",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01583-0/fulltext?rss=yes",
-     "date": "2026-10-05T00:00:00+00:00"
-    },
-    {
-     "title": "Maternal Immune Activation Influences Social Behavior Development in a Nonhuman Primate Model",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01582-9/fulltext?rss=yes",
      "date": "2026-10-05T00:00:00+00:00"
     }
    ]
@@ -906,17 +906,22 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-09T00:00:00+00:00",
+   "latest": "2026-12-14T00:00:00+00:00",
    "status": 200,
    "items": [
     {
-     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
-     "link": "https://elifesciences.org/articles/112314",
-     "date": "2026-12-09T00:00:00+00:00"
+     "title": "Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch",
+     "link": "https://elifesciences.org/articles/108826",
+     "date": "2026-12-14T00:00:00+00:00"
     },
     {
      "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
      "link": "https://elifesciences.org/articles/110788",
+     "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
+     "link": "https://elifesciences.org/articles/112314",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
@@ -945,11 +950,6 @@
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
-     "title": "The time course of neural activity predictive of self-initiated movement",
-     "link": "https://elifesciences.org/articles/109913",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
      "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
      "link": "https://elifesciences.org/articles/108043",
      "date": "2026-12-02T00:00:00+00:00"
@@ -960,13 +960,18 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
-     "link": "https://elifesciences.org/articles/112252",
+     "title": "The time course of neural activity predictive of self-initiated movement",
+     "link": "https://elifesciences.org/articles/109913",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
      "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
      "link": "https://elifesciences.org/articles/108798",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+     "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
+     "link": "https://elifesciences.org/articles/112252",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -1010,14 +1015,24 @@
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
      "link": "https://elifesciences.org/articles/113568",
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
+     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
+     "link": "https://elifesciences.org/articles/110245",
+     "date": "2026-11-20T00:00:00+00:00"
+    },
+    {
+     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
+     "link": "https://elifesciences.org/articles/111304",
+     "date": "2026-11-20T00:00:00+00:00"
     },
     {
      "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
@@ -1030,24 +1045,9 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-     "title": "Blood-derived dietary protein promotes sleep in the mosquito <i>Aedes aegypti</i>",
-     "link": "https://elifesciences.org/articles/110245",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
      "title": "Decreased astrocytic CCL5 by <i>Mir324</i> ameliorates ischemic stroke injury via the CCR5/ERK/CREB pathway",
      "link": "https://elifesciences.org/articles/101719",
      "date": "2026-11-19T00:00:00+00:00"
-    },
-    {
-     "title": "Perceptual glimpses are locally accumulated and globally maintained at distinct processing levels",
-     "link": "https://elifesciences.org/articles/107980",
-     "date": "2026-11-18T00:00:00+00:00"
     }
    ]
   }
