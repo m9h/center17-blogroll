@@ -8,9 +8,60 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": null,
+   "latest": "2026-12-14T00:00:00-05:00",
    "status": 200,
-   "items": []
+   "items": [
+    {
+     "title": "The Structure of Natural Action Predicts Physical Perception",
+     "link": "https://arxiv.org/abs/2612.17641",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
+     "link": "https://arxiv.org/abs/2612.18002",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
+     "link": "https://arxiv.org/abs/2612.18114",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "About a third of the disagreement in odor descriptions is stable and personal",
+     "link": "https://arxiv.org/abs/2612.18190",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "Representation learning in cerebellum-like structures",
+     "link": "https://arxiv.org/abs/2511.10261",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "The Connectome and the Quest for the Functional Logic of the Drosophila Early Olfactory System",
+     "link": "https://arxiv.org/abs/2608.19290",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "Scaling subjects in cross-modal alignment: video decoding with EEG foundation model",
+     "link": "https://arxiv.org/abs/2610.09287",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "Geometric origin of adversarial vulnerability in deep learning",
+     "link": "https://arxiv.org/abs/2509.01235",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "Higher-order rich-club and configuration models on general directed hypergraphs",
+     "link": "https://arxiv.org/abs/2609.01624",
+     "date": "2026-12-14T00:00:00-05:00"
+    },
+    {
+     "title": "MyoFMBench: Benchmarking Surface Electromyography Foundation Models",
+     "link": "https://arxiv.org/abs/2611.08199",
+     "date": "2026-12-14T00:00:00-05:00"
+    }
+   ]
   },
   {
    "title": "The Transmitter",
@@ -20,9 +71,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-11T17:42:30+00:00",
+   "latest": "2026-12-14T05:00:17+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "NIH floats policy that would require reporting rodent numbers",
+     "link": "https://www.thetransmitter.org/policy/nih-floats-policy-that-would-require-reporting-rodent-numbers/",
+     "date": "2026-12-14T05:00:17+00:00"
+    },
+    {
+     "title": "Is our optimism about the fly connectome warranted?",
+     "link": "https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/",
+     "date": "2026-12-14T05:00:14+00:00"
+    },
     {
      "title": "Autism editor-in-chief \u2018deeply disappointed and apologetic\u2019 over vaccination schedule paper",
      "link": "https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/",
@@ -62,16 +123,6 @@
      "title": "The universality of geometric computation in brains and machines",
      "link": "https://www.thetransmitter.org/artificial-intelligence/the-universality-of-geometric-computation-in-brains-and-machines/",
      "date": "2026-12-07T05:00:05+00:00"
-    },
-    {
-     "title": "Princeton labs celebrate release of Eva Yi Xie from ICE detention",
-     "link": "https://www.thetransmitter.org/community/princeton-labs-celebrate-release-of-eva-yi-xie-from-ice-detention/",
-     "date": "2026-12-04T21:41:47+00:00"
-    },
-    {
-     "title": "New imaging combo uncovers expanded threat-processing network in Drosophila",
-     "link": "https://www.thetransmitter.org/brain-imaging/new-imaging-combo-uncovers-expanded-threat-processing-network-in-drosophila/",
-     "date": "2026-12-04T05:00:54+00:00"
     }
    ]
   },
@@ -1928,9 +1979,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-11T00:00:00+00:00",
+   "latest": "2026-12-14T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Preferential sub-surface gold layer dissolution during electrical stimulation stability testing of neural electrodes",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe6c",
+     "date": "2026-12-14T00:00:00+00:00"
+    },
     {
      "title": "Spectral smoothing explains the offline gain from cross-order single-trial MEG movement decoding for non-invasive BCI",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb69",
@@ -1975,11 +2031,6 @@
      "title": "Emotion recognition oriented to hierarchical brain networks: a contrastive learning\u2013driven novel dual-geometric space framework",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec66c",
      "date": "2026-12-08T00:00:00+00:00"
-    },
-    {
-     "title": "A narrow-bandwidth resonance-gated Kuramoto model of individualized gamma entrainment",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec200",
-     "date": "2026-12-07T00:00:00+00:00"
     }
    ]
   },
