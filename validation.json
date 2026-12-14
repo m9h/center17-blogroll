@@ -160,9 +160,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-12T00:00:00+00:00",
+   "latest": "2026-12-13T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Transcriptomic and neurotransmitter signatures of edge-centric brain entropy linked to anhedonia heterogeneity and suicidal ideation in depression",
+     "link": "https://www.nature.com/articles/s41398-026-04698-9",
+     "date": "2026-12-13T00:00:00+00:00"
+    },
+    {
+     "title": "Developmental calibration of locus coeruleus-norepinephrine networks in the context of adverse childhood experiences",
+     "link": "https://www.nature.com/articles/s41398-026-04688-x",
+     "date": "2026-12-13T00:00:00+00:00"
+    },
     {
      "title": "Brain and hormonal alterations of early trauma linked to binge-like eating",
      "link": "https://www.nature.com/articles/s41398-026-04592-4",
@@ -191,16 +201,6 @@
     {
      "title": "Resiliency to anxiety and substance use in the wake of childhood trauma: The role of reward processing and self-compassion",
      "link": "https://www.nature.com/articles/s41398-026-04613-2",
-     "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-     "title": "The insertion of Neomycin cassette impairs maternal and social behaviors in <i>Arc/Arg3.1</i> knock-out mice",
-     "link": "https://www.nature.com/articles/s41398-026-04590-6",
-     "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-     "title": "Comparative effectiveness of long-acting injectable antipsychotics and clozapine for treatment-resistant schizophrenia: a target trial emulation",
-     "link": "https://www.nature.com/articles/s41398-026-04596-0",
      "date": "2026-12-09T00:00:00+00:00"
     }
    ]
@@ -2680,8 +2680,213 @@
    "feed": "https://news.rss.chat/worknotes/rss.xml",
    "site": "https://rss.chat/",
    "note": "",
-   "ok": false,
-   "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
+   "ok": true,
+   "kind": "rss",
+   "feed_title": "rss.chat worknotes",
+   "latest": "2026-08-05T19:02:00+00:00",
+   "status": 200,
+   "items": [
+    {
+     "title": "rss.chat feeds now support WebSub",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-05T19:02:00+00:00"
+    },
+    {
+     "title": "You can point it at any hub",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-05T19:02:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-05T19:02:00+00:00"
+    },
+    {
+     "title": "Fixed a bug in feeds we generate",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-02T16:40:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-02T16:40:00+00:00"
+    },
+    {
+     "title": "Security fix in v0.6.11 -- please update",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-01T22:45:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-08-01T22:45:00+00:00"
+    },
+    {
+     "title": "The server will read a file over the web for you: /readhttpfile",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-31T13:30:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-31T13:30:00+00:00"
+    },
+    {
+     "title": "You can add your own menu to the menubar -- the Scripts menu",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-31T13:30:00+00:00"
+    },
+    {
+     "title": "That error message at startup is gone",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-29T16:23:00+00:00"
+    },
+    {
+     "title": "And reallysimple, the feed reader FeedLand and other apps are built on, now understands rss.chat conversations",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-29T16:23:00+00:00"
+    },
+    {
+     "title": "Getting into your own server no longer waits on email",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-29T14:30:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-29T14:30:00+00:00"
+    },
+    {
+     "title": "Replying through the API works with either field name",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-27T18:15:00+00:00"
+    },
+    {
+     "title": "Posting through the API got simpler: send markdown or HTML, whichever you have",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-27T17:30:00+00:00"
+    },
+    {
+     "title": "And the API docs were rewritten to earn that story",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-27T17:30:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-27T17:30:00+00:00"
+    },
+    {
+     "title": "The RSS.chat network has a name and a front door",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-26T16:49:00+00:00"
+    },
+    {
+     "title": "Every user has a feed from the moment they sign up",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-25T22:17:00+00:00"
+    },
+    {
+     "title": "And every server can now back itself up, nightly",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-25T22:17:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-25T22:17:00+00:00"
+    },
+    {
+     "title": "The Docs menu now reaches everything",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-25T15:39:00+00:00"
+    },
+    {
+     "title": "A whole conversation in one call: /getthread",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-25T15:15:00+00:00"
+    },
+    {
+     "title": "The hit counter now counts only rss.chat",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-25T14:56:00+00:00"
+    },
+    {
+     "title": "These worknotes are a feed now",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-24T16:45:00+00:00"
+    },
+    {
+     "title": "The Return key stopped breaking paragraphs at the wrong spot",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-23T23:30:00+00:00"
+    },
+    {
+     "title": "A security fix -- posts are now cleaned as they're saved -- and the first update note of a new kind: how to bring a server you already run up to date",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-23T14:06:00+00:00"
+    },
+    {
+     "title": "Updating a server you already run",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-23T14:06:00+00:00"
+    },
+    {
+     "title": "Posts can carry images now, and the server stores and serves them itself",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-22T22:15:00+00:00"
+    },
+    {
+     "title": "Paste an image into a post -- that is the whole feature",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-22T22:15:00+00:00"
+    },
+    {
+     "title": "SQLite is now the default, everywhere",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-22T15:30:00+00:00"
+    },
+    {
+     "title": "The install docs also gained the piece that was missing: email",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-22T15:30:00+00:00"
+    },
+    {
+     "title": "rss.chat itself now runs on SQLite",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-22T15:30:00+00:00"
+    },
+    {
+     "title": "A startup crash that wore two disguises",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-22T14:45:00+00:00"
+    },
+    {
+     "title": "The Software versions dialog now tells you which database engine the server runs on",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-22T14:45:00+00:00"
+    },
+    {
+     "title": "An rss.chat server can now run on SQLite -- no MySQL, no database setup of any kind",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-21T15:45:00+00:00"
+    },
+    {
+     "title": "And every server now has a backup story: export and import",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-21T15:45:00+00:00"
+    },
+    {
+     "title": "Three small courtesies for writers, all shipped today",
+     "link": "https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md",
+     "date": "2026-07-20T21:45:00+00:00"
+    },
+    {
+     "title": "The reply editor got out of your way",
+     "link": "https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md",
+     "date": "2026-07-20T21:15:00+00:00"
+    }
+   ]
   },
   {
    "title": "Ghost changelog",
