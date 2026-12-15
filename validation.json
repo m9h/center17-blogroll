@@ -743,9 +743,24 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-10T14:00:00+00:00",
+   "latest": "2026-12-14T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Long-range input to cortical microcircuits shapes EEG-BOLD correlation",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015011",
+     "date": "2026-12-14T14:00:00+00:00"
+    },
+    {
+     "title": "Correction: Physical models of embryonic epithelial healing",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015007",
+     "date": "2026-12-14T14:00:00+00:00"
+    },
+    {
+     "title": "Improved inference of multiscale sequence statistics in generative protein models",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014966",
+     "date": "2026-12-14T14:00:00+00:00"
+    },
     {
      "title": "Musculoskeletal simulations reveal how kinematic degrees of freedom and effort shape shoulder neuromuscular control",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015010",
@@ -879,21 +894,6 @@
     {
      "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014876",
-     "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-     "title": "Functional data analysis of spatial clustering identifies prognostic T cell patterns in ovarian cancer",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014519",
-     "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-     "title": "PhagePickr: A bacteria-centric computational tool for designing resistance-aware phage cocktails",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014150",
-     "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-     "title": "Microbial cell-adaptive segmentation in quantitative phase imaging",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013738",
      "date": "2026-11-30T14:00:00+00:00"
     }
    ]
@@ -2521,9 +2521,39 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-12T15:43:28+00:00",
+   "latest": "2026-12-14T23:32:23+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/14.html#a233223",
+     "date": "2026-12-14T23:32:23+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/14.html#a224911",
+     "date": "2026-12-14T22:49:11+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/14.html#a190604",
+     "date": "2026-12-14T19:06:04+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/14.html#a182732",
+     "date": "2026-12-14T18:27:32+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/14.html#a190520",
+     "date": "2026-12-14T19:05:20+00:00"
+    },
+    {
+     "title": "Adventures in BonBon Land",
+     "link": "http://scripting.com/2026/12/13/002527.html?title=adventuresInBonbonLand",
+     "date": "2026-12-14T00:25:27+00:00"
+    },
     {
      "title": "Edit this Page in 2026",
      "link": "http://scripting.com/2026/12/12/154328.html?title=editThisPageIn2026",
@@ -2693,36 +2723,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/03.html#a142644",
      "date": "2026-12-03T14:26:44+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/03.html#a142616",
-     "date": "2026-12-03T14:26:16+00:00"
-    },
-    {
-     "title": "An ad Substack made for me",
-     "link": "http://scripting.com/2026/12/03/215903.html?title=anAdSubstackMadeForMe",
-     "date": "2026-12-03T21:59:03+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/02.html#a155121",
-     "date": "2026-12-02T15:51:21+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/02.html#a141528",
-     "date": "2026-12-02T14:15:28+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/01.html#a121450",
-     "date": "2026-12-01T12:14:50+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/01.html#a123002",
-     "date": "2026-12-01T12:30:02+00:00"
     }
    ]
   },
