@@ -8,9 +8,110 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": null,
+   "latest": "2026-12-15T00:00:00-05:00",
    "status": 200,
-   "items": []
+   "items": [
+    {
+     "title": "Unity requires physically enforced agreement",
+     "link": "https://arxiv.org/abs/2612.19061",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Information-theoretic auxiliaries enhance healing following damage in self-organizing neural cellular automata",
+     "link": "https://arxiv.org/abs/2612.19062",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI",
+     "link": "https://arxiv.org/abs/2612.19118",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "jamica: A JAX-Based Implementation of Adaptive Mixture ICA with an MNE-Python Interface",
+     "link": "https://arxiv.org/abs/2612.19610",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Turning AI success on human benchmarks into cognitive discovery",
+     "link": "https://arxiv.org/abs/2612.19611",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Decoding of visual image categories with time-domain fNIRS",
+     "link": "https://arxiv.org/abs/2612.20661",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Dynamics of spatially-embedded neuronal networks with distant-dependent synaptic delays",
+     "link": "https://arxiv.org/abs/2612.20865",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Human Gaze Reveals Task-Dependent Alignment Between Vision Model Depth and Human Visual Cortex",
+     "link": "https://arxiv.org/abs/2612.21046",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Collective Field Theory of Neural Systems. II. From Collective Order to the Emergence of Cognitive Phenomena",
+     "link": "https://arxiv.org/abs/2612.21262",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Umzeit II: The REM Attention Reset",
+     "link": "https://arxiv.org/abs/2612.21279",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "GLIMPSE: Representations of gaze and pupil size for decoding and predicting behaviour and individual differences",
+     "link": "https://arxiv.org/abs/2612.22218",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "A Nonlinear Filtering Model of Cross-Frequency Coupling (CFC)",
+     "link": "https://arxiv.org/abs/2612.15774",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Predicting Brain Functional Connectivity beyond Population Mean from SNP Profile",
+     "link": "https://arxiv.org/abs/2612.19108",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Aphasia-informed lesions and relearning in large language models",
+     "link": "https://arxiv.org/abs/2612.21873",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG",
+     "link": "https://arxiv.org/abs/2612.22359",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Complex systems approaches to brain dynamics: from synchronisation to population models",
+     "link": "https://arxiv.org/abs/2612.22750",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Shunting Inhibition and Dendritic Branching Shape Local Credit Assignment",
+     "link": "https://arxiv.org/abs/2607.03556",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Trainable sparse dendritic networks reveal regime-dependent roles for shunting inhibition and morphology",
+     "link": "https://arxiv.org/abs/2611.17434",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "Nodule-level AI complementing size and growth in lung cancer screening: An open benchmark against guidelines, radiologists, and leading AI models",
+     "link": "https://arxiv.org/abs/2512.00281",
+     "date": "2026-12-15T00:00:00-05:00"
+    },
+    {
+     "title": "MyoBench: Benchmarking Surface Electromyography Foundation Models",
+     "link": "https://arxiv.org/abs/2611.08199",
+     "date": "2026-12-15T00:00:00-05:00"
+    }
+   ]
   },
   {
    "title": "The Transmitter",
@@ -855,22 +956,32 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-14T00:00:00+00:00",
+   "latest": "2026-12-15T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Monkeys see like we do but with important qualitative differences",
+     "link": "https://elifesciences.org/articles/110743",
+     "date": "2026-12-15T00:00:00+00:00"
+    },
+    {
+     "title": "Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution",
+     "link": "https://elifesciences.org/articles/109286",
+     "date": "2026-12-15T00:00:00+00:00"
+    },
     {
      "title": "Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch",
      "link": "https://elifesciences.org/articles/108826",
      "date": "2026-12-14T00:00:00+00:00"
     },
     {
-     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
-     "link": "https://elifesciences.org/articles/110788",
+     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
+     "link": "https://elifesciences.org/articles/112314",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
-     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
-     "link": "https://elifesciences.org/articles/112314",
+     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
+     "link": "https://elifesciences.org/articles/110788",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
@@ -954,23 +1065,23 @@
      "date": "2026-11-25T00:00:00+00:00"
     },
     {
-     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
-     "link": "https://elifesciences.org/articles/91258",
-     "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
      "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
      "link": "https://elifesciences.org/articles/107990",
      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
-     "link": "https://elifesciences.org/articles/110466",
-     "date": "2026-11-23T00:00:00+00:00"
+     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
+     "link": "https://elifesciences.org/articles/91258",
+     "date": "2026-11-24T00:00:00+00:00"
     },
     {
      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
      "link": "https://elifesciences.org/articles/113568",
+     "date": "2026-11-23T00:00:00+00:00"
+    },
+    {
+     "title": "ATP8B1\u2013TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+     "link": "https://elifesciences.org/articles/110466",
      "date": "2026-11-23T00:00:00+00:00"
     },
     {
@@ -979,24 +1090,14 @@
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
-     "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-     "link": "https://elifesciences.org/articles/111304",
+     "title": "Cognitive control networks in human and macaque",
+     "link": "https://elifesciences.org/articles/111502",
      "date": "2026-11-20T00:00:00+00:00"
     },
     {
      "title": "Correction: MotorNet, a Python toolbox for controlling differentiable biomechanical effectors with artificial neural networks",
      "link": "https://elifesciences.org/articles/113786",
      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-     "title": "Cognitive control networks in human and macaque",
-     "link": "https://elifesciences.org/articles/111502",
-     "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-     "title": "Decreased astrocytic CCL5 by <i>Mir324</i> ameliorates ischemic stroke injury via the CCR5/ERK/CREB pathway",
-     "link": "https://elifesciences.org/articles/101719",
-     "date": "2026-11-19T00:00:00+00:00"
     }
    ]
   }
@@ -1148,9 +1249,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-12T22:05:26+00:00",
+   "latest": "2026-12-15T09:24:51+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Motion-induced negative error correlation in split-half tSNR for short rsfMRI windows",
+     "link": "https://neurostars.org/t/motion-induced-negative-error-correlation-in-split-half-tsnr-for-short-rsfmri-windows/39180",
+     "date": "2026-12-15T09:24:51+00:00"
+    },
     {
      "title": "Method feedback wanted: Exact factored-prior RTS Kalman smoother on 223k-DOF NYHead (14.5 TiB -> 5 MiB) + N=30 OPM skull calibration",
      "link": "https://neurostars.org/t/method-feedback-wanted-exact-factored-prior-rts-kalman-smoother-on-223k-dof-nyhead-14-5-tib-5-mib-n-30-opm-skull-calibration/39176",
@@ -1295,11 +1401,6 @@
      "title": "How to Handle Multiple Resting-state Runs with XCP-D Derivatives",
      "link": "https://neurostars.org/t/how-to-handle-multiple-resting-state-runs-with-xcp-d-derivatives/39114",
      "date": "2026-11-17T03:55:48+00:00"
-    },
-    {
-     "title": "Mean-centering a continuous predictor in a second-level SPM12 multiple regression model with two groups: within-group or grand-mean centering?",
-     "link": "https://neurostars.org/t/mean-centering-a-continuous-predictor-in-a-second-level-spm12-multiple-regression-model-with-two-groups-within-group-or-grand-mean-centering/39111",
-     "date": "2026-11-13T20:19:01+00:00"
     }
    ]
   },
@@ -1928,9 +2029,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-14T00:00:00+00:00",
+   "latest": "2026-12-15T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec591",
+     "date": "2026-12-15T00:00:00+00:00"
+    },
+    {
+     "title": "Decoding music-brain interaction during sleep via tensor component analysis",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aeca76",
+     "date": "2026-12-15T00:00:00+00:00"
+    },
     {
      "title": "Preferential sub-surface gold layer dissolution during electrical stimulation stability testing of neural electrodes",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe6c",
@@ -1970,16 +2081,6 @@
      "title": "DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec78a",
      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-     "title": "A post-training quantization framework for EEG-based sleep stage classification",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec592",
-     "date": "2026-12-08T00:00:00+00:00"
-    },
-    {
-     "title": "Emotion recognition oriented to hierarchical brain networks: a contrastive learning\u2013driven novel dual-geometric space framework",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec66c",
-     "date": "2026-12-08T00:00:00+00:00"
     }
    ]
   },
@@ -2490,13 +2591,13 @@
     },
     {
      "title": "",
-     "link": "http://scripting.com/2026/12/14.html#a182732",
-     "date": "2026-12-14T18:27:32+00:00"
+     "link": "http://scripting.com/2026/12/14.html#a190520",
+     "date": "2026-12-14T19:05:20+00:00"
     },
     {
      "title": "",
-     "link": "http://scripting.com/2026/12/14.html#a190520",
-     "date": "2026-12-14T19:05:20+00:00"
+     "link": "http://scripting.com/2026/12/14.html#a182732",
+     "date": "2026-12-14T18:27:32+00:00"
     },
     {
      "title": "Adventures in BonBon Land",
