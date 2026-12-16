@@ -275,6 +275,11 @@
      "date": "2026-12-15T00:00:00+00:00"
     },
     {
+     "title": "Mapping individual neuroanatomical alterations to schizophrenia psychopathology with normative modeling",
+     "link": "https://www.nature.com/articles/s41398-026-04597-z",
+     "date": "2026-12-15T00:00:00+00:00"
+    },
+    {
      "title": "Reduced brain-state flexibility across rest and naturalistic conditions in obsessive-compulsive disorder",
      "link": "https://www.nature.com/articles/s41398-026-04608-z",
      "date": "2026-12-14T00:00:00+00:00"
@@ -298,11 +303,6 @@
      "title": "Ventral tegmental area amylin receptors modulate negative responses to social stress",
      "link": "https://www.nature.com/articles/s41398-026-04604-3",
      "date": "2026-12-12T00:00:00+00:00"
-    },
-    {
-     "title": "Sex differences in transcriptome and estrogen effects on cellular phenotypes in an iPSC-NPC model of schizophrenia",
-     "link": "https://www.nature.com/articles/s41398-026-04602-5",
-     "date": "2026-12-11T00:00:00+00:00"
     }
    ]
   },
@@ -714,7 +714,7 @@
      "date": "2026-10-11T00:00:00+00:00"
     },
     {
-     "title": "High-definition transcranial direct current stimulation (HD-tDCS) modulates neural response for face-emotion recognition in major depression",
+     "title": "High-Definition Transcranial Direct Current Stimulation Modulates Neural Response for Face-Emotion Recognition in Major Depression",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00285-5/fulltext?rss=yes",
      "date": "2026-10-09T00:00:00+00:00"
     },
@@ -793,9 +793,24 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-14T14:00:00+00:00",
+   "latest": "2026-12-15T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Correction: Ion dynamics underlying the seizure delay effect of low-frequency electrical stimulation",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015008",
+     "date": "2026-12-15T14:00:00+00:00"
+    },
+    {
+     "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015003",
+     "date": "2026-12-15T14:00:00+00:00"
+    },
+    {
+     "title": "MORPH: Integrating multi-scale priors from driver-centric targeted regulation to pathway crosstalk for interpretable cancer prognosis",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015000",
+     "date": "2026-12-15T14:00:00+00:00"
+    },
     {
      "title": "Long-range input to cortical microcircuits shapes EEG-BOLD correlation",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015011",
@@ -930,21 +945,6 @@
      "title": "Sequence control of hydration structure and dynamics in peptide condensates",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014978",
      "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-     "title": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014958",
-     "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-     "title": "Epidemic reproduction numbers in spatial networks",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014947",
-     "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-     "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014876",
-     "date": "2026-11-30T14:00:00+00:00"
     }
    ]
   },
@@ -1020,13 +1020,13 @@
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "The time course of neural activity predictive of self-initiated movement",
-     "link": "https://elifesciences.org/articles/109913",
+     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+     "link": "https://elifesciences.org/articles/108798",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-     "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
-     "link": "https://elifesciences.org/articles/108798",
+     "title": "The time course of neural activity predictive of self-initiated movement",
+     "link": "https://elifesciences.org/articles/109913",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
