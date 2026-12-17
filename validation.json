@@ -1719,9 +1719,29 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from freesurfer",
-   "latest": "2026-12-04T22:29:44+00:00",
+   "latest": "2026-12-16T22:46:52+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "dev_nightly_tests_darwin_x86_64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
+     "date": "2026-12-16T22:46:52+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_darwin_arm64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
+     "date": "2026-12-16T22:46:52+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_x86_64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_x86_64",
+     "date": "2026-12-16T22:46:52+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_arm64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
+     "date": "2026-12-16T22:46:52+00:00"
+    },
     {
      "title": "dev_nightly_tests_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
@@ -1743,16 +1763,6 @@
      "date": "2026-12-04T22:29:44+00:00"
     },
     {
-     "title": "dev_nightly_tests_darwin_x86_64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
-     "date": "2026-12-04T22:29:44+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_darwin_arm64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
-     "date": "2026-12-04T22:29:44+00:00"
-    },
-    {
      "title": "dev_nightly_build_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
      "date": "2026-12-04T22:29:44+00:00"
@@ -1760,16 +1770,6 @@
     {
      "title": "dev_nightly_build_ub22",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
-     "date": "2026-12-04T22:29:44+00:00"
-    },
-    {
-     "title": "dev_nightly_build_rok9",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
-     "date": "2026-12-04T22:29:44+00:00"
-    },
-    {
-     "title": "dev_nightly_build_rok8",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
      "date": "2026-12-04T22:29:44+00:00"
     }
    ]
@@ -2009,9 +2009,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-16T00:00:00+00:00",
+   "latest": "2026-12-17T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Feasibility of intraoperative brain glioma localization with electrocorticography",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aeca77",
+     "date": "2026-12-17T00:00:00+00:00"
+    },
     {
      "title": "Identifying synchronized EEG patterns across individuals and datasets during emotional audiovisual stimulation",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecba8",
@@ -2056,11 +2061,6 @@
      "title": "Patient-specific calibration of scalp EEG for intracranial band-power prediction during working memory",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec8b0",
      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Compact SC-LIF: a factorized hybrid network for motor imagery EEG decoding",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec738",
-     "date": "2026-12-09T00:00:00+00:00"
     }
    ]
   },
