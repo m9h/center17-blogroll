@@ -101,9 +101,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-17T05:00:46+00:00",
+   "latest": "2026-12-17T21:59:59+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "U.S. government cancels \u2018coyote grief\u2019 grant after campaign from activist group",
+     "link": "https://www.thetransmitter.org/funding/u-s-government-cancels-coyote-grief-grant-after-campaign-from-activist-group/",
+     "date": "2026-12-17T21:59:59+00:00"
+    },
     {
      "title": "Fragile X syndrome gene leads double life in neurons",
      "link": "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
@@ -148,11 +153,6 @@
      "title": "Single neurons bear markers of complex thought",
      "link": "https://www.thetransmitter.org/cognitive-neuroscience/single-neurons-bear-markers-of-complex-thought/",
      "date": "2026-12-10T19:01:14+00:00"
-    },
-    {
-     "title": "Pangenome study uncovers new variants in genes linked to autism",
-     "link": "https://www.thetransmitter.org/spectrum/pangenome-study-uncovers-new-variants-in-genes-linked-to-autism/",
-     "date": "2026-12-10T05:00:55+00:00"
     }
    ]
   },
@@ -241,9 +241,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-16T00:00:00+00:00",
+   "latest": "2026-12-17T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Early life stress modulates behavioral sensitivity to alcohol and promotes escalation of alcohol drinking",
+     "link": "https://www.nature.com/articles/s41398-026-04607-0",
+     "date": "2026-12-17T00:00:00+00:00"
+    },
+    {
+     "title": "Beyond pro-inflammatory markers: Unalamation, regulatory lipid mediators, and psychiatric risk",
+     "link": "https://www.nature.com/articles/s41398-026-04614-1",
+     "date": "2026-12-17T00:00:00+00:00"
+    },
     {
      "title": "Antidepressant drugs have pharmacological- and time-dependent effects on reinforcement learning in healthy volunteers A 7 weeks randomized double-blind placebo-controlled study",
      "link": "https://www.nature.com/articles/s41398-026-04673-4",
@@ -273,16 +283,6 @@
      "title": "Transcriptomic and neurotransmitter signatures of edge-centric brain entropy linked to anhedonia heterogeneity and suicidal ideation in depression",
      "link": "https://www.nature.com/articles/s41398-026-04698-9",
      "date": "2026-12-13T00:00:00+00:00"
-    },
-    {
-     "title": "Developmental calibration of locus coeruleus-norepinephrine networks in the context of adverse childhood experiences",
-     "link": "https://www.nature.com/articles/s41398-026-04688-x",
-     "date": "2026-12-13T00:00:00+00:00"
-    },
-    {
-     "title": "Brain and hormonal alterations of early trauma linked to binge-like eating",
-     "link": "https://www.nature.com/articles/s41398-026-04592-4",
-     "date": "2026-12-12T00:00:00+00:00"
     }
    ]
   },
@@ -773,9 +773,59 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-16T14:00:00+00:00",
+   "latest": "2026-12-17T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015024",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "Balancing inhibition and sparsity for stable, accurate cerebellar learning",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015023",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "A mechanistic model of protein kinase A dynamics under pro- and anti-nociceptive inputs",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015022",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "Subcellular proteome niche discovery using semi-supervised functional clustering",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015021",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014987",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014973",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "A model of local and global reciprocity",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014507",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "title": "Reduced-precision stochastic simulation for mathematical biology",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014286",
+     "date": "2026-12-17T14:00:00+00:00"
+    },
     {
      "title": "Interpretable geometric grammar reveals \u03b2-fold boundaries and architectural signatures",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015019",
@@ -875,56 +925,6 @@
      "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013855",
      "date": "2026-12-03T14:00:00+00:00"
-    },
-    {
-     "title": "Correction: FoMo: A unifying theory of visual foraging",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014996",
-     "date": "2026-12-02T14:00:00+00:00"
-    },
-    {
-     "title": "Modeling echolocation as an active pursuit of information via infotaxis",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014983",
-     "date": "2026-12-02T14:00:00+00:00"
-    },
-    {
-     "title": "A spatiotemporal electromechanical ventricular myocyte model to study excitation-contraction coupling and mechano-chemo transduction",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014972",
-     "date": "2026-12-02T14:00:00+00:00"
-    },
-    {
-     "title": "How much variance does your model explain? A clarifying note on the use of split-half reliability for computing noise ceilings",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014999",
-     "date": "2026-12-01T14:00:00+00:00"
-    },
-    {
-     "title": "Correction: Fast and interpretable quantification of biological shape heterogeneity via stratified Wasserstein kernel",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993",
-     "date": "2026-12-01T14:00:00+00:00"
-    },
-    {
-     "title": "Top-down feedback can explain the existence of working memory traces in early visual cortex",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014982",
-     "date": "2026-12-01T14:00:00+00:00"
-    },
-    {
-     "title": "Exploring the ubiquitination modification regulatory network in osteoarthritis using AI models",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014967",
-     "date": "2026-12-01T14:00:00+00:00"
-    },
-    {
-     "title": "Assembling ensembles: A typology for approaches across disciplines",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014964",
-     "date": "2026-12-01T14:00:00+00:00"
-    },
-    {
-     "title": "Ten simple rules for inclusively supporting attendance and engagement in higher education",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014961",
-     "date": "2026-12-01T14:00:00+00:00"
-    },
-    {
-     "title": "Topological decoding of grid cell activity via path lifting to covering spaces",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014943",
-     "date": "2026-12-01T14:00:00+00:00"
     }
    ]
   },
