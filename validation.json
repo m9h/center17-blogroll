@@ -311,6 +311,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Divergent roles of orexin and dynorphin in modulating VTA dopamine projections to the BLA after morphine exposure",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01744-0/fulltext?rss=yes",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
      "title": "Define, Assess, Read Out, Treat (DART): A Staged Framework for Precision Circuit Therapeutics in Psychiatry",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01743-9/fulltext?rss=yes",
      "date": "2026-12-13T00:00:00+00:00"
@@ -504,11 +509,6 @@
      "title": "The genetic orchestra of autism and its intersections with epilepsy, intellectual disability, and ADHD",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01588-X/fulltext?rss=yes",
      "date": "2026-10-09T00:00:00+00:00"
-    },
-    {
-     "title": "Sleep and Drug Use: Neuroimaging Evidence for a Multidimensional Brain Framework",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01583-0/fulltext?rss=yes",
-     "date": "2026-10-05T00:00:00+00:00"
     }
    ]
   },
@@ -896,17 +896,27 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-17T00:00:00+00:00",
+   "latest": "2026-12-18T00:00:00+00:00",
    "status": 200,
    "items": [
     {
-     "title": "Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors",
-     "link": "https://elifesciences.org/articles/109080",
-     "date": "2026-12-17T00:00:00+00:00"
+     "title": "Limitations of pupil diameter as a proxy for modes of locus coeruleus activity",
+     "link": "https://elifesciences.org/articles/112525",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+     "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
+     "link": "https://elifesciences.org/articles/110088",
+     "date": "2026-12-18T00:00:00+00:00"
     },
     {
      "title": "Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in <i>Drosophila</i>",
      "link": "https://elifesciences.org/articles/114001",
+     "date": "2026-12-17T00:00:00+00:00"
+    },
+    {
+     "title": "Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors",
+     "link": "https://elifesciences.org/articles/109080",
      "date": "2026-12-17T00:00:00+00:00"
     },
     {
@@ -920,13 +930,13 @@
      "date": "2026-12-16T00:00:00+00:00"
     },
     {
-     "title": "Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution",
-     "link": "https://elifesciences.org/articles/109286",
+     "title": "Monkeys see like we do but with important qualitative differences",
+     "link": "https://elifesciences.org/articles/110743",
      "date": "2026-12-15T00:00:00+00:00"
     },
     {
-     "title": "Monkeys see like we do but with important qualitative differences",
-     "link": "https://elifesciences.org/articles/110743",
+     "title": "Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution",
+     "link": "https://elifesciences.org/articles/109286",
      "date": "2026-12-15T00:00:00+00:00"
     },
     {
@@ -935,13 +945,13 @@
      "date": "2026-12-14T00:00:00+00:00"
     },
     {
-     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
-     "link": "https://elifesciences.org/articles/110788",
+     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
+     "link": "https://elifesciences.org/articles/112314",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
-     "title": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
-     "link": "https://elifesciences.org/articles/112314",
+     "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
+     "link": "https://elifesciences.org/articles/110788",
      "date": "2026-12-09T00:00:00+00:00"
     },
     {
@@ -970,6 +980,11 @@
      "date": "2026-12-03T00:00:00+00:00"
     },
     {
+     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+     "link": "https://elifesciences.org/articles/108043",
+     "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
      "title": "The time course of neural activity predictive of self-initiated movement",
      "link": "https://elifesciences.org/articles/109913",
      "date": "2026-12-02T00:00:00+00:00"
@@ -987,11 +1002,6 @@
     {
      "title": "A nanoscale atlas of extracellular vesicles and particles in <i>Drosophila</i> olfactory sensilla",
      "link": "https://elifesciences.org/articles/112252",
-     "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
-     "link": "https://elifesciences.org/articles/108043",
      "date": "2026-12-02T00:00:00+00:00"
     },
     {
@@ -1028,16 +1038,6 @@
      "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in <i>Drosophila melanogaster</i>",
      "link": "https://elifesciences.org/articles/107990",
      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-     "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
-     "link": "https://elifesciences.org/articles/91258",
-     "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-     "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
-     "link": "https://elifesciences.org/articles/113568",
-     "date": "2026-11-23T00:00:00+00:00"
     }
    ]
   }
@@ -1679,58 +1679,58 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from freesurfer",
-   "latest": "2026-12-16T22:46:52+00:00",
+   "latest": "2026-12-17T14:05:55+00:00",
    "status": 200,
    "items": [
     {
-     "title": "dev_nightly_tests_darwin_x86_64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
-     "date": "2026-12-16T22:46:52+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_darwin_arm64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
-     "date": "2026-12-16T22:46:52+00:00"
-    },
-    {
-     "title": "dev_nightly_build_darwin_x86_64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_x86_64",
-     "date": "2026-12-16T22:46:52+00:00"
-    },
-    {
-     "title": "dev_nightly_build_darwin_arm64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
-     "date": "2026-12-16T22:46:52+00:00"
-    },
-    {
      "title": "dev_nightly_tests_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
-     "date": "2026-12-04T22:29:44+00:00"
+     "date": "2026-12-17T14:05:55+00:00"
     },
     {
      "title": "dev_nightly_tests_ub22",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub22",
-     "date": "2026-12-04T22:29:44+00:00"
+     "date": "2026-12-17T14:05:55+00:00"
     },
     {
      "title": "dev_nightly_tests_rok9",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok9",
-     "date": "2026-12-04T22:29:44+00:00"
+     "date": "2026-12-17T14:05:55+00:00"
     },
     {
-     "title": "dev_nightly_tests_rok8",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok8",
-     "date": "2026-12-04T22:29:44+00:00"
+     "title": "dev_nightly_tests_darwin_x86_64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
+     "date": "2026-12-17T14:05:55+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_darwin_arm64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
+     "date": "2026-12-17T14:05:55+00:00"
     },
     {
      "title": "dev_nightly_build_ub24",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
-     "date": "2026-12-04T22:29:44+00:00"
+     "date": "2026-12-17T14:05:55+00:00"
     },
     {
      "title": "dev_nightly_build_ub22",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
-     "date": "2026-12-04T22:29:44+00:00"
+     "date": "2026-12-17T14:05:55+00:00"
+    },
+    {
+     "title": "dev_nightly_build_rok9",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
+     "date": "2026-12-17T14:05:55+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_x86_64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_x86_64",
+     "date": "2026-12-17T14:05:55+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_arm64",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
+     "date": "2026-12-17T14:05:55+00:00"
     }
    ]
   },
@@ -1969,9 +1969,29 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-17T00:00:00+00:00",
+   "latest": "2026-12-18T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Low-amplitude intracortical microstimulation produces short-latency modulation throughout the cortical reach-to-grasp network",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec197",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+     "title": "Optimal calibration of the endpoint-corrected Hilbert transform",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecafc",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+     "title": "Age-related EEG modulation by visual and haptic feedback during interactive hand rehabilitation: a comparison of younger and older adults",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecba9",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+     "title": "Feasibility and state-dependent neurophysiological effects of intention-driven transcutaneous electrical spinal cord stimulation",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecc70",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
     {
      "title": "Feasibility of intraoperative brain glioma localization with electrocorticography",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aeca77",
@@ -2000,26 +2020,6 @@
     {
      "title": "Spectral smoothing explains the offline gain from cross-order single-trial MEG movement decoding for non-invasive BCI",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb69",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Rapid prediction of peripheral axonal activation under multipolar stimulation using artificial intelligence methods",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe6d",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Rest-to-task transfer of sparse-to-full EEG reconstruction for cognitive-load decoding",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec3d8",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Geometry matters in continuous EMG decoding: comparing spatial representations across decoder architectures",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec6dd",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Patient-specific calibration of scalp EEG for intracranial band-power prediction during working memory",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec8b0",
      "date": "2026-12-11T00:00:00+00:00"
     }
    ]
