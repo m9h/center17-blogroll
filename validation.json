@@ -8,88 +8,48 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-17T00:00:00-05:00",
+   "latest": "2026-12-18T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Attention-based Routing for Interpretable Multimodal Brain Encoding",
-     "link": "https://arxiv.org/abs/2612.25194",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "A Drosophila connectome prior enables adaptable embodied control",
+     "link": "https://arxiv.org/abs/2612.27285",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "TMSWarp: An Accelerated Implementation for Brain Stimulation Analysis",
-     "link": "https://arxiv.org/abs/2612.25205",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Three-timescale analysis reveals mechanisms for cycling between non-rapid eye movement sleep and rapid eye movement sleep in the Diniz Behn-Booth model",
+     "link": "https://arxiv.org/abs/2612.27287",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "fMRI Emotion Recognition",
-     "link": "https://arxiv.org/abs/2612.25214",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
+     "link": "https://arxiv.org/abs/2612.27438",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts",
-     "link": "https://arxiv.org/abs/2612.25230",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
+     "link": "https://arxiv.org/abs/2612.27747",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "An information budget for neural decoding",
-     "link": "https://arxiv.org/abs/2612.25541",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
+     "link": "https://arxiv.org/abs/2612.28496",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
-     "link": "https://arxiv.org/abs/2612.25948",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+     "link": "https://arxiv.org/abs/2612.28320",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "Spike Train Spotting: a novel method to infer synaptic connectivity in brain organoids",
-     "link": "https://arxiv.org/abs/2612.26256",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Travelling waves modulated by slow ionic channel activity in spiking networks of integrate-and-fire neurons",
+     "link": "https://arxiv.org/abs/2511.05232",
+     "date": "2026-12-18T00:00:00-05:00"
     },
     {
-     "title": "When does an integrated system have a feedforward twin? Noise, size and the location of integration in integrated information theory",
-     "link": "https://arxiv.org/abs/2612.26452",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Human brain maps shape psychological response profiles in LLMs",
-     "link": "https://arxiv.org/abs/2612.26929",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
-     "link": "https://arxiv.org/abs/2612.25262",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Subgroup Specific Explainable Multimodal AI for Precision Diagnosis of Mild Cognitive Impairment in Alzheimer's Disease and Related Dementias",
-     "link": "https://arxiv.org/abs/2612.25772",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "ForceMixer: Interaction-Regulated Token Mixing for Redundant Multi-Channel Time Series",
-     "link": "https://arxiv.org/abs/2612.25973",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Learning to forecast time series independently of the observer",
-     "link": "https://arxiv.org/abs/2612.26736",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Are we aligned yet?",
-     "link": "https://arxiv.org/abs/2612.27075",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Analysis of Evolving Cortical Neuronal Networks Using Visual Informatics",
-     "link": "https://arxiv.org/abs/2502.20862",
-     "date": "2026-12-17T00:00:00-05:00"
-    },
-    {
-     "title": "Planning difficulty and temporal constraints differently shape the level of detail and ordering of visual exploration",
-     "link": "https://arxiv.org/abs/2603.19881",
-     "date": "2026-12-17T00:00:00-05:00"
+     "title": "Hierarchical organization of critical brain dynamics",
+     "link": "https://arxiv.org/abs/2604.21832",
+     "date": "2026-12-18T00:00:00-05:00"
     }
    ]
   },
@@ -241,9 +201,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-17T00:00:00+00:00",
+   "latest": "2026-12-18T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Central autonomic network oscillations, heart rate variability, and symptom severity in major depressive disorder: an MEG study",
+     "link": "https://www.nature.com/articles/s41398-026-04650-x",
+     "date": "2026-12-18T00:00:00+00:00"
+    },
     {
      "title": "Early life stress modulates behavioral sensitivity to alcohol and promotes escalation of alcohol drinking",
      "link": "https://www.nature.com/articles/s41398-026-04607-0",
@@ -278,11 +243,6 @@
      "title": "Reduced brain-state flexibility across rest and naturalistic conditions in obsessive-compulsive disorder",
      "link": "https://www.nature.com/articles/s41398-026-04608-z",
      "date": "2026-12-14T00:00:00+00:00"
-    },
-    {
-     "title": "Transcriptomic and neurotransmitter signatures of edge-centric brain entropy linked to anhedonia heterogeneity and suicidal ideation in depression",
-     "link": "https://www.nature.com/articles/s41398-026-04698-9",
-     "date": "2026-12-13T00:00:00+00:00"
     }
    ]
   },
