@@ -61,9 +61,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-17T21:59:59+00:00",
+   "latest": "2026-12-18T16:29:31+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Writing the next chapter on neuroplasticity",
+     "link": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
+     "date": "2026-12-18T16:29:31+00:00"
+    },
     {
      "title": "U.S. government cancels \u2018coyote grief\u2019 grant after campaign from activist group",
      "link": "https://www.thetransmitter.org/funding/u-s-government-cancels-coyote-grief-grant-after-campaign-from-activist-group/",
@@ -108,11 +113,6 @@
      "title": "Autism editor-in-chief \u2018deeply disappointed and apologetic\u2019 over vaccination schedule paper",
      "link": "https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/",
      "date": "2026-12-11T17:42:30+00:00"
-    },
-    {
-     "title": "Single neurons bear markers of complex thought",
-     "link": "https://www.thetransmitter.org/cognitive-neuroscience/single-neurons-bear-markers-of-complex-thought/",
-     "date": "2026-12-10T19:01:14+00:00"
     }
    ]
   },
@@ -1189,9 +1189,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-17T17:07:20+00:00",
+   "latest": "2026-12-18T15:08:26+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "PCNtoolkit 1.4.1 is out!",
+     "link": "https://neurostars.org/t/pcntoolkit-1-4-1-is-out/39191",
+     "date": "2026-12-18T15:08:26+00:00"
+    },
+    {
+     "title": "GSoC 2027: Call for Project Proposals and Mentors",
+     "link": "https://neurostars.org/t/gsoc-2027-call-for-project-proposals-and-mentors/39190",
+     "date": "2026-12-18T13:01:02+00:00"
+    },
     {
      "title": "[Job ads]: 2 postdoctoral fellows at McLean Hospital & Harvard Medical School",
      "link": "https://neurostars.org/t/job-ads-2-postdoctoral-fellows-at-mclean-hospital-harvard-medical-school/39187",
@@ -1331,16 +1341,6 @@
      "title": "fMRIPrep 25.2.7 folder organization",
      "link": "https://neurostars.org/t/fmriprep-25-2-7-folder-organization/39132",
      "date": "2026-11-25T07:27:13+00:00"
-    },
-    {
-     "title": "Does anyone know why the HCP resting state dataset has both AP and PA runs?",
-     "link": "https://neurostars.org/t/does-anyone-know-why-the-hcp-resting-state-dataset-has-both-ap-and-pa-runs/39130",
-     "date": "2026-11-24T16:38:28+00:00"
-    },
-    {
-     "title": "BIDS Steering Group Election 2026 Results",
-     "link": "https://neurostars.org/t/bids-steering-group-election-2026-results/39129",
-     "date": "2026-11-23T15:07:33+00:00"
     }
    ]
   },
@@ -2511,9 +2511,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-17T16:46:41+00:00",
+   "latest": "2026-12-18T16:26:23+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/18.html#a152310",
+     "date": "2026-12-18T15:23:10+00:00"
+    },
+    {
+     "title": "I asked Google's AI what is true",
+     "link": "http://scripting.com/2026/12/18/162623.html?title=iAskedGooglesAiWhatIsTrue",
+     "date": "2026-12-18T16:26:23+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/17.html#a164641",
@@ -2703,16 +2713,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/07.html#a182523",
      "date": "2026-12-07T18:25:23+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/06.html#a175509",
-     "date": "2026-12-06T17:55:09+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/06.html#a163659",
-     "date": "2026-12-06T16:36:59+00:00"
     }
    ]
   },
