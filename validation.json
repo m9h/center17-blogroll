@@ -61,9 +61,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-18T16:29:31+00:00",
+   "latest": "2026-12-18T22:24:50+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Brain foundation model cuts across multiple modalities",
+     "link": "https://www.thetransmitter.org/systems-neuroscience/brain-foundation-model-cuts-across-multiple-modalities/",
+     "date": "2026-12-18T22:24:50+00:00"
+    },
     {
      "title": "Writing the next chapter on neuroplasticity",
      "link": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
@@ -108,11 +113,6 @@
      "title": "Is our optimism about the fly connectome warranted?",
      "link": "https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/",
      "date": "2026-12-14T05:00:14+00:00"
-    },
-    {
-     "title": "Autism editor-in-chief \u2018deeply disappointed and apologetic\u2019 over vaccination schedule paper",
-     "link": "https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/",
-     "date": "2026-12-11T17:42:30+00:00"
     }
    ]
   },
@@ -733,9 +733,19 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-17T14:00:00+00:00",
+   "latest": "2026-12-18T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Mechanistic modeling of cfDNA fragmentome dynamics reveals associations with progression under immunotherapy",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015017",
+     "date": "2026-12-18T14:00:00+00:00"
+    },
+    {
+     "title": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014453",
+     "date": "2026-12-18T14:00:00+00:00"
+    },
     {
      "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015024",
@@ -875,16 +885,6 @@
      "title": "HERITAGE: Hierarchical effects regression with interactions for trait analysis in genetics",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015006",
      "date": "2026-12-04T14:00:00+00:00"
-    },
-    {
-     "title": "Season-specific influenza transmission dynamics before and after the COVID-19 pandemic in the Republic of Korea: An ensemble Kalman filter approach",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014992",
-     "date": "2026-12-04T14:00:00+00:00"
-    },
-    {
-     "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013855",
-     "date": "2026-12-03T14:00:00+00:00"
     }
    ]
   },
@@ -900,13 +900,13 @@
    "status": 200,
    "items": [
     {
-     "title": "Limitations of pupil diameter as a proxy for modes of locus coeruleus activity",
-     "link": "https://elifesciences.org/articles/112525",
+     "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
+     "link": "https://elifesciences.org/articles/110088",
      "date": "2026-12-18T00:00:00+00:00"
     },
     {
-     "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
-     "link": "https://elifesciences.org/articles/110088",
+     "title": "Limitations of pupil diameter as a proxy for modes of locus coeruleus activity",
+     "link": "https://elifesciences.org/articles/112525",
      "date": "2026-12-18T00:00:00+00:00"
     },
     {
