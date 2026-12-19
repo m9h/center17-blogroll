@@ -8,50 +8,9 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-18T00:00:00-05:00",
+   "latest": null,
    "status": 200,
-   "items": [
-    {
-     "title": "A Drosophila connectome prior enables adaptable embodied control",
-     "link": "https://arxiv.org/abs/2612.27285",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Three-timescale analysis reveals mechanisms for cycling between non-rapid eye movement sleep and rapid eye movement sleep in the Diniz Behn-Booth model",
-     "link": "https://arxiv.org/abs/2612.27287",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
-     "link": "https://arxiv.org/abs/2612.27438",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
-     "link": "https://arxiv.org/abs/2612.27747",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
-     "link": "https://arxiv.org/abs/2612.28496",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
-     "link": "https://arxiv.org/abs/2612.28320",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Travelling waves modulated by slow ionic channel activity in spiking networks of integrate-and-fire neurons",
-     "link": "https://arxiv.org/abs/2511.05232",
-     "date": "2026-12-18T00:00:00-05:00"
-    },
-    {
-     "title": "Hierarchical organization of critical brain dynamics",
-     "link": "https://arxiv.org/abs/2604.21832",
-     "date": "2026-12-18T00:00:00-05:00"
-    }
-   ]
+   "items": []
   },
   {
    "title": "The Transmitter",
@@ -201,9 +160,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-18T00:00:00+00:00",
+   "latest": "2026-12-19T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder",
+     "link": "https://www.nature.com/articles/s41398-026-04611-4",
+     "date": "2026-12-19T00:00:00+00:00"
+    },
     {
      "title": "Central autonomic network oscillations, heart rate variability, and symptom severity in major depressive disorder: an MEG study",
      "link": "https://www.nature.com/articles/s41398-026-04650-x",
@@ -238,11 +202,6 @@
      "title": "Mapping individual neuroanatomical alterations to schizophrenia psychopathology with normative modeling",
      "link": "https://www.nature.com/articles/s41398-026-04597-z",
      "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-     "title": "Reduced brain-state flexibility across rest and naturalistic conditions in obsessive-compulsive disorder",
-     "link": "https://www.nature.com/articles/s41398-026-04608-z",
-     "date": "2026-12-14T00:00:00+00:00"
     }
    ]
   },
@@ -1698,6 +1657,11 @@
      "date": "2026-12-17T14:05:55+00:00"
     },
     {
+     "title": "dev_nightly_tests_rok8",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok8",
+     "date": "2026-12-17T14:05:55+00:00"
+    },
+    {
      "title": "dev_nightly_tests_darwin_x86_64",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
      "date": "2026-12-17T14:05:55+00:00"
@@ -1723,13 +1687,8 @@
      "date": "2026-12-17T14:05:55+00:00"
     },
     {
-     "title": "dev_nightly_build_darwin_x86_64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_x86_64",
-     "date": "2026-12-17T14:05:55+00:00"
-    },
-    {
-     "title": "dev_nightly_build_darwin_arm64",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
+     "title": "dev_nightly_build_rok8",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
      "date": "2026-12-17T14:05:55+00:00"
     }
    ]
@@ -1880,9 +1839,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from dandi-cli",
-   "latest": "2026-12-08T02:59:57+00:00",
+   "latest": "2026-12-19T04:02:33+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "0.86.0",
+     "link": "https://github.com/dandi/dandi-cli/releases/tag/0.86.0",
+     "date": "2026-12-19T04:02:33+00:00"
+    },
     {
      "title": "0.85.0",
      "link": "https://github.com/dandi/dandi-cli/releases/tag/0.85.0",
@@ -1927,11 +1891,6 @@
      "title": "0.78.0",
      "link": "https://github.com/dandi/dandi-cli/releases/tag/0.78.0",
      "date": "2026-08-28T19:39:11+00:00"
-    },
-    {
-     "title": "0.77.0",
-     "link": "https://github.com/dandi/dandi-cli/releases/tag/0.77.0",
-     "date": "2026-08-08T01:08:15+00:00"
     }
    ]
   }
