@@ -169,6 +169,11 @@
      "date": "2026-12-19T00:00:00+00:00"
     },
     {
+     "title": "Significant association of glutamate and glutathione in the frontal lobe with intercorrelated olfactory performance, social cognition, and negative symptoms in early-stage schizophrenia",
+     "link": "https://www.nature.com/articles/s41398-026-04709-9",
+     "date": "2026-12-19T00:00:00+00:00"
+    },
+    {
      "title": "Central autonomic network oscillations, heart rate variability, and symptom severity in major depressive disorder: an MEG study",
      "link": "https://www.nature.com/articles/s41398-026-04650-x",
      "date": "2026-12-18T00:00:00+00:00"
@@ -196,11 +201,6 @@
     {
      "title": "Human clinical cohorts in psychosis research: current landscape, challenges, and future directions",
      "link": "https://www.nature.com/articles/s41398-026-04675-2",
-     "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-     "title": "Mapping individual neuroanatomical alterations to schizophrenia psychopathology with normative modeling",
-     "link": "https://www.nature.com/articles/s41398-026-04597-z",
      "date": "2026-12-15T00:00:00+00:00"
     }
    ]
@@ -269,6 +269,11 @@
    "latest": "2027-01-15T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Recent advances in imaging informed precision neuromodulation",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01747-6/fulltext?rss=yes",
+     "date": "2026-12-19T00:00:00+00:00"
+    },
     {
      "title": "Divergent roles of orexin and dynorphin in modulating VTA dopamine projections to the BLA after morphine exposure",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01744-0/fulltext?rss=yes",
@@ -463,11 +468,6 @@
      "title": "Development of a Messenger RNA Therapy for Schizophrenia",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01589-1/fulltext?rss=yes",
      "date": "2026-10-11T00:00:00+00:00"
-    },
-    {
-     "title": "The genetic orchestra of autism and its intersections with epilepsy, intellectual disability, and ADHD",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01588-X/fulltext?rss=yes",
-     "date": "2026-10-09T00:00:00+00:00"
     }
    ]
   },
