@@ -160,9 +160,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-19T00:00:00+00:00",
+   "latest": "2026-12-20T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Associations of plasma sex-related hormone and protein levels and profiles with alcohol use disorder phenotypes and treatment response",
+     "link": "https://www.nature.com/articles/s41398-026-04610-5",
+     "date": "2026-12-20T00:00:00+00:00"
+    },
+    {
+     "title": "Longitudinal immunophenotyping reveals impaired immune resolution during clinical remission of major depressive episodes",
+     "link": "https://www.nature.com/articles/s41398-026-04617-y",
+     "date": "2026-12-20T00:00:00+00:00"
+    },
     {
      "title": "EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder",
      "link": "https://www.nature.com/articles/s41398-026-04611-4",
@@ -192,16 +202,6 @@
      "title": "Beyond pro-inflammatory markers: Unalamation, regulatory lipid mediators, and psychiatric risk",
      "link": "https://www.nature.com/articles/s41398-026-04614-1",
      "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-     "title": "Antidepressant drugs have pharmacological- and time-dependent effects on reinforcement learning in healthy volunteers A 7 weeks randomized double-blind placebo-controlled study",
-     "link": "https://www.nature.com/articles/s41398-026-04673-4",
-     "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-     "title": "The relationship between baseline neutrophils and response to 12 weeks of antipsychotics in first-episode psychosis",
-     "link": "https://www.nature.com/articles/s41398-026-04566-6",
-     "date": "2026-12-15T00:00:00+00:00"
     }
    ]
   },
