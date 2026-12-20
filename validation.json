@@ -2265,9 +2265,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-19T18:05:02+00:00",
+   "latest": "2026-12-19T23:37:38+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/19.html#a233738",
+     "date": "2026-12-19T23:37:38+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/19.html#a231850",
+     "date": "2026-12-19T23:18:50+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/19.html#a231530",
+     "date": "2026-12-19T23:15:30+00:00"
+    },
     {
      "title": "Dynasties are boring",
      "link": "http://scripting.com/2026/12/19/180502.html?title=dynastiesAreBoring",
@@ -2452,21 +2467,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/07.html#a164025",
      "date": "2026-12-07T16:40:25+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/07.html#a165219",
-     "date": "2026-12-07T16:52:19+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/07.html#a165732",
-     "date": "2026-12-07T16:57:32+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/07.html#a171027",
-     "date": "2026-12-07T17:10:27+00:00"
     }
    ]
   },
