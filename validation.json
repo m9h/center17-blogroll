@@ -8,9 +8,45 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": null,
+   "latest": "2026-12-21T00:00:00-05:00",
    "status": 200,
-   "items": []
+   "items": [
+    {
+     "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
+     "link": "https://arxiv.org/abs/2612.29490",
+     "date": "2026-12-21T00:00:00-05:00"
+    },
+    {
+     "title": "Which Stimuli to Scan? Small Image-Set Selection for Image-to-fmri Encoder Training",
+     "link": "https://arxiv.org/abs/2612.29576",
+     "date": "2026-12-21T00:00:00-05:00"
+    },
+    {
+     "title": "Across-Brain Rhythms",
+     "link": "https://arxiv.org/abs/2612.29661",
+     "date": "2026-12-21T00:00:00-05:00"
+    },
+    {
+     "title": "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation",
+     "link": "https://arxiv.org/abs/2612.29830",
+     "date": "2026-12-21T00:00:00-05:00"
+    },
+    {
+     "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
+     "link": "https://arxiv.org/abs/2612.30393",
+     "date": "2026-12-21T00:00:00-05:00"
+    },
+    {
+     "title": "Dynamical mechanisms of flexible phase-locking in cortical theta oscillators",
+     "link": "https://arxiv.org/abs/2605.08014",
+     "date": "2026-12-21T00:00:00-05:00"
+    },
+    {
+     "title": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
+     "link": "https://arxiv.org/abs/2611.06934",
+     "date": "2026-12-21T00:00:00-05:00"
+    }
+   ]
   },
   {
    "title": "The Transmitter",
@@ -20,58 +56,58 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-18T22:24:50+00:00",
+   "latest": "2026-12-21T05:00:54+00:00",
    "status": 200,
    "items": [
     {
-     "title": "Brain foundation model cuts across multiple modalities",
-     "link": "https://www.thetransmitter.org/systems-neuroscience/brain-foundation-model-cuts-across-multiple-modalities/",
-     "date": "2026-12-18T22:24:50+00:00"
+     "title": "Anne Churchland",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/anne-churchland/",
+     "date": "2026-12-21T05:00:54+00:00"
     },
     {
-     "title": "Writing the next chapter on neuroplasticity",
-     "link": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
-     "date": "2026-12-18T16:29:31+00:00"
+     "title": "Lucina Q. Uddin",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/lucina-q-uddin/",
+     "date": "2026-12-21T05:00:54+00:00"
     },
     {
-     "title": "U.S. government cancels \u2018coyote grief\u2019 grant after campaign from activist group",
-     "link": "https://www.thetransmitter.org/funding/u-s-government-cancels-coyote-grief-grant-after-campaign-from-activist-group/",
-     "date": "2026-12-17T21:59:59+00:00"
+     "title": "Linden Parkes",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/linden-parkes/",
+     "date": "2026-12-21T05:00:48+00:00"
     },
     {
-     "title": "Fragile X syndrome gene leads double life in neurons",
-     "link": "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
-     "date": "2026-12-17T05:00:46+00:00"
+     "title": "Bradley Roberts",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/bradley-roberts/",
+     "date": "2026-12-21T05:00:42+00:00"
     },
     {
-     "title": "Building the tools to capture the brain\u2019s complexity across scales",
-     "link": "https://www.thetransmitter.org/brain-inspired/building-the-tools-to-capture-the-brains-complexity-across-scales/",
-     "date": "2026-12-16T05:10:39+00:00"
+     "title": "Melissa Cooper",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/melissa-cooper/",
+     "date": "2026-12-21T05:00:39+00:00"
     },
     {
-     "title": "Remembering Brian Smith, skydiving neuroethologist who revealed individuality in honeybees",
-     "link": "https://www.thetransmitter.org/behavioral-neuroscience/remembering-brian-smith-skydiving-neuroethologist-who-revealed-individuality-in-honeybees/",
-     "date": "2026-12-16T05:00:20+00:00"
+     "title": "The Transmitter\u2019s top news of 2026",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-top-news-of-2026/",
+     "date": "2026-12-21T05:00:33+00:00"
     },
     {
-     "title": "Glia helped grow larger brains",
-     "link": "https://www.thetransmitter.org/glial-cells/glia-helped-grow-larger-brains/",
-     "date": "2026-12-15T05:00:35+00:00"
+     "title": "Ashley Juavinett",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/ashley-juavinett/",
+     "date": "2026-12-21T05:00:32+00:00"
     },
     {
-     "title": "Automating analysis of monkey behavior; and more",
-     "link": "https://www.thetransmitter.org/spectrum/automating-analysis-of-monkey-behavior-and-more/",
-     "date": "2026-12-15T05:00:21+00:00"
+     "title": "Anna Schroeder",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/anna-schroeder/",
+     "date": "2026-12-21T05:00:30+00:00"
     },
     {
-     "title": "NIH floats policy that would require reporting rodent numbers",
-     "link": "https://www.thetransmitter.org/policy/nih-floats-policy-that-would-require-reporting-rodent-numbers/",
-     "date": "2026-12-14T05:00:17+00:00"
+     "title": "The Transmitter\u2019s favorite essays of 2026",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-favorite-essays-of-2026/",
+     "date": "2026-12-21T05:00:29+00:00"
     },
     {
-     "title": "Is our optimism about the fly connectome warranted?",
-     "link": "https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/",
-     "date": "2026-12-14T05:00:14+00:00"
+     "title": "Annabelle Singer",
+     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/annabelle-singer/",
+     "date": "2026-12-21T05:00:27+00:00"
     }
    ]
   },
@@ -169,11 +205,6 @@
      "date": "2026-12-20T00:00:00+00:00"
     },
     {
-     "title": "Longitudinal immunophenotyping reveals impaired immune resolution during clinical remission of major depressive episodes",
-     "link": "https://www.nature.com/articles/s41398-026-04617-y",
-     "date": "2026-12-20T00:00:00+00:00"
-    },
-    {
      "title": "EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder",
      "link": "https://www.nature.com/articles/s41398-026-04611-4",
      "date": "2026-12-19T00:00:00+00:00"
@@ -202,6 +233,11 @@
      "title": "Beyond pro-inflammatory markers: Unalamation, regulatory lipid mediators, and psychiatric risk",
      "link": "https://www.nature.com/articles/s41398-026-04614-1",
      "date": "2026-12-17T00:00:00+00:00"
+    },
+    {
+     "title": "Antidepressant drugs have pharmacological- and time-dependent effects on reinforcement learning in healthy volunteers A 7 weeks randomized double-blind placebo-controlled study",
+     "link": "https://www.nature.com/articles/s41398-026-04673-4",
+     "date": "2026-12-16T00:00:00+00:00"
     }
    ]
   },
@@ -1148,9 +1184,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-18T15:08:26+00:00",
+   "latest": "2026-12-21T06:21:10+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Comparing live-dealer studios, crash games, and RNG slots",
+     "link": "https://neurostars.org/t/comparing-live-dealer-studios-crash-games-and-rng-slots/39196",
+     "date": "2026-12-21T06:21:10+00:00"
+    },
+    {
+     "title": "Understanding slot RTP, volatility, and demo testing",
+     "link": "https://neurostars.org/t/understanding-slot-rtp-volatility-and-demo-testing/39195",
+     "date": "2026-12-21T05:43:09+00:00"
+    },
     {
      "title": "PCNtoolkit 1.4.1 is out!",
      "link": "https://neurostars.org/t/pcntoolkit-1-4-1-is-out/39191",
@@ -1290,16 +1336,6 @@
      "title": "Is there an authoritative count of direct entorhinal (perforant path) inputs converging onto a single CA3 pyramidal neuron?",
      "link": "https://neurostars.org/t/is-there-an-authoritative-count-of-direct-entorhinal-perforant-path-inputs-converging-onto-a-single-ca3-pyramidal-neuron/39134",
      "date": "2026-11-26T01:17:02+00:00"
-    },
-    {
-     "title": "TumorSynth inside QSIPrep?",
-     "link": "https://neurostars.org/t/tumorsynth-inside-qsiprep/39133",
-     "date": "2026-11-25T13:18:01+00:00"
-    },
-    {
-     "title": "fMRIPrep 25.2.7 folder organization",
-     "link": "https://neurostars.org/t/fmriprep-25-2-7-folder-organization/39132",
-     "date": "2026-11-25T07:27:13+00:00"
     }
    ]
   },
