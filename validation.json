@@ -143,9 +143,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Nature Mental Health",
-   "latest": "2026-12-11T00:00:00+00:00",
+   "latest": "2026-12-21T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "The overlooked role of caregiver stress in early adversity and developmental psychopathology",
+     "link": "https://www.nature.com/articles/s44220-026-00767-6",
+     "date": "2026-12-21T00:00:00+00:00"
+    },
     {
      "title": "Noninvasive brain stimulation for advancing eating disorder treatments: from mechanism to implementation",
      "link": "https://www.nature.com/articles/s44220-026-00769-4",
@@ -180,11 +185,6 @@
      "title": "AI in caregiving: a checklist for families and policymakers",
      "link": "https://www.nature.com/articles/s44220-026-00762-x",
      "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-     "title": "Incidence of personality disorder and its co-occurrence with self-harm in English general practice",
-     "link": "https://www.nature.com/articles/s44220-026-00759-6",
-     "date": "2026-11-30T00:00:00+00:00"
     }
    ]
   },
@@ -196,12 +196,22 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-20T00:00:00+00:00",
+   "latest": "2026-12-21T00:00:00+00:00",
    "status": 200,
    "items": [
     {
+     "title": "Impaired experience-based attentional suppression in major depression: A neurophysiological and cognitive vulnerability marker",
+     "link": "https://www.nature.com/articles/s41398-026-04677-0",
+     "date": "2026-12-21T00:00:00+00:00"
+    },
+    {
      "title": "Associations of plasma sex-related hormone and protein levels and profiles with alcohol use disorder phenotypes and treatment response",
      "link": "https://www.nature.com/articles/s41398-026-04610-5",
+     "date": "2026-12-20T00:00:00+00:00"
+    },
+    {
+     "title": "Longitudinal immunophenotyping reveals impaired immune resolution during clinical remission of major depressive episodes",
+     "link": "https://www.nature.com/articles/s41398-026-04617-y",
      "date": "2026-12-20T00:00:00+00:00"
     },
     {
@@ -228,16 +238,6 @@
      "title": "Early life stress modulates behavioral sensitivity to alcohol and promotes escalation of alcohol drinking",
      "link": "https://www.nature.com/articles/s41398-026-04607-0",
      "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-     "title": "Beyond pro-inflammatory markers: Unalamation, regulatory lipid mediators, and psychiatric risk",
-     "link": "https://www.nature.com/articles/s41398-026-04614-1",
-     "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-     "title": "Antidepressant drugs have pharmacological- and time-dependent effects on reinforcement learning in healthy volunteers A 7 weeks randomized double-blind placebo-controlled study",
-     "link": "https://www.nature.com/articles/s41398-026-04673-4",
-     "date": "2026-12-16T00:00:00+00:00"
     }
    ]
   },
@@ -1964,9 +1964,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-18T00:00:00+00:00",
+   "latest": "2026-12-21T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Towards improving Alzheimer\u2019s intervention: a machine learning approach for biomarker detection through combining MEG and MRI pipelines",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb66",
+     "date": "2026-12-21T00:00:00+00:00"
+    },
+    {
+     "title": "Adaptive tangent-space features for cross-session EEG movement-intent decoding under temporally structured test streams",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecafb",
+     "date": "2026-12-21T00:00:00+00:00"
+    },
     {
      "title": "Low-amplitude intracortical microstimulation produces short-latency modulation throughout the cortical reach-to-grasp network",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec197",
@@ -2006,16 +2016,6 @@
      "title": "Decoding music-brain interaction during sleep via tensor component analysis",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aeca76",
      "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-     "title": "Preferential sub-surface gold layer dissolution during electrical stimulation stability testing of neural electrodes",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebe6c",
-     "date": "2026-12-14T00:00:00+00:00"
-    },
-    {
-     "title": "Spectral smoothing explains the offline gain from cross-order single-trial MEG movement decoding for non-invasive BCI",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb69",
-     "date": "2026-12-11T00:00:00+00:00"
     }
    ]
   },
