@@ -2470,7 +2470,7 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-20T16:55:41+00:00",
+   "latest": "2026-12-20T18:29:30+00:00",
    "status": 200,
    "items": [
     {
@@ -2480,13 +2480,23 @@
     },
     {
      "title": "",
-     "link": "http://scripting.com/2026/12/20.html#a152749",
-     "date": "2026-12-20T15:27:49+00:00"
+     "link": "http://scripting.com/2026/12/20.html#a181455",
+     "date": "2026-12-20T18:14:55+00:00"
     },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/20.html#a152139",
      "date": "2026-12-20T15:21:39+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/20.html#a182930",
+     "date": "2026-12-20T18:29:30+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/20.html#a152749",
+     "date": "2026-12-20T15:27:49+00:00"
     },
     {
      "title": "No one owns facts",
@@ -2662,16 +2672,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/07.html#a000538",
      "date": "2026-12-08T00:05:38+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/07.html#a154237",
-     "date": "2026-12-07T15:42:37+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/07.html#a154727",
-     "date": "2026-12-07T15:47:27+00:00"
     }
    ]
   },
