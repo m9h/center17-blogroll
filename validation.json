@@ -560,9 +560,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
-   "latest": "2026-12-10T00:00:00+00:00",
+   "latest": "2026-12-22T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Computational Linguistic Alignment in Psychosis from Semi-Structured Clinical Interviews",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00369-1/fulltext?rss=yes",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
     {
      "title": "The 5-HT2A Receptor, Familial Depression Risk, and Parental Bonding: A PET Study",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00354-X/fulltext?rss=yes",
@@ -757,11 +762,6 @@
      "title": "Alterations of Default Mode Network Effective Connectivity in Youth With Social Anxiety Disorder",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00233-8/fulltext?rss=yes",
      "date": "2026-08-12T00:00:00+00:00"
-    },
-    {
-     "title": "Advances and Challenges of the Delayed Brain Development Hypothesis for Attention-Deficit/Hyperactivity Disorder: Evidence From Behavior, the Brain, and Genes",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00232-6/fulltext?rss=yes",
-     "date": "2026-08-12T00:00:00+00:00"
     }
    ]
   },
@@ -770,163 +770,8 @@
    "feed": "https://journals.plos.org/ploscompbiol/feed/atom",
    "site": "https://journals.plos.org/ploscompbiol/",
    "note": "",
-   "ok": true,
-   "kind": "atom",
-   "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-21T14:00:00+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "Low-dimensional prefrontal representations of objects during working memory",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015030",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Do standard model assumptions realistically represent HIV dynamics in sex workers? A modelling analysis of South African data",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015029",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "STITCH: Spatial transcriptomics imputation via flow matching with internal learning",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015028",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "scHLC: Exploring the compressibility of single-cell foundation models with heterogeneous low-rank compression",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015027",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Comp2GPR: A sequence-driven framework for gene\u2013protein\u2013reaction rule reconstruction",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015020",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Nonparametric Bayesian contextual control: Integrating automatisation and prior knowledge for stable adaptive behaviour",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015016",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015012",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Ten quick tips for improving predictions from lake water quality models",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015004",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "A framework for the organization of microtubules in developing neurons",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014450",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Clostridial acidogenesis product profiles are discontinuous: A thermodynamic hypothesis",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014400",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Data aggregation and mechanistic modeling enable dose-response analysis of SARS-CoV-1 in non-human primates",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014380",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Computational modeling with The Virtual Brain derives pharmacodynamics of ketamine",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014055",
-     "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-     "title": "Mechanistic modeling of cfDNA fragmentome dynamics reveals associations with progression under immunotherapy",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015017",
-     "date": "2026-12-18T14:00:00+00:00"
-    },
-    {
-     "title": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014453",
-     "date": "2026-12-18T14:00:00+00:00"
-    },
-    {
-     "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015024",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Balancing inhibition and sparsity for stable, accurate cerebellar learning",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015023",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "A mechanistic model of protein kinase A dynamics under pro- and anti-nociceptive inputs",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015022",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Subcellular proteome niche discovery using semi-supervised functional clustering",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015021",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014987",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014973",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "A model of local and global reciprocity",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014507",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Reduced-precision stochastic simulation for mathematical biology",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014286",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Interpretable geometric grammar reveals \u03b2-fold boundaries and architectural signatures",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015019",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "tensorOmics: Data integration for longitudinal omics data using tensor factorisation",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015014",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "Efficient coding characterises altered neural representations elicited by subtle sensory lesions",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015005",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "Protein-level prediction of <i>Klebsiella</i> phage adsorption: What these models learn, and what they do not",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014350",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "Impacts of heminode disruption on auditory processing of noisy sound stimuli",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013964",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "Correction: Ion dynamics underlying the seizure delay effect of low-frequency electrical stimulation",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015008",
-     "date": "2026-12-15T14:00:00+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "title": "eLife: Neuroscience",
@@ -2551,9 +2396,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-21T19:10:36+00:00",
+   "latest": "2026-12-22T16:18:21+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/22.html#a161821",
+     "date": "2026-12-22T16:18:21+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/22.html#a160958",
+     "date": "2026-12-22T16:09:58+00:00"
+    },
+    {
+     "title": "Happy holidays everybody!",
+     "link": "http://scripting.com/2026/12/22/160425.html?title=happyHolidaysEverybody",
+     "date": "2026-12-22T16:04:25+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/21.html#a191036",
@@ -2738,21 +2598,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/09.html#a000814",
      "date": "2026-12-10T00:08:14+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/09.html#a000036",
-     "date": "2026-12-10T00:00:36+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/08.html#a015825",
-     "date": "2026-12-09T01:58:25+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/08.html#a152420",
-     "date": "2026-12-08T15:24:20+00:00"
     }
    ]
   },
