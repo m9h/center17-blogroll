@@ -8,45 +8,9 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-21T00:00:00-05:00",
+   "latest": null,
    "status": 200,
-   "items": [
-    {
-     "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
-     "link": "https://arxiv.org/abs/2612.29490",
-     "date": "2026-12-21T00:00:00-05:00"
-    },
-    {
-     "title": "Which Stimuli to Scan? Small Image-Set Selection for Image-to-fmri Encoder Training",
-     "link": "https://arxiv.org/abs/2612.29576",
-     "date": "2026-12-21T00:00:00-05:00"
-    },
-    {
-     "title": "Across-Brain Rhythms",
-     "link": "https://arxiv.org/abs/2612.29661",
-     "date": "2026-12-21T00:00:00-05:00"
-    },
-    {
-     "title": "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation",
-     "link": "https://arxiv.org/abs/2612.29830",
-     "date": "2026-12-21T00:00:00-05:00"
-    },
-    {
-     "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
-     "link": "https://arxiv.org/abs/2612.30393",
-     "date": "2026-12-21T00:00:00-05:00"
-    },
-    {
-     "title": "Dynamical mechanisms of flexible phase-locking in cortical theta oscillators",
-     "link": "https://arxiv.org/abs/2605.08014",
-     "date": "2026-12-21T00:00:00-05:00"
-    },
-    {
-     "title": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
-     "link": "https://arxiv.org/abs/2611.06934",
-     "date": "2026-12-21T00:00:00-05:00"
-    }
-   ]
+   "items": []
   },
   {
    "title": "The Transmitter",
@@ -56,9 +20,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-21T17:04:23+00:00",
+   "latest": "2026-12-22T05:00:34+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Frontal cortex keeps close eye on visual signals in mice",
+     "link": "https://www.thetransmitter.org/vision/frontal-cortex-keeps-close-eye-on-visual-signals-in-mice/",
+     "date": "2026-12-22T05:00:34+00:00"
+    },
+    {
+     "title": "Parvalbumin interneurons in context; and more",
+     "link": "https://www.thetransmitter.org/spectrum/parvalbumin-interneurons-in-context-and-more/",
+     "date": "2026-12-22T05:00:21+00:00"
+    },
     {
      "title": "Remembering Solomon Snyder, father of molecular neuroscience",
      "link": "https://www.thetransmitter.org/molecular-neuroscience/remembering-solomon-snyder-father-of-molecular-neuroscience/",
@@ -98,16 +72,6 @@
      "title": "Ashley Juavinett",
      "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/ashley-juavinett/",
      "date": "2026-12-21T05:00:32+00:00"
-    },
-    {
-     "title": "Anna Schroeder",
-     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/anna-schroeder/",
-     "date": "2026-12-21T05:00:30+00:00"
-    },
-    {
-     "title": "The Transmitter\u2019s favorite essays of 2026",
-     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-favorite-essays-of-2026/",
-     "date": "2026-12-21T05:00:29+00:00"
     }
    ]
   },
@@ -1964,9 +1928,29 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-21T00:00:00+00:00",
+   "latest": "2026-12-22T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Communicating thoughts via machines: towards developing a general-purpose language brain\u2013computer interface",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec8af",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
+    {
+     "title": "Multicenter validation of automated sleep staging using intracranial EEG",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecafe",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
+    {
+     "title": "Biophysical modeling reveals how recording geometry shapes representations of cortical activity",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecc71",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
+    {
+     "title": "An energy-efficient asynchronous BCI via sequential LFP-spike processing",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecd25",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
     {
      "title": "Towards improving Alzheimer\u2019s intervention: a machine learning approach for biomarker detection through combining MEG and MRI pipelines",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb66",
@@ -1996,26 +1980,6 @@
      "title": "Feasibility and state-dependent neurophysiological effects of intention-driven transcutaneous electrical spinal cord stimulation",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecc70",
      "date": "2026-12-18T00:00:00+00:00"
-    },
-    {
-     "title": "Feasibility of intraoperative brain glioma localization with electrocorticography",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aeca77",
-     "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-     "title": "Identifying synchronized EEG patterns across individuals and datasets during emotional audiovisual stimulation",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecba8",
-     "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-     "title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec591",
-     "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-     "title": "Decoding music-brain interaction during sleep via tensor component analysis",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aeca76",
-     "date": "2026-12-15T00:00:00+00:00"
     }
    ]
   },
