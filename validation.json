@@ -8,88 +8,108 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-22T00:00:00-05:00",
+   "latest": "2026-12-23T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Body language reveals mental workload through directed brain-body coupling",
-     "link": "https://arxiv.org/abs/2612.31609",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
+     "link": "https://arxiv.org/abs/2612.36029",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "edgeofpy: a Python toolbox for measuring the distance to criticality in brain dynamics",
-     "link": "https://arxiv.org/abs/2612.31634",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
+     "link": "https://arxiv.org/abs/2612.36122",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Sharp stability constants of the weighted mean equation on an interval",
-     "link": "https://arxiv.org/abs/2612.31835",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Collective Field Theory of Neural Systems.III. Nonequilibrium Collective Dynamics and Phase Organization",
+     "link": "https://arxiv.org/abs/2612.36129",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "A DNA rhapsody on data storage and processing",
-     "link": "https://arxiv.org/abs/2612.32142",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Active 3D Visuomotor Problem-Solving: Block-Copying Revisited",
+     "link": "https://arxiv.org/abs/2612.36156",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Diagnosing mean-field reductions of spiking networks with machine learning: from single-neuron fits to network forecasts",
-     "link": "https://arxiv.org/abs/2612.33347",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Probing the Representational Structure of Food and Social Craving in the Human Brain",
+     "link": "https://arxiv.org/abs/2612.37204",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Space, time, energy, and data: A multi-resource cost framework for neural computation",
-     "link": "https://arxiv.org/abs/2612.33923",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "The other side of plasticity: when change turns inside",
+     "link": "https://arxiv.org/abs/2612.37413",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
-     "link": "https://arxiv.org/abs/2612.34320",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Plasticity, dynamical stability, and criticality as distinct coordinates of change",
+     "link": "https://arxiv.org/abs/2612.37466",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Neuroforecasting Advertising Liking with Predicted Brain Responses",
-     "link": "https://arxiv.org/abs/2612.34332",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "From Semblions to Language in the Motivated Emotional Mind Model",
+     "link": "https://arxiv.org/abs/2612.37634",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "A Lumped-Element Middle-Ear and Cochlear Model of Middle-Ear Muscle Reflex Dynamics",
-     "link": "https://arxiv.org/abs/2612.34580",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Inductive Biases in Natural Systems",
+     "link": "https://arxiv.org/abs/2612.36167",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Universal Brain Model: scaling a single architecture across recording devices",
-     "link": "https://arxiv.org/abs/2612.34411",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Does deterministic inversion of diffusion models reproduce human brightness illusions?",
+     "link": "https://arxiv.org/abs/2612.36202",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "The time course of visuo-semantic representations in the human brain is captured by combining vision and language models",
-     "link": "https://arxiv.org/abs/2506.19497",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "A systems-level perspective on C. elegans sensorium through entropy triangles and concept lattices",
+     "link": "https://arxiv.org/abs/2612.36894",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Spontaneous self-organized criticality supports restricted representational geometry despite representational drift",
-     "link": "https://arxiv.org/abs/2509.11545",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Critical Period Order Shapes Representational Learning in Connected Sensory Pathways",
+     "link": "https://arxiv.org/abs/2612.36985",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Stability of Phase-locked States of Weakly Coupled Izhikevich Neurons",
-     "link": "https://arxiv.org/abs/2610.04025",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Correlation structures in English through the lens of large language models",
+     "link": "https://arxiv.org/abs/2612.37392",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Rethinking World Models for Biosignals",
-     "link": "https://arxiv.org/abs/2610.17510",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Why a conscious workspace might benefit from quantum memory",
+     "link": "https://arxiv.org/abs/2612.37411",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Conditional brain charts trace prognostic cortical deviation in mild cognitive impairment to medial temporal atrophy",
-     "link": "https://arxiv.org/abs/2610.21660",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "A witness of nonclassical information integration in artificial and living systems",
+     "link": "https://arxiv.org/abs/2612.37608",
+     "date": "2026-12-23T00:00:00-05:00"
     },
     {
-     "title": "Beyond Model Rankings: Auditing EEG Foundation Models on Motor Imagery",
-     "link": "https://arxiv.org/abs/2609.23924",
-     "date": "2026-12-22T00:00:00-05:00"
+     "title": "Geometric landscape of high-dimensional neural gradient dynamics",
+     "link": "https://arxiv.org/abs/2410.19348",
+     "date": "2026-12-23T00:00:00-05:00"
+    },
+    {
+     "title": "Context-Dependent Autonomic Responses in Social Anxiety During Cognitive-Emotional Stress",
+     "link": "https://arxiv.org/abs/2507.15871",
+     "date": "2026-12-23T00:00:00-05:00"
+    },
+    {
+     "title": "Predicting Neuromodulation Outcome for Parkinson's Disease with a Generative Brain Dynamics Model",
+     "link": "https://arxiv.org/abs/2603.29176",
+     "date": "2026-12-23T00:00:00-05:00"
+    },
+    {
+     "title": "NUMA balancing hampering performance of spiking network simulations",
+     "link": "https://arxiv.org/abs/2607.22275",
+     "date": "2026-12-23T00:00:00-05:00"
+    },
+    {
+     "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+     "link": "https://arxiv.org/abs/2611.36444",
+     "date": "2026-12-23T00:00:00-05:00"
     }
    ]
   },
@@ -101,9 +121,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-22T05:00:34+00:00",
+   "latest": "2026-12-23T05:00:32+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Is the brain operating at a critical point?",
+     "link": "https://www.thetransmitter.org/theoretical-neuroscience-podcast/is-the-brain-operating-at-a-critical-point/",
+     "date": "2026-12-23T05:00:32+00:00"
+    },
     {
      "title": "Frontal cortex keeps close eye on visual signals in mice",
      "link": "https://www.thetransmitter.org/vision/frontal-cortex-keeps-close-eye-on-visual-signals-in-mice/",
@@ -148,11 +173,6 @@
      "title": "The Transmitter\u2019s top news of 2026",
      "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-top-news-of-2026/",
      "date": "2026-12-21T05:00:33+00:00"
-    },
-    {
-     "title": "Ashley Juavinett",
-     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/ashley-juavinett/",
-     "date": "2026-12-21T05:00:32+00:00"
     }
    ]
   },
@@ -241,9 +261,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-21T00:00:00+00:00",
+   "latest": "2026-12-22T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Intergenerational effects of maternal and paternal childhood maltreatment on offspring cortical gyrification: parent-of-origin patterns in sex-stratified analyses from the TRIO study",
+     "link": "https://www.nature.com/articles/s41398-026-04708-w",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
+    {
+     "title": "Altered glymphatic\u2011related diffusion in acute anorexia nervosa: an exploratory DTI\u2011ALPS study",
+     "link": "https://www.nature.com/articles/s41398-026-04634-x",
+     "date": "2026-12-22T00:00:00+00:00"
+    },
     {
      "title": "Impaired experience-based attentional suppression in major depression: A neurophysiological and cognitive vulnerability marker",
      "link": "https://www.nature.com/articles/s41398-026-04677-0",
@@ -272,16 +302,6 @@
     {
      "title": "EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder",
      "link": "https://www.nature.com/articles/s41398-026-04611-4",
-     "date": "2026-12-19T00:00:00+00:00"
-    },
-    {
-     "title": "Transcutaneous auricular vagus nerve stimulation for postoperative sleep disturbance and fatigue after radical mastectomy: a randomized controlled trial",
-     "link": "https://www.nature.com/articles/s41398-026-04657-4",
-     "date": "2026-12-19T00:00:00+00:00"
-    },
-    {
-     "title": "Significant association of glutamate and glutathione in the frontal lobe with intercorrelated olfactory performance, social cognition, and negative symptoms in early-stage schizophrenia",
-     "link": "https://www.nature.com/articles/s41398-026-04709-9",
      "date": "2026-12-19T00:00:00+00:00"
     }
    ]
@@ -1728,8 +1748,18 @@
      "date": "2026-12-22T15:48:05+00:00"
     },
     {
+     "title": "dev_nightly_tests_darwin_arm64: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
      "title": "dev_nightly_build_rok8: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
+     "title": "dev_nightly_build_darwin_arm64: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
      "date": "2026-12-22T15:48:05+00:00"
     },
     {
@@ -1753,11 +1783,6 @@
      "date": "2026-12-21T16:32:14+00:00"
     },
     {
-     "title": "dev_nightly_tests_darwin_arm64: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_arm64",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
      "title": "dev_nightly_build_ub24: Merge pull request #1504 from mu40/synthstrip-slab-conv",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
      "date": "2026-12-21T16:32:14+00:00"
@@ -1765,11 +1790,6 @@
     {
      "title": "dev_nightly_build_ub22: Merge pull request #1504 from mu40/synthstrip-slab-conv",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
-     "title": "dev_nightly_build_rok9: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
      "date": "2026-12-21T16:32:14+00:00"
     }
    ]
