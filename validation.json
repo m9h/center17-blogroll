@@ -208,9 +208,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Nature Mental Health",
-   "latest": "2026-12-22T00:00:00+00:00",
+   "latest": "2026-12-23T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "A hundred reflective years of subtyping research navigating heterogeneity in schizophrenia",
+     "link": "https://www.nature.com/articles/s44220-026-00761-y",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "title": "A scoping review of causal machine learning for precision psychiatry",
+     "link": "https://www.nature.com/articles/s44220-026-00768-5",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
     {
      "title": "Psychological therapies for depression and risk of multiple long-term conditions: a population analysis from linked healthcare datasets in England",
      "link": "https://www.nature.com/articles/s44220-026-00774-7",
@@ -240,16 +250,6 @@
      "title": "Hearts and minds \u2014 cardiometabolic health and depression",
      "link": "https://www.nature.com/articles/s44220-026-00771-w",
      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-     "title": "Mental health care before self-report in disorders of consciousness",
-     "link": "https://www.nature.com/articles/s44220-026-00766-7",
-     "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-     "title": "Administrative measures of school environment predict mental health into young adulthood",
-     "link": "https://www.nature.com/articles/s44220-026-00744-z",
-     "date": "2026-12-03T00:00:00+00:00"
     }
    ]
   },
@@ -261,9 +261,24 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-22T00:00:00+00:00",
+   "latest": "2026-12-23T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Genetic susceptibility and childhood adversity: Gene-environment interaction in attention-deficit/hyperactivity disorder",
+     "link": "https://www.nature.com/articles/s41398-026-04618-x",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "title": "Genetic etiology for childhood apraxia of speech in a Brazilian cohort: novel candidate genes and pathways",
+     "link": "https://www.nature.com/articles/s41398-026-04635-w",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "title": "Genetically-predicted complement <i>C4A</i> overexpression linked to hallucinations severity in recent-onset psychosis and chronic schizophrenia",
+     "link": "https://www.nature.com/articles/s41398-026-04695-y",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
     {
      "title": "Intergenerational effects of maternal and paternal childhood maltreatment on offspring cortical gyrification: parent-of-origin patterns in sex-stratified analyses from the TRIO study",
      "link": "https://www.nature.com/articles/s41398-026-04708-w",
@@ -288,21 +303,6 @@
      "title": "Rest-stimulus decoupling in the left inferior frontal gyrus in major depressive disorder",
      "link": "https://www.nature.com/articles/s41398-026-04615-0",
      "date": "2026-12-21T00:00:00+00:00"
-    },
-    {
-     "title": "Associations of plasma sex-related hormone and protein levels and profiles with alcohol use disorder phenotypes and treatment response",
-     "link": "https://www.nature.com/articles/s41398-026-04610-5",
-     "date": "2026-12-20T00:00:00+00:00"
-    },
-    {
-     "title": "Longitudinal immunophenotyping reveals impaired immune resolution during clinical remission of major depressive episodes",
-     "link": "https://www.nature.com/articles/s41398-026-04617-y",
-     "date": "2026-12-20T00:00:00+00:00"
-    },
-    {
-     "title": "EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder",
-     "link": "https://www.nature.com/articles/s41398-026-04611-4",
-     "date": "2026-12-19T00:00:00+00:00"
     }
    ]
   },
@@ -370,6 +370,11 @@
    "latest": "2027-02-01T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01749-X/fulltext?rss=yes",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
     {
      "title": "Recent advances in imaging informed precision neuromodulation",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01747-6/fulltext?rss=yes",
@@ -556,7 +561,7 @@
      "date": "2026-10-13T00:00:00+00:00"
     },
     {
-     "title": "Genetic architecture and risk of suicide attempt across neurodevelopmental and psychiatric conditions",
+     "title": "Genetic Architecture and Risk of Suicide Attempt Across Neurodevelopmental and Psychiatric Conditions",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01608-2/fulltext?rss=yes",
      "date": "2026-10-13T00:00:00+00:00"
     },
@@ -564,11 +569,6 @@
      "title": "Excitation-Inhibition Balance and Frontolimbic Connectivity Distinguish Transcranial Magnetic Stimulation Treatment Outcomes in Refractory Depression",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01591-X/fulltext?rss=yes",
      "date": "2026-10-12T00:00:00+00:00"
-    },
-    {
-     "title": "Development of a Messenger RNA Therapy for Schizophrenia",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01589-1/fulltext?rss=yes",
-     "date": "2026-10-11T00:00:00+00:00"
     }
    ]
   },
@@ -580,9 +580,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
-   "latest": "2026-12-22T00:00:00+00:00",
+   "latest": "2026-12-23T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Laser anterior capsulotomy for treatment-resistant obsessive-compulsive disorder: symptomatic, neuropsychological, and functional outcomes in 47 patients",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00371-X/fulltext?rss=yes",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
     {
      "title": "Computational Linguistic Alignment in Psychosis from Semi-Structured Clinical Interviews",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00369-1/fulltext?rss=yes",
@@ -777,11 +782,6 @@
      "title": "Widespread Alterations in White Matter Microstructure in Autism: A Multilevel Meta-Analysis",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00234-X/fulltext?rss=yes",
      "date": "2026-08-13T00:00:00+00:00"
-    },
-    {
-     "title": "Alterations of Default Mode Network Effective Connectivity in Youth With Social Anxiety Disorder",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00233-8/fulltext?rss=yes",
-     "date": "2026-08-12T00:00:00+00:00"
     }
    ]
   },
@@ -956,18 +956,23 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "eLife: latest articles by subject",
-   "latest": "2026-12-22T00:00:00+00:00",
+   "latest": "2026-12-23T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "How Occam\u2019s razor guides human decision-making",
+     "link": "https://elifesciences.org/articles/109113",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "title": "Fast-ripples are emergent properties of neuronal networks",
+     "link": "https://elifesciences.org/articles/110803",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
     {
      "title": "Retraction: Error-driven representation learning in the mesolimbic system",
      "link": "https://elifesciences.org/articles/114101",
      "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "Environmental dynamics shape human learning",
-     "link": "https://elifesciences.org/articles/110137",
-     "date": "2026-12-21T00:00:00+00:00"
     },
     {
      "title": "Neural representations supporting reuse of abstract structural knowledge in humans",
@@ -975,9 +980,9 @@
      "date": "2026-12-21T00:00:00+00:00"
     },
     {
-     "title": "Limitations of pupil diameter as a proxy for modes of locus coeruleus activity",
-     "link": "https://elifesciences.org/articles/112525",
-     "date": "2026-12-18T00:00:00+00:00"
+     "title": "Environmental dynamics shape human learning",
+     "link": "https://elifesciences.org/articles/110137",
+     "date": "2026-12-21T00:00:00+00:00"
     },
     {
      "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
@@ -985,13 +990,18 @@
      "date": "2026-12-18T00:00:00+00:00"
     },
     {
-     "title": "Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors",
-     "link": "https://elifesciences.org/articles/109080",
-     "date": "2026-12-17T00:00:00+00:00"
+     "title": "Limitations of pupil diameter as a proxy for modes of locus coeruleus activity",
+     "link": "https://elifesciences.org/articles/112525",
+     "date": "2026-12-18T00:00:00+00:00"
     },
     {
      "title": "Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in <i>Drosophila</i>",
      "link": "https://elifesciences.org/articles/114001",
+     "date": "2026-12-17T00:00:00+00:00"
+    },
+    {
+     "title": "Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors",
+     "link": "https://elifesciences.org/articles/109080",
      "date": "2026-12-17T00:00:00+00:00"
     },
     {
@@ -1087,16 +1097,6 @@
     {
      "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
      "link": "https://elifesciences.org/articles/111303",
-     "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-     "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
-     "link": "https://elifesciences.org/articles/111731",
-     "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-     "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-     "link": "https://elifesciences.org/articles/107993",
      "date": "2026-11-30T00:00:00+00:00"
     }
    ]
@@ -1743,8 +1743,28 @@
    "status": 200,
    "items": [
     {
+     "title": "dev_nightly_tests_ub24: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_ub22: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub22",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_rok9: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok9",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
      "title": "dev_nightly_tests_rok8: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok8",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
+     "title": "dev_nightly_tests_darwin_x86_64: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
      "date": "2026-12-22T15:48:05+00:00"
     },
     {
@@ -1753,44 +1773,24 @@
      "date": "2026-12-22T15:48:05+00:00"
     },
     {
+     "title": "dev_nightly_build_ub24: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
+     "title": "dev_nightly_build_ub22: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
+     "title": "dev_nightly_build_rok9: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
+     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok9",
+     "date": "2026-12-22T15:48:05+00:00"
+    },
+    {
      "title": "dev_nightly_build_rok8: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
      "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_rok8",
      "date": "2026-12-22T15:48:05+00:00"
-    },
-    {
-     "title": "dev_nightly_build_darwin_arm64: Merge pull request #1501 from mauriliogenovese/tensorflow-hide-gpu",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_darwin_arm64",
-     "date": "2026-12-22T15:48:05+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_ub24: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub24",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_ub22: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_ub22",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_rok9: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_rok9",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
-     "title": "dev_nightly_tests_darwin_x86_64: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_tests_darwin_x86_64",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
-     "title": "dev_nightly_build_ub24: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub24",
-     "date": "2026-12-21T16:32:14+00:00"
-    },
-    {
-     "title": "dev_nightly_build_ub22: Merge pull request #1504 from mu40/synthstrip-slab-conv",
-     "link": "https://github.com/freesurfer/freesurfer/releases/tag/dev_nightly_build_ub22",
-     "date": "2026-12-21T16:32:14+00:00"
     }
    ]
   },
@@ -2029,9 +2029,14 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-22T00:00:00+00:00",
+   "latest": "2026-12-23T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Impact of anatomical and computational modeling choices on electric field predictions and dosimetry in cervical tsDCS models",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aece3f",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
     {
      "title": "Communicating thoughts via machines: towards developing a general-purpose language brain\u2013computer interface",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec8af",
@@ -2075,11 +2080,6 @@
     {
      "title": "Age-related EEG modulation by visual and haptic feedback during interactive hand rehabilitation: a comparison of younger and older adults",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecba9",
-     "date": "2026-12-18T00:00:00+00:00"
-    },
-    {
-     "title": "Feasibility and state-dependent neurophysiological effects of intention-driven transcutaneous electrical spinal cord stimulation",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecc70",
      "date": "2026-12-18T00:00:00+00:00"
     }
    ]
@@ -2215,213 +2215,8 @@
    "feed": "https://openbci.com/community/feed/",
    "site": "https://openbci.com/community/",
    "note": "",
-   "ok": true,
-   "kind": "rss",
-   "feed_title": "OpenBCI Community",
-   "latest": "2026-12-10T12:54:25+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "EMG-GUI: Real-Time EMG Signal Processing and Low-Latency GPU Visualization with OpenBCI",
-     "link": "https://openbci.com/community/emg-gui-real-time-emg-signal-processing-and-low-latency-gpu-visualization-with-openbci/",
-     "date": "2026-12-10T12:54:25+00:00"
-    },
-    {
-     "title": "Can we use EEG + AI modding to build self-adapting consumer apps? A proposal, safety boundaries, and proxy lessons",
-     "link": "https://openbci.com/community/can-we-use-eeg-ai-modding-to-build-self-adapting-consumer-apps-a-proposal-safety-boundaries-and-proxy-lessons/",
-     "date": "2026-12-04T17:10:18+00:00"
-    },
-    {
-     "title": "MEDITACS: Exploring Loving-Kindness and Compassion Meditation with EEG and tACS",
-     "link": "https://openbci.com/community/meditacs-exploring-loving-kindness-and-compassion-meditation-with-eeg-and-tacs/",
-     "date": "2026-10-23T16:33:39+00:00"
-    },
-    {
-     "title": "Building a Real-Time EEG Reading Support System for Students with Dyslexia",
-     "link": "https://openbci.com/community/building-a-real-time-eeg-reading-support-system-for-students-with-dyslexia/",
-     "date": "2026-04-27T20:45:03+00:00"
-    },
-    {
-     "title": "EEG Controlled Robotic Arm in Real-time",
-     "link": "https://openbci.com/community/eeg-controlled-robotic-arm-in-real-time/",
-     "date": "2026-04-16T18:35:08+00:00"
-    },
-    {
-     "title": "Controlling an Exoskeleton Arm in Two Directions (Focus state control)",
-     "link": "https://openbci.com/community/controlling-an-exoskeleton-arm-in-two-directions-focus-state-control/",
-     "date": "2026-03-30T20:29:30+00:00"
-    },
-    {
-     "title": "Experiments in Motor Imagery",
-     "link": "https://openbci.com/community/experiments-in-motor-imagery/",
-     "date": "2026-01-07T19:41:30+00:00"
-    },
-    {
-     "title": "Maximizing Post-Stroke Motor Recovery with Co-Adaptive Neurofeedback",
-     "link": "https://openbci.com/community/maximizing-post-stroke-motor-recovery-with-co-adaptive-neurofeedback/",
-     "date": "2025-10-22T17:49:06+00:00"
-    },
-    {
-     "title": "OpenBCI and Pupil Labs Announce Launch of\u00a0 Untethered, All-in-One Brain, Body, and Eye Tracking Headset",
-     "link": "https://openbci.com/community/openbci-and-pupil-labs-partnership-galea-neon/",
-     "date": "2025-10-01T09:24:00+00:00"
-    },
-    {
-     "title": "ACAT Tool Kit & OpenBCI EEG Gel Cap",
-     "link": "https://openbci.com/community/acat-tool-kit-openbci-eeg-gel-cap/",
-     "date": "2025-08-12T19:42:42+00:00"
-    },
-    {
-     "title": "Open-BCI Discovery Program: Epilepsy-Helmet",
-     "link": "https://openbci.com/community/open-bci-discovery-program-epilepsy-helmet/",
-     "date": "2025-07-29T18:10:03+00:00"
-    },
-    {
-     "title": "Robotic Future",
-     "link": "https://openbci.com/community/robotic-future/",
-     "date": "2025-07-23T15:43:01+00:00"
-    },
-    {
-     "title": "Predictive Processing in Bilingual Brains: Understanding Language with EEG",
-     "link": "https://openbci.com/community/predictive-processing-in-bilingual-brains-understanding-language-with-eeg/",
-     "date": "2025-07-16T17:28:49+00:00"
-    },
-    {
-     "title": "Using EEG to Optimize Study Methods",
-     "link": "https://openbci.com/community/using-eeg-to-optimize-study-methods/",
-     "date": "2025-07-11T18:57:00+00:00"
-    },
-    {
-     "title": "Animal Research Using OpenBCI",
-     "link": "https://openbci.com/community/animal-research-using-openbci/",
-     "date": "2025-07-09T16:39:51+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: From Thought to Movement \u2013 A Brain Physiological Interface",
-     "link": "https://openbci.com/community/openbci-discovery-program-from-thought-to-movement-a-brain-physiological-interface/",
-     "date": "2025-05-28T20:46:29+00:00"
-    },
-    {
-     "title": "Brain-Power Drive with Proactive Healthcare for Mobility Aids (Update)",
-     "link": "https://openbci.com/community/brain-power-drive-with-proactive-healthcare-for-mobility-aids-update/",
-     "date": "2025-05-07T21:38:40+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: Neurofeedback in Optimising Focus (NOVA)",
-     "link": "https://openbci.com/community/openbci-discovery-program-neurofeedback-in-optimising-focus-nova/",
-     "date": "2025-04-15T20:18:13+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: SYNAPTICON",
-     "link": "https://openbci.com/community/openbci-discovery-program-synapticon/",
-     "date": "2025-04-10T17:58:39+00:00"
-    },
-    {
-     "title": "Detecting Color-Blindness using Brain Signals",
-     "link": "https://openbci.com/community/detecting-color-blindness-using-brain-signals/",
-     "date": "2025-04-07T13:28:30+00:00"
-    },
-    {
-     "title": "Machine Yearning",
-     "link": "https://openbci.com/community/machine-yearning/",
-     "date": "2025-04-07T13:26:56+00:00"
-    },
-    {
-     "title": "OpenBCI @ MIT Reality Hack 2025",
-     "link": "https://openbci.com/community/openbci-mit-reality-hack-2025/",
-     "date": "2025-02-03T16:47:43+00:00"
-    },
-    {
-     "title": "From Mind to Music, Medical Head-Wearable for Music Therapy and Neuro-Rehabilitation",
-     "link": "https://openbci.com/community/from-mind-to-music-medical-head-wearable-for-music-therapy-and-neuro-rehabilitation/",
-     "date": "2025-01-21T22:01:29+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: EEG/EMG Wheelchair",
-     "link": "https://openbci.com/community/openbci-discovery-program-eeg-emg-wheelchair/",
-     "date": "2025-01-16T20:56:23+00:00"
-    },
-    {
-     "title": "BCI Game for CYBATHLON Challenges 2024",
-     "link": "https://openbci.com/community/bci-game-for-cybathlon-challenges-2024/",
-     "date": "2025-01-09T17:11:26+00:00"
-    },
-    {
-     "title": "OpenBCI Program: BCI Controlled Exoskeleton",
-     "link": "https://openbci.com/community/openbci-program-bci-controlled-exoskeleton/",
-     "date": "2024-11-06T19:09:34+00:00"
-    },
-    {
-     "title": "Mind-Controlled Game \u2013 OpenBCI + cVEP + Unity",
-     "link": "https://openbci.com/community/mind-controlled-game-openbci-mindaffectbci-unity/",
-     "date": "2024-10-23T19:47:15+00:00"
-    },
-    {
-     "title": "Mind-Controlled Robot \u2013 OpenBCI + cVEP + Maqueen V2",
-     "link": "https://openbci.com/community/mind-controlled-robot-openbci-mindaffectbci-maqueen-v2/",
-     "date": "2024-08-23T18:59:49+00:00"
-    },
-    {
-     "title": "Brain-Power Drive with Proactive Healthcare for Mobility Aids",
-     "link": "https://openbci.com/community/brain-power-drive-with-proactive-healthcare-for-mobility-aids/",
-     "date": "2024-07-22T16:27:10+00:00"
-    },
-    {
-     "title": "Yasmeen Hmaidan Joins the OpenBCI Team!",
-     "link": "https://openbci.com/community/yasmeen-hmaidan-joins-the-openbci-team/",
-     "date": "2024-06-05T20:39:38+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: Exploring AI-Assisted Neurofeedback in the Treatment of Cluster Headache",
-     "link": "https://openbci.com/community/openbci-discovery-program-exploring-ai-assisted-neurofeedback-in-the-treatment-of-cluster-headache/",
-     "date": "2024-04-15T17:36:54+00:00"
-    },
-    {
-     "title": "S.A.P.I.E.N.S. \u2013 Sensor Aided Prosthesis Integrating Electrophysiology Neural Systems",
-     "link": "https://openbci.com/community/s-a-p-i-e-n-s-sensor-aided-prosthesis-integrating-electrophysiology-neural-systems/",
-     "date": "2024-04-08T17:44:17+00:00"
-    },
-    {
-     "title": "Ranya Belmaachi Joining the OpenBCI Team!",
-     "link": "https://openbci.com/community/ranya-belmaachi-joining-the-openbci-team/",
-     "date": "2024-03-22T21:43:09+00:00"
-    },
-    {
-     "title": "Communicating Through Brain Waves: Enhancing Communication for Non-Verbal Individuals",
-     "link": "https://openbci.com/community/communicating-through-brain-waves-enhancing-communication-for-non-verbal-individuals/",
-     "date": "2024-03-19T15:50:06+00:00"
-    },
-    {
-     "title": "Free Resources \u2013 EEG and Physiological Datasets, and more",
-     "link": "https://openbci.com/community/free-resources-eeg-and-physiological-datasets-and-more/",
-     "date": "2024-02-17T19:53:19+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: NeuroSpectrum: A Brainwave-Powered Vision Enhancement Device",
-     "link": "https://openbci.com/community/openbci-discovery-program-neurospectrum-a-brainwave-powered-vision-enhancement-device/",
-     "date": "2024-01-22T18:38:12+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: Zeroeth BCI",
-     "link": "https://openbci.com/community/openbci-discovery-program-zeroeth-bci/",
-     "date": "2024-01-02T15:51:19+00:00"
-    },
-    {
-     "title": "NEW Product Alert \u2013 OpenBCI x cEEGrid Bundle",
-     "link": "https://openbci.com/community/new-product-alert-openbci-x-ceegrid-bundle/",
-     "date": "2023-12-21T18:21:17+00:00"
-    },
-    {
-     "title": "OpenBCI in BIOADAPTED",
-     "link": "https://openbci.com/community/openbci-in-bioadapted/",
-     "date": "2023-12-20T16:32:03+00:00"
-    },
-    {
-     "title": "OpenBCI Discovery Program: SentryBOT BCI-CBI",
-     "link": "https://openbci.com/community/openbci-discovery-program-sentrybot-bci-cbi/",
-     "date": "2023-12-19T19:23:18+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "title": "NeuroTechX (Medium)",
