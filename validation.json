@@ -148,53 +148,8 @@
    "feed": "https://www.nature.com/tp.rss",
    "site": "https://www.nature.com/tp/",
    "note": "",
-   "ok": true,
-   "kind": "rss1",
-   "feed_title": "Translational Psychiatry",
-   "latest": "2026-12-23T00:00:00+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "Genetic susceptibility and childhood adversity: Gene-environment interaction in attention-deficit/hyperactivity disorder",
-     "link": "https://www.nature.com/articles/s41398-026-04618-x",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Genetic etiology for childhood apraxia of speech in a Brazilian cohort: novel candidate genes and pathways",
-     "link": "https://www.nature.com/articles/s41398-026-04635-w",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Genetically-predicted complement <i>C4A</i> overexpression linked to hallucinations severity in recent-onset psychosis and chronic schizophrenia",
-     "link": "https://www.nature.com/articles/s41398-026-04695-y",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Life-course trauma and persistent suicidal behaviour: longitudinal associations and moderating effects independent of psychiatric symptoms",
-     "link": "https://www.nature.com/articles/s41398-026-04703-1",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Intergenerational effects of maternal and paternal childhood maltreatment on offspring cortical gyrification: parent-of-origin patterns in sex-stratified analyses from the TRIO study",
-     "link": "https://www.nature.com/articles/s41398-026-04708-w",
-     "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "Altered glymphatic\u2011related diffusion in acute anorexia nervosa: an exploratory DTI\u2011ALPS study",
-     "link": "https://www.nature.com/articles/s41398-026-04634-x",
-     "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "Impaired experience-based attentional suppression in major depression: A neurophysiological and cognitive vulnerability marker",
-     "link": "https://www.nature.com/articles/s41398-026-04677-0",
-     "date": "2026-12-21T00:00:00+00:00"
-    },
-    {
-     "title": "Convergent genetic, transcriptomic, and epigenetic evidence implicates <i>RAB27B</i> in anxiety susceptibility",
-     "link": "https://www.nature.com/articles/s41398-026-04633-y",
-     "date": "2026-12-21T00:00:00+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
    "title": "Molecular Psychiatry",
@@ -1094,9 +1049,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-24T09:50:40+00:00",
+   "latest": "2026-12-24T13:50:51+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Getting started with open contributions for incf",
+     "link": "https://neurostars.org/t/getting-started-with-open-contributions-for-incf/39202",
+     "date": "2026-12-24T13:50:51+00:00"
+    },
     {
      "title": "A free table to compare 128 neuroscience labs for a PhD or postdoc",
      "link": "https://neurostars.org/t/a-free-table-to-compare-128-neuroscience-labs-for-a-phd-or-postdoc/39201",
@@ -1241,11 +1201,6 @@
      "title": "Quantitative morphology: CA3 pyramidal SLM dendritic length, spine density, and mouse entorhinal layer-II Reelin neuron counts",
      "link": "https://neurostars.org/t/quantitative-morphology-ca3-pyramidal-slm-dendritic-length-spine-density-and-mouse-entorhinal-layer-ii-reelin-neuron-counts/39135",
      "date": "2026-11-26T01:48:14+00:00"
-    },
-    {
-     "title": "Is there an authoritative count of direct entorhinal (perforant path) inputs converging onto a single CA3 pyramidal neuron?",
-     "link": "https://neurostars.org/t/is-there-an-authoritative-count-of-direct-entorhinal-perforant-path-inputs-converging-onto-a-single-ca3-pyramidal-neuron/39134",
-     "date": "2026-11-26T01:17:02+00:00"
     }
    ]
   },
@@ -2421,9 +2376,29 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-23T19:10:56+00:00",
+   "latest": "2026-12-24T17:27:09+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/24.html#a172709",
+     "date": "2026-12-24T17:27:09+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/24.html#a163630",
+     "date": "2026-12-24T16:36:30+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/24.html#a163502",
+     "date": "2026-12-24T16:35:02+00:00"
+    },
+    {
+     "title": "A holiday message for 2026",
+     "link": "http://scripting.com/2026/12/24/154526.html?title=aHolidayMessageFor2026",
+     "date": "2026-12-24T15:45:26+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/23.html#a171842",
@@ -2603,26 +2578,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/14.html#a182732",
      "date": "2026-12-14T18:27:32+00:00"
-    },
-    {
-     "title": "Adventures in BonBon Land",
-     "link": "http://scripting.com/2026/12/13/002527.html?title=adventuresInBonbonLand",
-     "date": "2026-12-14T00:25:27+00:00"
-    },
-    {
-     "title": "Edit this Page in 2026",
-     "link": "http://scripting.com/2026/12/12/154328.html?title=editThisPageIn2026",
-     "date": "2026-12-12T15:43:28+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/11.html#a155939",
-     "date": "2026-12-11T15:59:39+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/11.html#a161056",
-     "date": "2026-12-11T16:10:56+00:00"
     }
    ]
   },
