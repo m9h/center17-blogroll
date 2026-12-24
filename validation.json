@@ -121,9 +121,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "The Transmitter",
-   "latest": "2026-12-23T05:00:32+00:00",
+   "latest": "2026-12-23T20:28:01+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Journal pulls paper on vaccination schedules and autism",
+     "link": "https://www.thetransmitter.org/publishing/journal-pulls-paper-on-vaccination-schedules-and-autism/",
+     "date": "2026-12-23T20:28:01+00:00"
+    },
     {
      "title": "Is the brain operating at a critical point?",
      "link": "https://www.thetransmitter.org/theoretical-neuroscience-podcast/is-the-brain-operating-at-a-critical-point/",
@@ -168,11 +173,6 @@
      "title": "Melissa Cooper",
      "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/melissa-cooper/",
      "date": "2026-12-21T05:00:39+00:00"
-    },
-    {
-     "title": "The Transmitter\u2019s top news of 2026",
-     "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-top-news-of-2026/",
-     "date": "2026-12-21T05:00:33+00:00"
     }
    ]
   },
@@ -265,23 +265,8 @@
    "status": 200,
    "items": [
     {
-     "title": "Genetic susceptibility and childhood adversity: Gene-environment interaction in attention-deficit/hyperactivity disorder",
-     "link": "https://www.nature.com/articles/s41398-026-04618-x",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Genetic etiology for childhood apraxia of speech in a Brazilian cohort: novel candidate genes and pathways",
-     "link": "https://www.nature.com/articles/s41398-026-04635-w",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
      "title": "Genetically-predicted complement <i>C4A</i> overexpression linked to hallucinations severity in recent-onset psychosis and chronic schizophrenia",
      "link": "https://www.nature.com/articles/s41398-026-04695-y",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Life-course trauma and persistent suicidal behaviour: longitudinal associations and moderating effects independent of psychiatric symptoms",
-     "link": "https://www.nature.com/articles/s41398-026-04703-1",
      "date": "2026-12-23T00:00:00+00:00"
     },
     {
@@ -303,6 +288,21 @@
      "title": "Convergent genetic, transcriptomic, and epigenetic evidence implicates <i>RAB27B</i> in anxiety susceptibility",
      "link": "https://www.nature.com/articles/s41398-026-04633-y",
      "date": "2026-12-21T00:00:00+00:00"
+    },
+    {
+     "title": "Rest-stimulus decoupling in the left inferior frontal gyrus in major depressive disorder",
+     "link": "https://www.nature.com/articles/s41398-026-04615-0",
+     "date": "2026-12-21T00:00:00+00:00"
+    },
+    {
+     "title": "Associations of plasma sex-related hormone and protein levels and profiles with alcohol use disorder phenotypes and treatment response",
+     "link": "https://www.nature.com/articles/s41398-026-04610-5",
+     "date": "2026-12-20T00:00:00+00:00"
+    },
+    {
+     "title": "Longitudinal immunophenotyping reveals impaired immune resolution during clinical remission of major depressive episodes",
+     "link": "https://www.nature.com/articles/s41398-026-04617-y",
+     "date": "2026-12-20T00:00:00+00:00"
     }
    ]
   },
@@ -373,6 +373,11 @@
     {
      "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01749-X/fulltext?rss=yes",
+     "date": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "title": "Add-On Memantine to Initial Antipsychotic Treatment in First-Episode Psychosis: Results from a Randomised Controlled Trial",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01748-8/fulltext?rss=yes",
      "date": "2026-12-23T00:00:00+00:00"
     },
     {
@@ -564,11 +569,6 @@
      "title": "Genetic Architecture and Risk of Suicide Attempt Across Neurodevelopmental and Psychiatric Conditions",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01608-2/fulltext?rss=yes",
      "date": "2026-10-13T00:00:00+00:00"
-    },
-    {
-     "title": "Excitation-Inhibition Balance and Frontolimbic Connectivity Distinguish Transcranial Magnetic Stimulation Treatment Outcomes in Refractory Depression",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01591-X/fulltext?rss=yes",
-     "date": "2026-10-12T00:00:00+00:00"
     }
    ]
   },
@@ -793,9 +793,19 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-22T14:00:00+00:00",
+   "latest": "2026-12-23T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015033",
+     "date": "2026-12-23T14:00:00+00:00"
+    },
+    {
+     "title": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015032",
+     "date": "2026-12-23T14:00:00+00:00"
+    },
     {
      "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies <i>Alternaria alternata</i> metabolites and host targets relevant to HIV latency",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015034",
@@ -935,16 +945,6 @@
      "title": "Interpretable geometric grammar reveals \u03b2-fold boundaries and architectural signatures",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015019",
      "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "tensorOmics: Data integration for longitudinal omics data using tensor factorisation",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015014",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "Efficient coding characterises altered neural representations elicited by subtle sensory lesions",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015005",
-     "date": "2026-12-16T14:00:00+00:00"
     }
    ]
   },
@@ -960,13 +960,13 @@
    "status": 200,
    "items": [
     {
-     "title": "How Occam\u2019s razor guides human decision-making",
-     "link": "https://elifesciences.org/articles/109113",
+     "title": "Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli",
+     "link": "https://elifesciences.org/articles/111167",
      "date": "2026-12-23T00:00:00+00:00"
     },
     {
-     "title": "Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli",
-     "link": "https://elifesciences.org/articles/111167",
+     "title": "How Occam\u2019s razor guides human decision-making",
+     "link": "https://elifesciences.org/articles/109113",
      "date": "2026-12-23T00:00:00+00:00"
     },
     {
@@ -2571,13 +2571,18 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-23T17:18:42+00:00",
+   "latest": "2026-12-23T19:10:56+00:00",
    "status": 200,
    "items": [
     {
      "title": "",
      "link": "http://scripting.com/2026/12/23.html#a171842",
      "date": "2026-12-23T17:18:42+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/23.html#a191056",
+     "date": "2026-12-23T19:10:56+00:00"
     },
     {
      "title": "",
@@ -2768,11 +2773,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/11.html#a161056",
      "date": "2026-12-11T16:10:56+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/10.html#a213539",
-     "date": "2026-12-10T21:35:39+00:00"
     }
    ]
   },
