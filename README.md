@@ -3,7 +3,7 @@
 Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for students and collaborators of [Center17](https://center17.org/).
 
 - **Subscribe to everything:** [`blogroll.opml`](blogroll.opml) imports into any feed reader (NetNewsWire, Feedly, Inoreader, FeedLand, Miniflux…).
-- Last validated 2026-12-25: 35 feeds live. Edit `feeds.py`, run `python3 build.py`; dead feeds are dropped automatically.
+- Last validated 2026-12-25: 34 feeds live. Edit `feeds.py`, run `python3 build.py`; dead feeds are dropped automatically.
 
 ## Computational psychiatry
 
@@ -30,8 +30,7 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 
 | Feed | Site | Latest item | Note |
 |---|---|---|---|
-| [OHBM blog](https://www.ohbmbrainmappingblog.com/blog/feed) | [www.ohbmbrainmappingblog.com](https://www.ohbmbrainmappingblog.com/) | 2024-08-26 |  |
-| [NeuroStars (latest)](https://neurostars.org/latest.rss) | [neurostars.org](https://neurostars.org/) | 2026-12-25 | Q&A forum |
+| [NeuroStars (latest)](https://neurostars.org/latest.rss) | [neurostars.org](https://neurostars.org/) | 2026-12-24 | Q&A forum |
 | [Brainder (Anderson Winkler)](https://brainder.org/feed/) | [brainder.org](https://brainder.org/) | 2026-09-08 |  |
 | [practiCal fMRI](https://practicalfmri.blogspot.com/feeds/posts/default) | [practicalfmri.blogspot.com](https://practicalfmri.blogspot.com/) | 2026-06-04 |  |
 | [MNE-Python releases](https://github.com/mne-tools/mne-python/releases.atom) | [mne.tools](https://mne.tools/) | 2026-09-11 |  |
@@ -41,6 +40,12 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 | [NeuroImage](https://rss.sciencedirect.com/publication/science/10538119) | [www.sciencedirect.com/journal/neuroimage](https://www.sciencedirect.com/journal/neuroimage) |  |  |
 | [Brainhack](https://brainhack.org/feed.xml) | [brainhack.org](https://brainhack.org/) | 2025-09-11 |  |
 | [DANDI (GitHub releases)](https://github.com/dandi/dandi-cli/releases.atom) | [dandiarchive.org](https://dandiarchive.org/) | 2026-12-19 | neurophysiology data archive |
+
+<details><summary>Not currently reachable (kept in feeds.py, excluded from the OPML)</summary>
+
+- OHBM blog: `HTTPError: HTTP Error 429: Too Many Requests`
+
+</details>
 
 ## Neuromodulation
 
@@ -60,7 +65,7 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 | Feed | Site | Latest item | Note |
 |---|---|---|---|
 | [Center17](https://center17.org/rss/) | [center17.org](https://center17.org/) |  | this blog |
-| [Scripting News (Dave Winer)](http://scripting.com/rss.xml) | [scripting.com](http://scripting.com/) | 2026-12-24 | RSS, OPML, textcasting |
+| [Scripting News (Dave Winer)](http://scripting.com/rss.xml) | [scripting.com](http://scripting.com/) | 2026-12-25 | RSS, OPML, textcasting |
 | [rss.chat worknotes](https://news.rss.chat/worknotes/rss.xml) | [rss.chat](https://rss.chat/) | 2026-08-05 |  |
 | [Ghost changelog](https://ghost.org/changelog/rss/) | [ghost.org/changelog](https://ghost.org/changelog/) | 2026-12-15 |  |
 | [JAX releases](https://github.com/jax-ml/jax/releases.atom) | [jax.readthedocs.io](https://jax.readthedocs.io/) | 2026-12-21 |  |
