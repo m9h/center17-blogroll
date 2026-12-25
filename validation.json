@@ -8,43 +8,53 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-24T00:00:00-05:00",
+   "latest": "2026-12-25T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
-     "link": "https://arxiv.org/abs/2612.37999",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "Bifurcation theory can predict behaviours of large assemblies of neurons",
+     "link": "https://arxiv.org/abs/2612.39891",
+     "date": "2026-12-25T00:00:00-05:00"
     },
     {
-     "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
-     "link": "https://arxiv.org/abs/2612.38943",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+     "link": "https://arxiv.org/abs/2612.40120",
+     "date": "2026-12-25T00:00:00-05:00"
     },
     {
-     "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-     "link": "https://arxiv.org/abs/2612.37772",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "The geometry of behavioural invariance in representational alignment and drift",
+     "link": "https://arxiv.org/abs/2612.40896",
+     "date": "2026-12-25T00:00:00-05:00"
     },
     {
-     "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
-     "link": "https://arxiv.org/abs/2612.37829",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "Bringing Back State to State-Space Models",
+     "link": "https://arxiv.org/abs/2612.41031",
+     "date": "2026-12-25T00:00:00-05:00"
     },
     {
-     "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
-     "link": "https://arxiv.org/abs/2612.38557",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+     "link": "https://arxiv.org/abs/2612.40432",
+     "date": "2026-12-25T00:00:00-05:00"
     },
     {
-     "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-     "link": "https://arxiv.org/abs/2612.39699",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+     "link": "https://arxiv.org/abs/2612.41333",
+     "date": "2026-12-25T00:00:00-05:00"
     },
     {
-     "title": "A witness of nonclassical information integration in artificial and living systems",
-     "link": "https://arxiv.org/abs/2612.37608",
-     "date": "2026-12-24T00:00:00-05:00"
+     "title": "Nonlinear shift along the sensorimotor-association-axis in brain responses to task performance",
+     "link": "https://arxiv.org/abs/2510.14601",
+     "date": "2026-12-25T00:00:00-05:00"
+    },
+    {
+     "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
+     "link": "https://arxiv.org/abs/2611.40116",
+     "date": "2026-12-25T00:00:00-05:00"
+    },
+    {
+     "title": "Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG",
+     "link": "https://arxiv.org/abs/2612.25230",
+     "date": "2026-12-25T00:00:00-05:00"
     }
    ]
   },
@@ -140,53 +150,8 @@
    "feed": "https://www.nature.com/natmentalhealth.rss",
    "site": "https://www.nature.com/natmentalhealth/",
    "note": "",
-   "ok": true,
-   "kind": "rss1",
-   "feed_title": "Nature Mental Health",
-   "latest": "2026-12-23T00:00:00+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "A hundred reflective years of subtyping research navigating heterogeneity in schizophrenia",
-     "link": "https://www.nature.com/articles/s44220-026-00761-y",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "A scoping review of causal machine learning for precision psychiatry",
-     "link": "https://www.nature.com/articles/s44220-026-00768-5",
-     "date": "2026-12-23T00:00:00+00:00"
-    },
-    {
-     "title": "Psychological therapies for depression and risk of multiple long-term conditions: a population analysis from linked healthcare datasets in England",
-     "link": "https://www.nature.com/articles/s44220-026-00774-7",
-     "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "The overlooked role of caregiver stress in early adversity and developmental psychopathology",
-     "link": "https://www.nature.com/articles/s44220-026-00767-6",
-     "date": "2026-12-21T00:00:00+00:00"
-    },
-    {
-     "title": "Noninvasive brain stimulation for advancing eating disorder treatments: from mechanism to implementation",
-     "link": "https://www.nature.com/articles/s44220-026-00769-4",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Reversal of cerebrocerebellar and brainstem network alterations following Deep Brain Reorienting therapy in PTSD: a randomized controlled trial using 7-T fMRI",
-     "link": "https://www.nature.com/articles/s44220-026-00756-9",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Brain age in youth anxiety disorders: an ENIGMA Anxiety mega-analysis of 4,312 individuals worldwide",
-     "link": "https://www.nature.com/articles/s44220-026-00764-9",
-     "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-     "title": "Hearts and minds \u2014 cardiometabolic health and depression",
-     "link": "https://www.nature.com/articles/s44220-026-00771-w",
-     "date": "2026-12-03T00:00:00+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
    "title": "Translational Psychiatry",
@@ -201,53 +166,8 @@
    "feed": "https://www.nature.com/mp.rss",
    "site": "https://www.nature.com/mp/",
    "note": "",
-   "ok": true,
-   "kind": "rss1",
-   "feed_title": "Molecular Psychiatry",
-   "latest": "2026-12-16T00:00:00+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "Prenatal stress induces depression-like behaviors through epigenetic repression of galanin type 2 receptor in the ventral hippocampus of offspring rats",
-     "link": "https://www.nature.com/articles/s41380-026-03989-3",
-     "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-     "title": "Perinatal sevoflurane preconditioning confers durable offspring resilience to PTSD-like behaviors via coordinated remodeling of the gut-microbiota-brain axis and activation of the hippocampal SIRT1-BDNF signaling cascade",
-     "link": "https://www.nature.com/articles/s41380-026-03999-1",
-     "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-     "title": "O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network",
-     "link": "https://www.nature.com/articles/s41380-026-03956-y",
-     "date": "2026-12-14T00:00:00+00:00"
-    },
-    {
-     "title": "\u201cAdmixed Brazilian centenarians may contribute to understanding the heritability of human lifespan and biological resilience\u201d",
-     "link": "https://www.nature.com/articles/s41380-026-04010-7",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study",
-     "link": "https://www.nature.com/articles/s41380-026-03985-7",
-     "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-     "title": "Correction: Mitochondrial complex IV disruption is a detrimental pathology conferring susceptibility to Alzheimer\u2019s disease",
-     "link": "https://www.nature.com/articles/s41380-026-04004-5",
-     "date": "2026-12-10T00:00:00+00:00"
-    },
-    {
-     "title": "Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health",
-     "link": "https://www.nature.com/articles/s41380-026-03942-4",
-     "date": "2026-12-08T00:00:00+00:00"
-    },
-    {
-     "title": "CCL2/CCR2-mediated monocyte-macrophage recruitment drives methamphetamine-induced depressive-like behaviors in male mice under elevated ambient temperature",
-     "link": "https://www.nature.com/articles/s41380-026-03979-5",
-     "date": "2026-12-08T00:00:00+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
    "title": "Biological Psychiatry (SOBP)",
@@ -1139,9 +1059,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-24T13:50:51+00:00",
+   "latest": "2026-12-25T04:05:33+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Hello Neurostars community \u2014 quick browser photo cleanup",
+     "link": "https://neurostars.org/t/hello-neurostars-community-quick-browser-photo-cleanup/39204",
+     "date": "2026-12-25T04:05:33+00:00"
+    },
     {
      "title": "Getting started with open contributions for incf",
      "link": "https://neurostars.org/t/getting-started-with-open-contributions-for-incf/39202",
@@ -1286,11 +1211,6 @@
      "title": "Mossy fiber filopodial contacts onto CA3 interneurons: convergence numbers and connection probability",
      "link": "https://neurostars.org/t/mossy-fiber-filopodial-contacts-onto-ca3-interneurons-convergence-numbers-and-connection-probability/39136",
      "date": "2026-11-26T01:49:33+00:00"
-    },
-    {
-     "title": "Quantitative morphology: CA3 pyramidal SLM dendritic length, spine density, and mouse entorhinal layer-II Reelin neuron counts",
-     "link": "https://neurostars.org/t/quantitative-morphology-ca3-pyramidal-slm-dendritic-length-spine-density-and-mouse-entorhinal-layer-ii-reelin-neuron-counts/39135",
-     "date": "2026-11-26T01:48:14+00:00"
     }
    ]
   },
