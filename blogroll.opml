@@ -2,7 +2,7 @@
 <opml version="2.0">
 <head>
 <title>Center17 blogroll</title>
-<dateModified>Fri, 25 Dec 2026 18:22:22 GMT</dateModified>
+<dateModified>Sat, 26 Dec 2026 00:36:59 GMT</dateModified>
 <ownerName>Center17</ownerName>
 <ownerId>https://center17.org/</ownerId>
 </head>
@@ -18,6 +18,7 @@
   <outline type="rss" text="eLife: Neuroscience" title="eLife: Neuroscience" xmlUrl="https://elifesciences.org/rss/subject/neuroscience.xml" htmlUrl="https://elifesciences.org/subjects/neuroscience"/>
 </outline>
 <outline text="Neuroimaging">
+  <outline type="rss" text="OHBM blog" title="OHBM blog" xmlUrl="https://www.ohbmbrainmappingblog.com/blog/feed" htmlUrl="https://www.ohbmbrainmappingblog.com/"/>
   <outline type="rss" text="NeuroStars (latest)" title="NeuroStars (latest)" xmlUrl="https://neurostars.org/latest.rss" htmlUrl="https://neurostars.org/"/>
   <outline type="rss" text="Brainder (Anderson Winkler)" title="Brainder (Anderson Winkler)" xmlUrl="https://brainder.org/feed/" htmlUrl="https://brainder.org/"/>
   <outline type="rss" text="practiCal fMRI" title="practiCal fMRI" xmlUrl="https://practicalfmri.blogspot.com/feeds/posts/default" htmlUrl="https://practicalfmri.blogspot.com/"/>
