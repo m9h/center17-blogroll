@@ -8,55 +8,9 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-25T00:00:00-05:00",
+   "latest": null,
    "status": 200,
-   "items": [
-    {
-     "title": "Bifurcation theory can predict behaviours of large assemblies of neurons",
-     "link": "https://arxiv.org/abs/2612.39891",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
-     "link": "https://arxiv.org/abs/2612.40120",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "The geometry of behavioural invariance in representational alignment and drift",
-     "link": "https://arxiv.org/abs/2612.40896",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "Bringing Back State to State-Space Models",
-     "link": "https://arxiv.org/abs/2612.41031",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
-     "link": "https://arxiv.org/abs/2612.40432",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
-     "link": "https://arxiv.org/abs/2612.41333",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "Nonlinear shift along the sensorimotor-association-axis in brain responses to task performance",
-     "link": "https://arxiv.org/abs/2510.14601",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
-     "link": "https://arxiv.org/abs/2611.40116",
-     "date": "2026-12-25T00:00:00-05:00"
-    },
-    {
-     "title": "Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG",
-     "link": "https://arxiv.org/abs/2612.25230",
-     "date": "2026-12-25T00:00:00-05:00"
-    }
-   ]
+   "items": []
   },
   {
    "title": "The Transmitter",
@@ -1059,9 +1013,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-25T22:57:48+00:00",
+   "latest": "2026-12-26T05:49:40+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "AI experiment validation planner + Python/R CLI for mapping findings to US/EU core facilities and CRO prices",
+     "link": "https://neurostars.org/t/ai-experiment-validation-planner-python-r-cli-for-mapping-findings-to-us-eu-core-facilities-and-cro-prices/39210",
+     "date": "2026-12-26T05:49:40+00:00"
+    },
     {
      "title": "Remote contract: Neuroscience Quality Assurance Lead (SuperAnnotate / SME Careers, up to $90/hr, US)",
      "link": "https://neurostars.org/t/remote-contract-neuroscience-quality-assurance-lead-superannotate-sme-careers-up-to-90-hr-us/39207",
@@ -1206,11 +1165,6 @@
      "title": "Which compound microscope makes sense for looking at stained slides at home?",
      "link": "https://neurostars.org/t/which-compound-microscope-makes-sense-for-looking-at-stained-slides-at-home/39138",
      "date": "2026-11-26T20:25:26+00:00"
-    },
-    {
-     "title": "Mossy fiber filopodial contacts onto CA3 interneurons: convergence numbers and connection probability",
-     "link": "https://neurostars.org/t/mossy-fiber-filopodial-contacts-onto-ca3-interneurons-convergence-numbers-and-connection-probability/39136",
-     "date": "2026-11-26T01:49:33+00:00"
     }
    ]
   },
