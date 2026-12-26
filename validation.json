@@ -1013,9 +1013,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-26T05:49:40+00:00",
+   "latest": "2026-12-26T11:37:44+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Simple workflow notes for keeping automated content and project drafts consistent",
+     "link": "https://neurostars.org/t/simple-workflow-notes-for-keeping-automated-content-and-project-drafts-consistent/39211",
+     "date": "2026-12-26T11:37:44+00:00"
+    },
     {
      "title": "AI experiment validation planner + Python/R CLI for mapping findings to US/EU core facilities and CRO prices",
      "link": "https://neurostars.org/t/ai-experiment-validation-planner-python-r-cli-for-mapping-findings-to-us-eu-core-facilities-and-cro-prices/39210",
@@ -1160,11 +1165,6 @@
      "title": "New to fMRI is this a feasible pipeline?",
      "link": "https://neurostars.org/t/new-to-fmri-is-this-a-feasible-pipeline/39142",
      "date": "2026-11-27T17:52:22+00:00"
-    },
-    {
-     "title": "Which compound microscope makes sense for looking at stained slides at home?",
-     "link": "https://neurostars.org/t/which-compound-microscope-makes-sense-for-looking-at-stained-slides-at-home/39138",
-     "date": "2026-11-26T20:25:26+00:00"
     }
    ]
   },
