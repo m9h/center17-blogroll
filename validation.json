@@ -458,7 +458,7 @@
      "date": "2026-10-23T00:00:00+00:00"
     },
     {
-     "title": "Enhancing diagnostic and prognostic prediction of child psychopathology via multivariate predictive modeling: Where are we and where do we need to go?",
+     "title": "Enhancing Diagnostic and Prognostic Prediction of Child Psychopathology via Multivariate Predictive Modeling: Where Are We and Where Do We Need to Go?",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00311-3/fulltext?rss=yes",
      "date": "2026-10-21T00:00:00+00:00"
     },
@@ -1013,9 +1013,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-25T22:57:48+00:00",
+   "latest": "2026-12-27T11:37:56+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Clique Space: a thing that I have been working on for a while",
+     "link": "https://neurostars.org/t/clique-space-a-thing-that-i-have-been-working-on-for-a-while/39214",
+     "date": "2026-12-27T11:37:56+00:00"
+    },
     {
      "title": "Remote contract: Neuroscience Quality Assurance Lead (SuperAnnotate / SME Careers, up to $90/hr, US)",
      "link": "https://neurostars.org/t/remote-contract-neuroscience-quality-assurance-lead-superannotate-sme-careers-up-to-90-hr-us/39207",
@@ -1160,11 +1165,6 @@
      "title": "Which compound microscope makes sense for looking at stained slides at home?",
      "link": "https://neurostars.org/t/which-compound-microscope-makes-sense-for-looking-at-stained-slides-at-home/39138",
      "date": "2026-11-26T20:25:26+00:00"
-    },
-    {
-     "title": "Mossy fiber filopodial contacts onto CA3 interneurons: convergence numbers and connection probability",
-     "link": "https://neurostars.org/t/mossy-fiber-filopodial-contacts-onto-ca3-interneurons-convergence-numbers-and-connection-probability/39136",
-     "date": "2026-11-26T01:49:33+00:00"
     }
    ]
   },
