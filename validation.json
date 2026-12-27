@@ -2335,9 +2335,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-26T19:25:41+00:00",
+   "latest": "2026-12-27T16:40:01+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/27.html#a164001",
+     "date": "2026-12-27T16:40:01+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/26.html#a192541",
@@ -2532,11 +2537,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/15.html#a130832",
      "date": "2026-12-15T13:08:32+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/15.html#a122204",
-     "date": "2026-12-15T12:22:04+00:00"
     }
    ]
   },
