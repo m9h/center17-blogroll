@@ -1013,9 +1013,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-28T08:07:13+00:00",
+   "latest": "2026-12-28T17:54:32+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Using synbold-disco with multiecho data",
+     "link": "https://neurostars.org/t/using-synbold-disco-with-multiecho-data/39220",
+     "date": "2026-12-28T17:54:32+00:00"
+    },
     {
      "title": "Cardiac artefact handling for heartbeat-evoked potentials with 26 EEG channels",
      "link": "https://neurostars.org/t/cardiac-artefact-handling-for-heartbeat-evoked-potentials-with-26-eeg-channels/39218",
@@ -1160,11 +1165,6 @@
      "title": "Inquiry regarding parameters acquisition from T1-weighted images in the Consortium for Neuropsychiatric Phenomics dataset",
      "link": "https://neurostars.org/t/inquiry-regarding-parameters-acquisition-from-t1-weighted-images-in-the-consortium-for-neuropsychiatric-phenomics-dataset/39143",
      "date": "2026-11-28T03:14:11+00:00"
-    },
-    {
-     "title": "New to fMRI is this a feasible pipeline?",
-     "link": "https://neurostars.org/t/new-to-fmri-is-this-a-feasible-pipeline/39142",
-     "date": "2026-11-27T17:52:22+00:00"
     }
    ]
   },
@@ -2335,9 +2335,29 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-27T20:07:26+00:00",
+   "latest": "2026-12-28T17:16:51+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/28.html#a165058",
+     "date": "2026-12-28T16:50:58+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/28.html#a171312",
+     "date": "2026-12-28T17:13:12+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/28.html#a171651",
+     "date": "2026-12-28T17:16:51+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/28.html#a165558",
+     "date": "2026-12-28T16:55:58+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/27.html#a200726",
@@ -2517,26 +2537,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/17.html#a164641",
      "date": "2026-12-17T16:46:41+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/17.html#a161750",
-     "date": "2026-12-17T16:17:50+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/17.html#a162659",
-     "date": "2026-12-17T16:26:59+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/17.html#a163037",
-     "date": "2026-12-17T16:30:37+00:00"
-    },
-    {
-     "title": "We worked on feedland.org today",
-     "link": "http://scripting.com/2026/12/16/223155.html?title=weWorkedOnFeedlandorgToday",
-     "date": "2026-12-16T22:31:55+00:00"
     }
    ]
   },
