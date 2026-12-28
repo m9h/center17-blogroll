@@ -1017,8 +1017,8 @@
    "status": 200,
    "items": [
     {
-     "title": "Clique Space: a thing that I have been working on for a while",
-     "link": "https://neurostars.org/t/clique-space-a-thing-that-i-have-been-working-on-for-a-while/39214",
+     "title": "Clique Space: an open invitation for expressions of interest",
+     "link": "https://neurostars.org/t/clique-space-an-open-invitation-for-expressions-of-interest/39214",
      "date": "2026-12-27T11:37:56+00:00"
     },
     {
@@ -2335,9 +2335,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-27T16:40:01+00:00",
+   "latest": "2026-12-27T20:07:26+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/27.html#a200726",
+     "date": "2026-12-27T20:07:26+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/27.html#a193639",
+     "date": "2026-12-27T19:36:39+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/27.html#a164001",
@@ -2527,16 +2537,6 @@
      "title": "We worked on feedland.org today",
      "link": "http://scripting.com/2026/12/16/223155.html?title=weWorkedOnFeedlandorgToday",
      "date": "2026-12-16T22:31:55+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/15.html#a123956",
-     "date": "2026-12-15T12:39:56+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/15.html#a130832",
-     "date": "2026-12-15T13:08:32+00:00"
     }
    ]
   },
