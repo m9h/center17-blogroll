@@ -135,6 +135,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Neurobiology of Human Pavlovian-to-Instrumental Transfer: A Systematic Review",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01757-9/fulltext?rss=yes",
+     "date": "2026-12-27T00:00:00+00:00"
+    },
+    {
      "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01749-X/fulltext?rss=yes",
      "date": "2026-12-23T00:00:00+00:00"
@@ -327,11 +332,6 @@
     {
      "title": "Neural Circuits of Social Behavior in Autism Spectrum Disorder: From Mechanism to Intervention",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01609-4/fulltext?rss=yes",
-     "date": "2026-10-13T00:00:00+00:00"
-    },
-    {
-     "title": "Genetic Architecture and Risk of Suicide Attempt Across Neurodevelopmental and Psychiatric Conditions",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01608-2/fulltext?rss=yes",
      "date": "2026-10-13T00:00:00+00:00"
     }
    ]
@@ -1013,9 +1013,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-27T11:37:56+00:00",
+   "latest": "2026-12-28T08:07:13+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Cardiac artefact handling for heartbeat-evoked potentials with 26 EEG channels",
+     "link": "https://neurostars.org/t/cardiac-artefact-handling-for-heartbeat-evoked-potentials-with-26-eeg-channels/39218",
+     "date": "2026-12-28T08:07:13+00:00"
+    },
     {
      "title": "Clique Space: an open invitation for expressions of interest",
      "link": "https://neurostars.org/t/clique-space-an-open-invitation-for-expressions-of-interest/39214",
@@ -1160,11 +1165,6 @@
      "title": "New to fMRI is this a feasible pipeline?",
      "link": "https://neurostars.org/t/new-to-fmri-is-this-a-feasible-pipeline/39142",
      "date": "2026-11-27T17:52:22+00:00"
-    },
-    {
-     "title": "Which compound microscope makes sense for looking at stained slides at home?",
-     "link": "https://neurostars.org/t/which-compound-microscope-makes-sense-for-looking-at-stained-slides-at-home/39138",
-     "date": "2026-11-26T20:25:26+00:00"
     }
    ]
   },
