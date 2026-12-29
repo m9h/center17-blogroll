@@ -135,6 +135,21 @@
    "status": 200,
    "items": [
     {
+     "title": "Individual-Level Associations of Cognition and Personality-Related Traits With Adolescent Mental Health Vary Across Brain and Environmental Profiles",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01760-9/fulltext?rss=yes",
+     "date": "2026-12-28T00:00:00+00:00"
+    },
+    {
+     "title": "Tissue-resolved genetic mapping reveals a peripheral architecture distinguishing Alzheimer\u2019s disease from canonical brain disorders",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01759-2/fulltext?rss=yes",
+     "date": "2026-12-28T00:00:00+00:00"
+    },
+    {
+     "title": "The Intergenerational Exposome: From 'Ghosts in The Nursery' to Biological Mechanisms Across Development",
+     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01758-0/fulltext?rss=yes",
+     "date": "2026-12-28T00:00:00+00:00"
+    },
+    {
      "title": "Neurobiology of Human Pavlovian-to-Instrumental Transfer: A Systematic Review",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01757-9/fulltext?rss=yes",
      "date": "2026-12-27T00:00:00+00:00"
@@ -318,21 +333,6 @@
      "title": "Thalamocortical dysconnectivity shapes cortical hierarchy disruption across illness durations in schizophrenia",
      "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01613-6/fulltext?rss=yes",
      "date": "2026-10-21T00:00:00+00:00"
-    },
-    {
-     "title": "Simultaneous measurement of Midbrain and Striatal Dopamine in Schizophrenia using an agonist radiotracer",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01612-4/fulltext?rss=yes",
-     "date": "2026-10-21T00:00:00+00:00"
-    },
-    {
-     "title": "Brain NaV1.5 Fine-Tunes Neuronal Excitability to Facilitate Female-Directed Social Behavior in Male Mice",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01611-2/fulltext?rss=yes",
-     "date": "2026-10-21T00:00:00+00:00"
-    },
-    {
-     "title": "Neural Circuits of Social Behavior in Autism Spectrum Disorder: From Mechanism to Intervention",
-     "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01609-4/fulltext?rss=yes",
-     "date": "2026-10-13T00:00:00+00:00"
     }
    ]
   },
@@ -344,9 +344,19 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
-   "latest": "2026-12-23T00:00:00+00:00",
+   "latest": "2026-12-28T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00377-0/fulltext?rss=yes",
+     "date": "2026-12-28T00:00:00+00:00"
+    },
+    {
+     "title": "Erratum to: \u201cAbnormal Association Between Neural Activity and Genetic Expressions of Impulsivity in Attention-Deficit/Hyperactivity Disorder: An Adolescent Brain Cognitive Development Study\u201d",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00370-8/fulltext?rss=yes",
+     "date": "2026-12-28T00:00:00+00:00"
+    },
     {
      "title": "Neuroinflammation in Post-Traumatic Stress Disorder: from Peripheral Immune Activation to Central Circuit Remodeling",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00373-3/fulltext?rss=yes",
@@ -536,16 +546,6 @@
      "title": "Functional Brain Network Correlates of Pubertal Timing and Depressive Symptoms in Preadolescence",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00253-3/fulltext?rss=yes",
      "date": "2026-08-27T00:00:00+00:00"
-    },
-    {
-     "title": "Integrated Investigation of Sex Differences in the Human Nociceptin/Orphanin FQ Receptor System: Postmortem Analyses and In Vivo [11C]NOP-1A Positron Emission Tomography Imaging",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00250-8/fulltext?rss=yes",
-     "date": "2026-08-26T00:00:00+00:00"
-    },
-    {
-     "title": "Social Prediction Error Signals During the Trust Game in Patients With Schizophrenia: A Functional Magnetic Resonance Imaging Study",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00249-1/fulltext?rss=yes",
-     "date": "2026-08-20T00:00:00+00:00"
     }
    ]
   },
@@ -557,9 +557,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-23T14:00:00+00:00",
+   "latest": "2026-12-28T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Ten simple rules for hosting more equitable academic job interviews",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015025",
+     "date": "2026-12-28T14:00:00+00:00"
+    },
     {
      "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015033",
@@ -704,11 +709,6 @@
      "title": "Reduced-precision stochastic simulation for mathematical biology",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014286",
      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Interpretable geometric grammar reveals \u03b2-fold boundaries and architectural signatures",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015019",
-     "date": "2026-12-16T14:00:00+00:00"
     }
    ]
   },
@@ -1919,13 +1919,13 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "Release notes from TI-Toolbox",
-   "latest": "2026-12-25T00:11:34+00:00",
+   "latest": "2026-12-28T22:35:59+00:00",
    "status": 200,
    "items": [
     {
      "title": "v3.2.0",
      "link": "https://github.com/idossha/TI-Toolbox/releases/tag/v3.2.0",
-     "date": "2026-12-25T00:11:34+00:00"
+     "date": "2026-12-28T22:35:59+00:00"
     },
     {
      "title": "v3.1.3",
