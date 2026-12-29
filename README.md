@@ -48,7 +48,7 @@ Feeds for computational psychiatry, neuroimaging and neuromodulation, kept for s
 |---|---|---|---|
 | [Brain Stimulation (journal)](https://rss.sciencedirect.com/publication/science/1935861X) | [www.brainstimjrnl.com](https://www.brainstimjrnl.com/) |  |  |
 | [Neuromodulation (INS journal)](https://rss.sciencedirect.com/publication/science/10947159) | [www.neuromodulationjournal.org](https://www.neuromodulationjournal.org/) |  |  |
-| [Journal of Neural Engineering](https://iopscience.iop.org/journal/rss/1741-2552) | [iopscience.iop.org/journal/1741-2552](https://iopscience.iop.org/journal/1741-2552) | 2026-12-24 |  |
+| [Journal of Neural Engineering](https://iopscience.iop.org/journal/rss/1741-2552) | [iopscience.iop.org/journal/1741-2552](https://iopscience.iop.org/journal/1741-2552) | 2026-12-29 |  |
 | [SimNIBS releases](https://github.com/simnibs/simnibs/releases.atom) | [simnibs.github.io/simnibs](https://simnibs.github.io/simnibs/) | 2026-03-03 |  |
 | [TI-Toolbox releases](https://github.com/idossha/TI-Toolbox/releases.atom) | [github.com/idossha/TI-Toolbox](https://github.com/idossha/TI-Toolbox) | 2026-12-28 | temporal interference |
 | [OpenBCI blog](https://openbci.com/community/feed/) | [openbci.com/community](https://openbci.com/community/) | 2026-12-10 |  |

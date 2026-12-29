@@ -348,6 +348,11 @@
    "status": 200,
    "items": [
     {
+     "title": "Neuroimaging Summary Scores Predict Trajectories of Psychotic-Like Experiences in Youth",
+     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00378-2/fulltext?rss=yes",
+     "date": "2026-12-28T00:00:00+00:00"
+    },
+    {
      "title": "Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00377-0/fulltext?rss=yes",
      "date": "2026-12-28T00:00:00+00:00"
@@ -541,11 +546,6 @@
      "title": "Smoking Cue Reactivity in Relation to Uncertain-Threat and Reward-Anticipation Networks: A Coordinate-Based Functional Magnetic Resonance Imaging Meta-Analysis",
      "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00255-7/fulltext?rss=yes",
      "date": "2026-09-01T00:00:00+00:00"
-    },
-    {
-     "title": "Functional Brain Network Correlates of Pubertal Timing and Depressive Symptoms in Preadolescence",
-     "link": "https://www.biologicalpsychiatrycnni.org/article/S2451-9022(26)00253-3/fulltext?rss=yes",
-     "date": "2026-08-27T00:00:00+00:00"
     }
    ]
   },
@@ -1793,9 +1793,24 @@
    "ok": true,
    "kind": "rss1",
    "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-24T00:00:00+00:00",
+   "latest": "2026-12-29T00:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Prior-guided adaptive SOBI for multisource artifact suppression in OPM-MEG under orthodontic-metal interference",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aece3c",
+     "date": "2026-12-29T00:00:00+00:00"
+    },
+    {
+     "title": "Modeling of intracortical microwire electrodes for brain-machine interfaces",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aececf",
+     "date": "2026-12-29T00:00:00+00:00"
+    },
+    {
+     "title": "A cross-modal attention and KL-aligned EEG-fNIRS fusion framework for fine joint motor imagery decoding",
+     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecf0f",
+     "date": "2026-12-29T00:00:00+00:00"
+    },
     {
      "title": "Detection of linear dependencies in EEG oscillatory sources via PARALIND and block-term decomposition: a comparative study",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec047",
@@ -1830,21 +1845,6 @@
      "title": "Multicenter validation of automated sleep staging using intracranial EEG",
      "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecafe",
      "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "Biophysical modeling reveals how recording geometry shapes representations of cortical activity",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecc71",
-     "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "An energy-efficient asynchronous BCI via sequential LFP-spike processing",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecd25",
-     "date": "2026-12-22T00:00:00+00:00"
-    },
-    {
-     "title": "Towards improving Alzheimer\u2019s intervention: a machine learning approach for biomarker detection through combining MEG and MRI pipelines",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aebb66",
-     "date": "2026-12-21T00:00:00+00:00"
     }
    ]
   },
