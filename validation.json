@@ -828,9 +828,24 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-28T14:00:00+00:00",
+   "latest": "2026-12-29T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015039",
+     "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+     "title": "Harnessing the power of small big data with machine learning to advance the 3Rs of animal research",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015031",
+     "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+     "title": "Retinotopic scaffolding of high-level vision",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986",
+     "date": "2026-12-29T14:00:00+00:00"
+    },
     {
      "title": "Ten simple rules for hosting more equitable academic job interviews",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015025",
@@ -964,21 +979,6 @@
     {
      "title": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014987",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014973",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "A model of local and global reciprocity",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014507",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "Reduced-precision stochastic simulation for mathematical biology",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014286",
      "date": "2026-12-17T14:00:00+00:00"
     }
    ]
