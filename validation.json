@@ -1209,9 +1209,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-28T17:54:32+00:00",
+   "latest": "2026-12-30T18:12:31+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "Targeting GSoC 2027 with INCF - introduction",
+     "link": "https://neurostars.org/t/targeting-gsoc-2027-with-incf-introduction/39223",
+     "date": "2026-12-30T18:12:31+00:00"
+    },
     {
      "title": "Using synbold-disco with multiecho data",
      "link": "https://neurostars.org/t/using-synbold-disco-with-multiecho-data/39220",
@@ -1356,11 +1361,6 @@
      "title": "Retrospective synchronization of Presentation logfiles with scanner acquisition",
      "link": "https://neurostars.org/t/retrospective-synchronization-of-presentation-logfiles-with-scanner-acquisition/39148",
      "date": "2026-11-29T11:50:47+00:00"
-    },
-    {
-     "title": "Inquiry regarding parameters acquisition from T1-weighted images in the Consortium for Neuropsychiatric Phenomics dataset",
-     "link": "https://neurostars.org/t/inquiry-regarding-parameters-acquisition-from-t1-weighted-images-in-the-consortium-for-neuropsychiatric-phenomics-dataset/39143",
-     "date": "2026-11-28T03:14:11+00:00"
     }
    ]
   },
@@ -2531,9 +2531,19 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-29T13:57:29+00:00",
+   "latest": "2026-12-30T16:45:11+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/30.html#a164511",
+     "date": "2026-12-30T16:45:11+00:00"
+    },
+    {
+     "title": "Positioning, the battle for your mind",
+     "link": "http://scripting.com/2026/12/30/155221.html?title=positioningTheBattleForYourMind",
+     "date": "2026-12-30T15:52:21+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/29.html#a135729",
@@ -2723,16 +2733,6 @@
      "title": "",
      "link": "http://scripting.com/2026/12/19.html#a231530",
      "date": "2026-12-19T23:15:30+00:00"
-    },
-    {
-     "title": "Dynasties are boring",
-     "link": "http://scripting.com/2026/12/19/180502.html?title=dynastiesAreBoring",
-     "date": "2026-12-19T18:05:02+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/18.html#a152310",
-     "date": "2026-12-18T15:23:10+00:00"
     }
    ]
   },
