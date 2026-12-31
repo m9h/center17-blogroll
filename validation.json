@@ -753,9 +753,14 @@
    "ok": true,
    "kind": "atom",
    "feed_title": "PLOS Computational Biology",
-   "latest": "2026-12-29T14:00:00+00:00",
+   "latest": "2026-12-30T14:00:00+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015026",
+     "date": "2026-12-30T14:00:00+00:00"
+    },
     {
      "title": "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015039",
@@ -899,11 +904,6 @@
     {
      "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
      "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013",
-     "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "title": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
-     "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014987",
      "date": "2026-12-17T14:00:00+00:00"
     }
    ]
@@ -1209,13 +1209,13 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-30T18:12:31+00:00",
+   "latest": "2026-12-31T00:34:59+00:00",
    "status": 200,
    "items": [
     {
-     "title": "Targeting GSoC 2027 with INCF - introduction",
-     "link": "https://neurostars.org/t/targeting-gsoc-2027-with-incf-introduction/39223",
-     "date": "2026-12-30T18:12:31+00:00"
+     "title": "Paid Summer 2027 Neuroscience Research Programs: 15 Open Deadlines (Jan 8 - Feb 28), Schedule Fit, and Host Labs",
+     "link": "https://neurostars.org/t/paid-summer-2027-neuroscience-research-programs-15-open-deadlines-jan-8-feb-28-schedule-fit-and-host-labs/39224",
+     "date": "2026-12-31T00:34:59+00:00"
     },
     {
      "title": "Using synbold-disco with multiecho data",
@@ -1236,11 +1236,6 @@
      "title": "Remote contract: Neuroscience Quality Assurance Lead (SuperAnnotate / SME Careers, up to $90/hr, US)",
      "link": "https://neurostars.org/t/remote-contract-neuroscience-quality-assurance-lead-superannotate-sme-careers-up-to-90-hr-us/39207",
      "date": "2026-12-25T22:57:48+00:00"
-    },
-    {
-     "title": "Getting started with open contributions for incf",
-     "link": "https://neurostars.org/t/getting-started-with-open-contributions-for-incf/39202",
-     "date": "2026-12-24T13:50:51+00:00"
     },
     {
      "title": "A free table to compare 128 neuroscience labs for a PhD or postdoc",
@@ -1361,6 +1356,11 @@
      "title": "Retrospective synchronization of Presentation logfiles with scanner acquisition",
      "link": "https://neurostars.org/t/retrospective-synchronization-of-presentation-logfiles-with-scanner-acquisition/39148",
      "date": "2026-11-29T11:50:47+00:00"
+    },
+    {
+     "title": "Inquiry regarding parameters acquisition from T1-weighted images in the Consortium for Neuropsychiatric Phenomics dataset",
+     "link": "https://neurostars.org/t/inquiry-regarding-parameters-acquisition-from-t1-weighted-images-in-the-consortium-for-neuropsychiatric-phenomics-dataset/39143",
+     "date": "2026-11-28T03:14:11+00:00"
     }
    ]
   },
@@ -2531,9 +2531,24 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2026-12-30T16:45:11+00:00",
+   "latest": "2026-12-30T22:54:55+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/30.html#a225455",
+     "date": "2026-12-30T22:54:55+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/30.html#a211734",
+     "date": "2026-12-30T21:17:34+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/30.html#a164957",
+     "date": "2026-12-30T16:49:57+00:00"
+    },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/30.html#a164511",
@@ -2718,21 +2733,6 @@
      "title": "No one owns facts",
      "link": "http://scripting.com/2026/12/20/150854.html?title=noOneOwnsFacts",
      "date": "2026-12-20T15:08:54+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/19.html#a233738",
-     "date": "2026-12-19T23:37:38+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/19.html#a231850",
-     "date": "2026-12-19T23:18:50+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/19.html#a231530",
-     "date": "2026-12-19T23:15:30+00:00"
     }
    ]
   },
