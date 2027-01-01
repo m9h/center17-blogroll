@@ -8,38 +8,33 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "q-bio.NC updates on arXiv.org",
-   "latest": "2026-12-31T00:00:00-05:00",
+   "latest": "2027-01-01T00:00:00-05:00",
    "status": 200,
    "items": [
     {
-     "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
-     "link": "https://arxiv.org/abs/2612.47243",
-     "date": "2026-12-31T00:00:00-05:00"
+     "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+     "link": "https://arxiv.org/abs/2612.49638",
+     "date": "2027-01-01T00:00:00-05:00"
     },
     {
-     "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
-     "link": "https://arxiv.org/abs/2612.48753",
-     "date": "2026-12-31T00:00:00-05:00"
+     "title": "Stiffness and sloppiness in simple information theoretic optimization problems",
+     "link": "https://arxiv.org/abs/2612.50521",
+     "date": "2027-01-01T00:00:00-05:00"
     },
     {
-     "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-     "link": "https://arxiv.org/abs/2612.49156",
-     "date": "2026-12-31T00:00:00-05:00"
+     "title": "Reusable skills for EEG analysis with AI agents",
+     "link": "https://arxiv.org/abs/2612.50781",
+     "date": "2027-01-01T00:00:00-05:00"
     },
     {
-     "title": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
-     "link": "https://arxiv.org/abs/2612.48288",
-     "date": "2026-12-31T00:00:00-05:00"
+     "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+     "link": "https://arxiv.org/abs/2612.50854",
+     "date": "2027-01-01T00:00:00-05:00"
     },
     {
-     "title": "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
-     "link": "https://arxiv.org/abs/2612.48706",
-     "date": "2026-12-31T00:00:00-05:00"
-    },
-    {
-     "title": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
-     "link": "https://arxiv.org/abs/2610.36159",
-     "date": "2026-12-31T00:00:00-05:00"
+     "title": "A single inference process underlies the behavior and neural circuits of working memory",
+     "link": "https://arxiv.org/abs/2611.22054",
+     "date": "2027-01-01T00:00:00-05:00"
     }
    ]
   },
