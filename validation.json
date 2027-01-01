@@ -1174,9 +1174,14 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Neurostars - Latest topics",
-   "latest": "2026-12-31T23:00:45+00:00",
+   "latest": "2027-01-01T17:32:13+00:00",
    "status": 200,
    "items": [
+    {
+     "title": "nEEG4speed: a fast, free tool that cleans and analyzes EEG recordings",
+     "link": "https://neurostars.org/t/neeg4speed-a-fast-free-tool-that-cleans-and-analyzes-eeg-recordings/39241",
+     "date": "2027-01-01T17:32:13+00:00"
+    },
     {
      "title": "Zero-login browser Delay Discounting task builder with live pilot preview and JSON blueprint export",
      "link": "https://neurostars.org/t/zero-login-browser-delay-discounting-task-builder-with-live-pilot-preview-and-json-blueprint-export/39239",
@@ -1321,11 +1326,6 @@
      "title": "Postdoctoral Fellow - fMRI foundation models for movie-watching data (UBC, Vancouver)",
      "link": "https://neurostars.org/t/postdoctoral-fellow-fmri-foundation-models-for-movie-watching-data-ubc-vancouver/39150",
      "date": "2026-11-30T21:03:38+00:00"
-    },
-    {
-     "title": "Retrospective synchronization of Presentation logfiles with scanner acquisition",
-     "link": "https://neurostars.org/t/retrospective-synchronization-of-presentation-logfiles-with-scanner-acquisition/39148",
-     "date": "2026-11-29T11:50:47+00:00"
     }
    ]
   },
@@ -2496,18 +2496,48 @@
    "ok": true,
    "kind": "rss",
    "feed_title": "Scripting News",
-   "latest": "2027-01-01T00:17:44+00:00",
+   "latest": "2027-01-01T17:31:10+00:00",
    "status": 200,
    "items": [
     {
      "title": "",
-     "link": "http://scripting.com/2026/12/31.html#a001744",
-     "date": "2027-01-01T00:17:44+00:00"
+     "link": "http://scripting.com/2027/01/01.html#a142234",
+     "date": "2027-01-01T14:22:34+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2027/01/01.html#a173110",
+     "date": "2027-01-01T17:31:10+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2027/01/01.html#a172308",
+     "date": "2027-01-01T17:23:08+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2027/01/01.html#a152827",
+     "date": "2027-01-01T15:28:27+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2027/01/01.html#a144500",
+     "date": "2027-01-01T14:45:00+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2027/01/01.html#a145550",
+     "date": "2027-01-01T14:55:50+00:00"
     },
     {
      "title": "",
      "link": "http://scripting.com/2026/12/31.html#a000834",
      "date": "2027-01-01T00:08:34+00:00"
+    },
+    {
+     "title": "",
+     "link": "http://scripting.com/2026/12/31.html#a001744",
+     "date": "2027-01-01T00:17:44+00:00"
     },
     {
      "title": "Caring for blogs that started the social web",
@@ -2668,36 +2698,6 @@
      "title": "Happy holidays everybody!",
      "link": "http://scripting.com/2026/12/22/160425.html?title=happyHolidaysEverybody",
      "date": "2026-12-22T16:04:25+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/21.html#a191036",
-     "date": "2026-12-21T19:10:36+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/21.html#a144357",
-     "date": "2026-12-21T14:43:57+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/21.html#a145147",
-     "date": "2026-12-21T14:51:47+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/20.html#a165541",
-     "date": "2026-12-20T16:55:41+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/20.html#a181455",
-     "date": "2026-12-20T18:14:55+00:00"
-    },
-    {
-     "title": "",
-     "link": "http://scripting.com/2026/12/20.html#a152139",
-     "date": "2026-12-20T15:21:39+00:00"
     }
    ]
   },
