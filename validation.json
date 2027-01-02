@@ -1188,11 +1188,6 @@
      "date": "2026-12-31T23:00:45+00:00"
     },
     {
-     "title": "Paid Summer 2027 Neuroscience Research Programs: 15 Open Deadlines (Jan 8 - Feb 28), Schedule Fit, and Host Labs",
-     "link": "https://neurostars.org/t/paid-summer-2027-neuroscience-research-programs-15-open-deadlines-jan-8-feb-28-schedule-fit-and-host-labs/39224",
-     "date": "2026-12-31T00:34:59+00:00"
-    },
-    {
      "title": "Using synbold-disco with multiecho data",
      "link": "https://neurostars.org/t/using-synbold-disco-with-multiecho-data/39220",
      "date": "2026-12-28T17:54:32+00:00"
@@ -1211,11 +1206,6 @@
      "title": "Remote contract: Neuroscience Quality Assurance Lead (SuperAnnotate / SME Careers, up to $90/hr, US)",
      "link": "https://neurostars.org/t/remote-contract-neuroscience-quality-assurance-lead-superannotate-sme-careers-up-to-90-hr-us/39207",
      "date": "2026-12-25T22:57:48+00:00"
-    },
-    {
-     "title": "A free table to compare 128 neuroscience labs for a PhD or postdoc",
-     "link": "https://neurostars.org/t/a-free-table-to-compare-128-neuroscience-labs-for-a-phd-or-postdoc/39201",
-     "date": "2026-12-24T09:50:40+00:00"
     },
     {
      "title": "Introducing NeuroSchema.org and the W3C NeuroSchema Community Group: An Invitation to Collaborate",
@@ -1326,6 +1316,16 @@
      "title": "Postdoctoral Fellow - fMRI foundation models for movie-watching data (UBC, Vancouver)",
      "link": "https://neurostars.org/t/postdoctoral-fellow-fmri-foundation-models-for-movie-watching-data-ubc-vancouver/39150",
      "date": "2026-11-30T21:03:38+00:00"
+    },
+    {
+     "title": "Retrospective synchronization of Presentation logfiles with scanner acquisition",
+     "link": "https://neurostars.org/t/retrospective-synchronization-of-presentation-logfiles-with-scanner-acquisition/39148",
+     "date": "2026-11-29T11:50:47+00:00"
+    },
+    {
+     "title": "Inquiry regarding parameters acquisition from T1-weighted images in the Consortium for Neuropsychiatric Phenomics dataset",
+     "link": "https://neurostars.org/t/inquiry-regarding-parameters-acquisition-from-t1-weighted-images-in-the-consortium-for-neuropsychiatric-phenomics-dataset/39143",
+     "date": "2026-11-28T03:14:11+00:00"
     }
    ]
   },
