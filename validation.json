@@ -1925,63 +1925,8 @@
    "feed": "https://iopscience.iop.org/journal/rss/1741-2552",
    "site": "https://iopscience.iop.org/journal/1741-2552",
    "note": "",
-   "ok": true,
-   "kind": "rss1",
-   "feed_title": "Journal of Neural Engineering - latest papers",
-   "latest": "2026-12-31T00:00:00+00:00",
-   "status": 200,
-   "items": [
-    {
-     "title": "Structure-guided diffusion model for EEG-based visual cognition reconstruction",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aed046",
-     "date": "2026-12-31T00:00:00+00:00"
-    },
-    {
-     "title": "Combining residual-aware and self-supervised learning to predict upper-limb recovery after tACS from EEG in stroke patients",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aed18a",
-     "date": "2026-12-31T00:00:00+00:00"
-    },
-    {
-     "title": "Neurotrophic electrodes record stable and long-lasting axonal spikes",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aece3a",
-     "date": "2026-12-30T00:00:00+00:00"
-    },
-    {
-     "title": "Real-time Bayesian optimization of deep brain stimulation for personalized cognitive control enhancement",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aece39",
-     "date": "2026-12-29T00:00:00+00:00"
-    },
-    {
-     "title": "Prior-guided adaptive SOBI for multisource artifact suppression in OPM-MEG under orthodontic-metal interference",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aece3c",
-     "date": "2026-12-29T00:00:00+00:00"
-    },
-    {
-     "title": "Modeling of intracortical microwire electrodes for brain-machine interfaces",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aececf",
-     "date": "2026-12-29T00:00:00+00:00"
-    },
-    {
-     "title": "A cross-modal attention and KL-aligned EEG-fNIRS fusion framework for fine joint motor imagery decoding",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecf0f",
-     "date": "2026-12-29T00:00:00+00:00"
-    },
-    {
-     "title": "Scaling effects of micro-electrode geometry on the neural-electrode interface in flexible ECoG arrays",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aecf10",
-     "date": "2026-12-29T00:00:00+00:00"
-    },
-    {
-     "title": "Detection of linear dependencies in EEG oscillatory sources via PARALIND and block-term decomposition: a comparative study",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec047",
-     "date": "2026-12-24T00:00:00+00:00"
-    },
-    {
-     "title": "BCI-FIT: feasibility of a customization protocol for communication brain\u2013computer interface systems",
-     "link": "https://iopscience.iop.org/article/10.1088/1741-2552/aec594",
-     "date": "2026-12-24T00:00:00+00:00"
-    }
-   ]
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "title": "SimNIBS releases",
